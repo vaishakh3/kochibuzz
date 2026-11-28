@@ -434,31 +434,33 @@
     "firstSeenAt": "2026-08-20"
   },
   {
-    "id": "tinkerhub-events-1qcnfq80w1",
-    "title": "Game Night",
+    "id": "tinkerhub-events-xlmnt169un",
+    "title": "Useless bots : buildathon",
     "start": "2026-11-28",
-    "end": "2026-11-28",
-    "startTime": "20:00",
-    "endTime": "22:00",
-    "category": "webdev",
+    "end": "2026-11-29",
+    "startTime": "13:00",
+    "endTime": "07:00",
+    "category": "hackathon",
     "venue": "TinkerSpace, Kalamassery",
     "city": "Kochi",
     "organizer": "TinkerHub Foundation",
-    "blurb": "A relaxed evening of board games, card games and video games at TinkerSpace Kochi. Come alone or bring friends, meet other makers and builders in Kochi, and unwind with some friendly competition. No experience needed, and you are welcome to bring your own favourite game to share.",
+    "blurb": "BUILDATHON: USELESS BOTS IEEE RAS CUSAT SBC, in collaboration with TinkerHub, presents Buildathon, an overnight beginner-friendly building hackathon centred around the theme Useless Bots. Unlike traditional hackathons that focus on solving practical problems, Buildathon encourage",
     "tags": [
       "TinkerHub",
-      "Meetup",
-      "Gaming"
+      "Hackathon",
+      "Product Design"
     ],
-    "url": "https://tinkerhub.org/events/1QCNFQ80W1/game-night",
+    "url": "https://tinkerhub.org/events/XLMNT169UN/useless-bots-buildathon",
+    "registerUrl": "https://luma.com/ugpnkdir",
     "sourceUrls": [
       "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/1QCNFQ80W1/game-night"
+      "https://tinkerhub.org/events/XLMNT169UN/useless-bots-buildathon",
+      "https://luma.com/ugpnkdir"
     ],
     "sourceIds": [
       "tinkerhub-events"
     ],
-    "firstSeenAt": "2026-11-25"
+    "firstSeenAt": "2026-11-29"
   },
   {
     "id": "tinkerhub-events-udzd4k9ylf",
@@ -488,6 +490,34 @@
       "tinkerhub-events"
     ],
     "firstSeenAt": "2026-11-19"
+  },
+  {
+    "id": "tinkerhub-events-lbg938ri9z",
+    "title": "AI Wednesday",
+    "start": "2026-12-02",
+    "end": "2026-12-02",
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "category": "ai",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "System Design in the Open: How IRCTC and Booking Platforms Actually Work 65 crore reserved train tickets a year, a Tatkal rush every morning, and every berth can only go to one person. How does that hold up? This week we break down what happens behind the Book button, from seats ",
+    "tags": [
+      "TinkerHub",
+      "Meetup",
+      "AI/ML",
+      "Product Design"
+    ],
+    "url": "https://tinkerhub.org/events/LBG938RI9Z/ai-wednesday",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/LBG938RI9Z/ai-wednesday"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-11-29"
   },
   {
     "id": "tinkerhub-events-irwwe08c0t",
