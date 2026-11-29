@@ -499,8 +499,11 @@
     "infopark-41-27068": "2026-11-28",
     "infopark-132-27072": "2026-11-28",
     "infopark-568-27073": "2026-11-28",
-    "tinkerhub-events-xlmnt169un": "2026-11-29",
-    "tinkerhub-events-lbg938ri9z": "2026-11-29"
+    "tinkerhub-events-lbg938ri9z": "2026-11-29",
+    "web-ai-meetup-and-networking-e9071b672d": "2026-11-29",
+    "web-ieee-cs-syp-techx-cognicraft-2026-81ec498558": "2026-11-29",
+    "web-aws-community-connect-kochi-2026-c0b3a31512": "2026-11-29",
+    "web-maker-faire-kochi-2027-feffe56107": "2026-11-29"
   },
   "lastCounts": {
     "infopark-jobs": 435,
@@ -517,6 +520,6 @@
     "paytm-payments-kochi-lever": 9,
     "gdg-cloud-kochi": 4,
     "gdg-cochin": 5,
-    "tinkerhub-events": 9
+    "tinkerhub-events": 8
   }
 }

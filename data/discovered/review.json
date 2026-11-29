@@ -41,26 +41,6 @@
   },
   {
     "candidate": {
-      "title": "Technology Senate South 2026",
-      "start": "2026-11-27",
-      "end": "2026-11-28",
-      "startTime": "15:00",
-      "endTime": "15:30",
-      "venue": "Venue not specified on the cited event listing",
-      "city": "Kochi-area / South India listing; exact Kochi venue not established",
-      "organizer": "Express Computer / Technology Senate",
-      "description": "Technology conference listing covering generative AI, quantum computing, edge intelligence and deep tech. The cited page does not establish an exact Kochi-area venue, so this result does not fully meet the requested venue requirement.",
-      "categoryHint": "technology conference",
-      "evidenceUrl": "https://www.expresscomputer.in/event/technology-senate-south-27th-28th-november-2026/",
-      "registrationUrl": "https://technologysenate.com/south/2026/registration.php",
-      "sourceKind": "news_listing",
-      "confidence": 0.55
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-10-21"
-  },
-  {
-    "candidate": {
       "title": "KIAFF 2027 — Kerala International AI Film Festival",
       "start": "2027-01-22",
       "end": "2027-01-24",
@@ -346,18 +326,18 @@
       "end": "2027-01-03",
       "startTime": null,
       "endTime": null,
-      "venue": "Government Model Engineering College, Thrikkakara",
+      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
       "city": "Kochi, Kerala",
-      "organizer": "Excel MEC / Government Model Engineering College",
-      "description": "Public 24-hour college hackathon open to students from across India; registration is available through Devfolio.",
-      "categoryHint": "college coding hackathon",
+      "organizer": "Excel 2026, Government Model Engineering College",
+      "description": "A 24-hour hackathon focused on building technical solutions to real-world problems. Registration is handled through Devfolio; the official page states registration closes on December 5, 2026.",
+      "categoryHint": "hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-11-28"
+    "discoveredAt": "2026-11-29"
   },
   {
     "candidate": {
@@ -498,26 +478,6 @@
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-11-22"
-  },
-  {
-    "candidate": {
-      "title": "KREEPA Green Power Expo 2026",
-      "start": "2026-11-26",
-      "end": "2026-11-28",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Adlux International Convention & Exhibition Centre, Angamaly",
-      "city": "Angamaly, Kochi",
-      "organizer": "Kerala Renewable Energy Entrepreneurs and Promoters Association (KREEPA)",
-      "description": "Green-energy and e-mobility technology expo featuring a technology conference, student workshops, regulatory and policy seminars, and live demonstrations.",
-      "categoryHint": "technology / innovation / maker-adjacent",
-      "evidenceUrl": "https://kreepaexpo.com/",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.96
-    },
-    "reason": "Official page could not be fetched: TypeError: fetch failed",
-    "discoveredAt": "2026-10-28"
   },
   {
     "candidate": {
@@ -1181,26 +1141,6 @@
   },
   {
     "candidate": {
-      "title": "Grafana and Friends Kerala — The Agentic Era of Observability",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "startTime": "09:30",
-      "endTime": "13:30",
-      "venue": "Saints & Masters, Caspian TechPark, Infopark Phase 2, Kakkanad",
-      "city": "Kochi, Kerala",
-      "organizer": "Saints & Masters, Grafana and Friends Kerala, and AWS User Group Kochi",
-      "description": "A technology meetup covering observability, AI security, threat intelligence, monitoring, and log summarization.",
-      "categoryHint": "technology / developer meetup",
-      "evidenceUrl": "https://in.linkedin.com/company/saintsandmasters/",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.96
-    },
-    "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-11-28"
-  },
-  {
-    "candidate": {
       "title": "Kerala Energy Conclave 2.0 — Future Beyond Cooling",
       "start": "2026-12-11",
       "end": "2026-12-11",
@@ -1258,5 +1198,25 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-11-28"
+  },
+  {
+    "candidate": {
+      "title": "bi0s Meetup",
+      "start": "2027-01-23",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "TinkerSpace, Kalamassery, Kochi, Kerala",
+      "city": "Kochi",
+      "organizer": "bi0s / TinkerHub Foundation",
+      "description": "A dated upcoming meetup listed by the organizer’s event calendar; the listing identifies it as a bi0s meetup.",
+      "categoryHint": "cybersecurity",
+      "evidenceUrl": "https://assess.kanan.co/events",
+      "registrationUrl": null,
+      "sourceKind": "organizer_page",
+      "confidence": 0.69
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-11-29"
   }
 ]
