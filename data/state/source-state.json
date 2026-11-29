@@ -252,7 +252,6 @@
     "infopark-561-26575": "2026-11-05",
     "infopark-49-26160": "2026-11-05",
     "infopark-209-25795": "2026-11-05",
-    "tinkerhub-events-udzd4k9ylf": "2026-11-19",
     "gdg-cochin-events-details-google-gdg-cochin-presents-devfest-kochi-26": "2026-11-19",
     "tinkerhub-events-cauuxbtzxy": "2026-11-19",
     "tinkerhub-events-1o5z0006c4": "2026-11-19",
@@ -503,10 +502,16 @@
     "web-ai-meetup-and-networking-e9071b672d": "2026-11-29",
     "web-ieee-cs-syp-techx-cognicraft-2026-81ec498558": "2026-11-29",
     "web-aws-community-connect-kochi-2026-c0b3a31512": "2026-11-29",
-    "web-maker-faire-kochi-2027-feffe56107": "2026-11-29"
+    "web-maker-faire-kochi-2027-feffe56107": "2026-11-29",
+    "infopark-312-27044": "2026-11-29",
+    "infopark-312-27045": "2026-11-29",
+    "infopark-312-27046": "2026-11-29",
+    "infopark-312-27047": "2026-11-29",
+    "infopark-312-27048": "2026-11-29",
+    "infopark-312-27054": "2026-11-29"
   },
   "lastCounts": {
-    "infopark-jobs": 435,
+    "infopark-jobs": 441,
     "paytm-payments-ernakulam-lever": 5,
     "opalus-workable": 0,
     "dodge-workable": 9,
@@ -514,12 +519,12 @@
     "reply-lever": 3,
     "ksum-careers": 0,
     "luma-kochi": 3,
-    "codex-community-luma": 259,
+    "codex-community-luma": 257,
     "ksum-events": 0,
     "ksum-tenders": 8,
     "paytm-payments-kochi-lever": 9,
     "gdg-cloud-kochi": 4,
     "gdg-cochin": 5,
-    "tinkerhub-events": 8
+    "tinkerhub-events": 7
   }
 }

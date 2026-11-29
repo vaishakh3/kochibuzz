@@ -434,35 +434,6 @@
     "firstSeenAt": "2026-08-20"
   },
   {
-    "id": "tinkerhub-events-udzd4k9ylf",
-    "title": "NULL Kochi: November Cyber Security Meetup",
-    "start": "2026-11-29",
-    "end": "2026-11-29",
-    "startTime": "09:00",
-    "endTime": "14:00",
-    "category": "security",
-    "venue": "TinkerSpace, Kalamassery",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation",
-    "blurb": "null Kochi is an open, community-first space for anyone curious about cybersecurity—from complete beginners to seasoned practitioners. Join us on Saturday, November 22 at TinkerSpace for an afternoon of practical learning, idea-sharing, and real conversations. What to Expect: 🔐 ",
-    "tags": [
-      "TinkerHub",
-      "Meetup",
-      "Community Building"
-    ],
-    "url": "https://tinkerhub.org/events/UDZD4K9YLF/null-kochi-november-cyber-security-meetup",
-    "registerUrl": "https://luma.com/skho6axx",
-    "sourceUrls": [
-      "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/UDZD4K9YLF/null-kochi-november-cyber-security-meetup",
-      "https://luma.com/skho6axx"
-    ],
-    "sourceIds": [
-      "tinkerhub-events"
-    ],
-    "firstSeenAt": "2026-11-19"
-  },
-  {
     "id": "tinkerhub-events-lbg938ri9z",
     "title": "AI Wednesday",
     "start": "2026-12-02",
