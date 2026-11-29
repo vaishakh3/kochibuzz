@@ -1,21 +1,6 @@
 {
   "schemaVersion": 1,
-  "decisions": {
-    "2026-12-12": {
-      "signature": "346096fcabb75ff47e7154113aedd8c8d34e2908109f5c73bbb10e064d4e81c0",
-      "eventId": "web-ieee-cs-syp-techx-cognicraft-2026-81ec498558",
-      "reason": "A free two-day Kochi hackathon with a defined assistive-technology theme and residential programming.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-11-29T02:09:26.371Z"
-    },
-    "2026-12-19": {
-      "signature": "09ca92b21ad0176c5dbacee7005392cbc1ed628f3b6272abccb95e7f27d7cadd",
-      "eventId": "web-aws-community-connect-kochi-2026-c0b3a31512",
-      "reason": "A structured city tech event featuring a keynote, talks, panel discussion and networking.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-11-29T02:09:26.371Z"
-    }
-  },
+  "decisions": {},
   "lastUsage": {
     "model": "gpt-5.6-luna",
     "inputTokens": 779,

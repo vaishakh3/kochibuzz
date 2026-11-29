@@ -181,7 +181,7 @@
   },
   {
     "candidate": {
-      "title": "Make-A-Ton 9.0 — Odoo × CUSAT Hiring Hackathon",
+      "title": "Make-A-Ton 9.0",
       "start": "2026-12-19",
       "end": "2026-12-20",
       "startTime": null,
@@ -189,15 +189,15 @@
       "venue": "Cochin University of Science and Technology (CUSAT), Kalamassery",
       "city": "Kochi, Kerala",
       "organizer": "CITTIC, CUSAT, in collaboration with Odoo",
-      "description": "Twenty-four-hour hiring hackathon with a final round at CUSAT. The official page advertises registration information and participation opportunities.",
-      "categoryHint": "startup hackathon",
+      "description": "24-hour hiring hackathon for developers and builders, supporting prototypes, technical collaboration and startup-oriented innovation.",
+      "categoryHint": "hackathon / startup technology",
       "evidenceUrl": "https://www.makeaton.in/",
-      "registrationUrl": "https://www.makeaton.in/",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.97
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-11-27"
+    "discoveredAt": "2026-11-30"
   },
   {
     "candidate": {
@@ -326,18 +326,18 @@
       "end": "2027-01-03",
       "startTime": null,
       "endTime": null,
-      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
+      "venue": "Government Model Engineering College, Thrikkakara",
       "city": "Kochi, Kerala",
-      "organizer": "Excel 2026, Government Model Engineering College",
-      "description": "A 24-hour hackathon focused on building technical solutions to real-world problems. Registration is handled through Devfolio; the official page states registration closes on December 5, 2026.",
-      "categoryHint": "hackathon",
+      "organizer": "Excel MEC / Government Model Engineering College",
+      "description": "24-hour hackathon focused on building technical solutions to real-world problems, with mentorship and participants from colleges across India.",
+      "categoryHint": "hackathon / technology",
       "evidenceUrl": "https://hft.excelmec.org/",
-      "registrationUrl": "https://hft.excelmec.org/",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-11-29"
+    "discoveredAt": "2026-11-30"
   },
   {
     "candidate": {
@@ -664,20 +664,20 @@
       "title": "Maker Faire Kochi 2027",
       "start": "2027-02-05",
       "end": "2027-02-06",
-      "startTime": "09:00",
+      "startTime": null,
       "endTime": null,
       "venue": "The Grounds @ Chakola Mill",
       "city": "Kochi, Kerala",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Free public maker festival featuring invention, creative technology, hands-on learning, workshops and demonstrations.",
-      "categoryHint": "maker / creative-tech festival",
+      "description": "Public maker festival featuring invention, creativity, hands-on learning, workshops, demonstrations, inventors, engineers, hobbyists and hardware startups. Free and open to the public.",
+      "categoryHint": "maker / creative technology",
       "evidenceUrl": "https://makerfaire.in/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-11-28"
+    "discoveredAt": "2026-11-30"
   },
   {
     "candidate": {
@@ -1061,23 +1061,23 @@
   },
   {
     "candidate": {
-      "title": "COGNICRAFT 2026 / TechX CogniCraft",
+      "title": "COGNICRAFT 2026",
       "start": "2026-12-12",
       "end": "2026-12-13",
-      "startTime": "10:00",
-      "endTime": "16:00",
-      "venue": "Rajagiri School of Engineering & Technology on 12 December; Kochi Water Metro on 13 December",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Rajagiri School of Engineering and Technology on 12 December; Kochi Water Metro on 13 December",
       "city": "Kochi, Kerala",
-      "organizer": "RSET IEEE Student Branch, in collaboration with Rajagiri School of Engineering & Technology",
-      "description": "Two-day, approval-based innovation hackathon focused on cognitive assistive technologies for neurodivergent people, with software and physical-device tracks. Registration is free and limited to 100 participants.",
-      "categoryHint": "creative technology hackathon",
+      "organizer": "RSET IEEE Student Branch / IEEE CS SYP TechX CogniCraft",
+      "description": "Two-day innovation event for students and builders working on cognitive assistive technology, including software and physical-device tracks, with open-source and hardware relevance.",
+      "categoryHint": "maker / open source / assistive technology",
       "evidenceUrl": "https://techxcognicraft.vercel.app/",
-      "registrationUrl": "https://luma.com/opt4pve5",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.96
+      "confidence": 0.97
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-11-27"
+    "discoveredAt": "2026-11-30"
   },
   {
     "candidate": {
