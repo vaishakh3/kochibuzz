@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-11-29T19:19:59.356Z",
-  "queryCursor": 3,
+  "lastRunAt": "2026-11-30T11:43:24.510Z",
+  "queryCursor": 5,
   "seenUrls": {
     "https://ethkochi.devfolio.co/": "2026-08-31",
     "https://hackp.kerala.gov.in/schedule": "2026-10-05",
@@ -174,7 +174,7 @@
     "https://makerfaire.in/": "2026-11-30",
     "https://luma.com/n8n-kochi": "2026-11-22",
     "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26": "2026-11-30",
-    "https://kochi2go.in/event/ai-meetup-and-networking-20261212-144c5d": "2026-11-28",
+    "https://kochi2go.in/event/ai-meetup-and-networking-20261212-144c5d": "2026-11-30",
     "https://indiahackathons.com/events/hack-day-kochi-community-game-jam": "2026-11-21",
     "https://beta.guild.host/events/kochi-graphql-czz18x": "2026-11-24",
     "https://meetup.com/kochi-ai-user-group/events/317449630": "2026-11-29",
@@ -189,24 +189,27 @@
     "https://communityday.awsugkochi.in/faq": "2026-11-29",
     "https://codeavour.org/event/kochi-regionals-2": "2026-11-25",
     "https://techxcognicraft.vercel.app/": "2026-11-30",
-    "https://machineryexpokerala.in/": "2026-11-27",
-    "https://in.linkedin.com/company/techkeralam": "2026-11-25",
+    "https://machineryexpokerala.in/": "2026-11-30",
+    "https://in.linkedin.com/company/techkeralam": "2026-11-30",
     "https://ae.linkedin.com/in/moan-abraham-11404934": "2026-11-25",
-    "https://devfestkochi.in/": "2026-11-28",
+    "https://devfestkochi.in/": "2026-11-30",
     "https://thecokpit.com/": "2026-11-27",
     "https://eventnews.in/cities/kochi": "2026-11-28",
     "https://techsnap.in/events/city/kochi/free-events": "2026-11-28",
     "https://in.linkedin.com/company/saintsandmasters": "2026-11-28",
     "https://in.linkedin.com/company/ghc-growth-lab": "2026-11-28",
-    "https://in.linkedin.com/in/vishnu-r-40509099": "2026-11-28",
+    "https://in.linkedin.com/in/vishnu-r-40509099": "2026-11-30",
     "https://linkedin.com/in/seetharaman-kalia-murthy-171661a": "2026-11-28",
     "https://eventnews.in/tech-events-in-kochi": "2026-11-28",
-    "https://assess.kanan.co/events": "2026-11-29"
+    "https://assess.kanan.co/events": "2026-11-29",
+    "https://in.linkedin.com/in/awsugkochi": "2026-11-30",
+    "https://linkedin.com/posts/adarsh-som-269639154_psus-government-industry-activity-7495457155907506176-5tFK": "2026-11-30",
+    "https://id.linkedin.com/company/kerala-startup-mission": "2026-11-30"
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
     "searchCalls": 4,
-    "inputTokens": 29056,
-    "outputTokens": 992
+    "inputTokens": 29035,
+    "outputTokens": 1625
   }
 }
