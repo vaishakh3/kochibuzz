@@ -1,14 +1,6 @@
 {
   "schemaVersion": 1,
-  "decisions": {
-    "2026-12-06": {
-      "signature": "b7c01c462542eea1ffeef79c53356eb7d888d6ef55322f3a29cc680d0d729bb0",
-      "eventId": "gdg-cochin-events-details-google-gdg-cochin-presents-devfest-kochi-26",
-      "reason": "A full-day Kochi developer conference featuring talks and hands-on sessions on AI, Cloud, Flutter and related technologies.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-11-30T11:43:35.323Z"
-    }
-  },
+  "decisions": {},
   "lastUsage": {
     "model": "gpt-5.6-luna",
     "inputTokens": 484,

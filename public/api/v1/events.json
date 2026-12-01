@@ -436,6 +436,33 @@
       "firstSeenAt": "2026-08-20"
     },
     {
+      "id": "tinkerhub-events-rkm8m400zo",
+      "title": "SECURITY TUESDAY",
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "startTime": "19:30",
+      "endTime": "21:00",
+      "category": "security",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "A practical cybersecurity session focused on DNS spoofing, ARP poisoning, and network traffic redirection. Explore how domain resolution can be manipulated, understand network interception techniques, and examine potential security risks and mitigation strategies through hands-on",
+      "tags": [
+        "TinkerHub",
+        "Talk Session",
+        "Community Building"
+      ],
+      "url": "https://tinkerhub.org/events/RKM8M400ZO/security-tuesday",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/RKM8M400ZO/security-tuesday"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-01"
+    },
+    {
       "id": "tinkerhub-events-lbg938ri9z",
       "title": "AI Wednesday",
       "start": "2026-12-02",
@@ -514,29 +541,6 @@
         "gdg-cochin"
       ],
       "firstSeenAt": "2026-11-19"
-    },
-    {
-      "id": "web-devfest-kochi-2026-639710bb1b",
-      "title": "DevFest Kochi 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "startTime": "09:30",
-      "endTime": "17:00",
-      "category": "ai",
-      "venue": "Infopark (Jain University Kochi)",
-      "city": "Kochi",
-      "organizer": "GDG Cochin",
-      "blurb": "DevFest Kochi 2026 by GDG Cochin: a full day of talks and hands-on workshops on AI, Android, Flutter, Cloud and Web. Sunday, 6 December 2026 at Infopark, Kochi.",
-      "tags": [],
-      "url": "https://devfestkochi.in/",
-      "registerUrl": "https://konfhub.com/devfest-kochi-26",
-      "sourceUrls": [
-        "https://devfestkochi.in/"
-      ],
-      "sourceIds": [
-        "openai-web-discovery"
-      ],
-      "firstSeenAt": "2026-11-30"
     },
     {
       "id": "tinkerhub-events-lf5htyxlri",
@@ -676,28 +680,6 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-11-19"
-    },
-    {
-      "id": "web-maker-faire-kochi-2027-feffe56107",
-      "title": "Maker Faire Kochi 2027",
-      "start": "2027-02-05",
-      "end": "2027-02-06",
-      "startTime": "03:30",
-      "endTime": "12:30",
-      "category": "startup",
-      "venue": "The Grounds @ Chakola Mill",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
-      "blurb": "Kerala’s first licensed Maker Faire. A festival of invention, creativity and hands-on learning in Kochi, 5–6 February 2027, at The Grounds @ Chakola Mill. Built together by TinkerHub Foundation, MakerGram and Kerala Startup Mission.",
-      "tags": [],
-      "url": "https://makerfaire.in/",
-      "sourceUrls": [
-        "https://makerfaire.in/"
-      ],
-      "sourceIds": [
-        "openai-web-discovery"
-      ],
-      "firstSeenAt": "2026-11-30"
     }
   ]
 }
