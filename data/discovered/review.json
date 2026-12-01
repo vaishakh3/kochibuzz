@@ -324,20 +324,20 @@
       "title": "Hack For Tomorrow 2026",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": null,
+      "startTime": "10:00",
       "endTime": null,
-      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
+      "venue": "Government Model Engineering College, Thrikkakara",
       "city": "Kochi, Kerala",
-      "organizer": "Excel, Government Model Engineering College",
-      "description": "24-hour student hackathon. Teams of 2–4 can register through Devfolio; registration closes on 2026-12-05. Shortlisting is required for the on-campus event.",
-      "categoryHint": "college coding hackathon",
+      "organizer": "Excel, Government Model Engineering College Kochi",
+      "description": "24-hour offline hackathon focused on AI, cognition and real-world technical problem solving. Team registration is available through the organiser’s page.",
+      "categoryHint": "hackathon; AI; emerging technology",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-01"
+    "discoveredAt": "2026-12-02"
   },
   {
     "candidate": {

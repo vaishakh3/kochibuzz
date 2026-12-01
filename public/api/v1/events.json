@@ -436,33 +436,6 @@
       "firstSeenAt": "2026-08-20"
     },
     {
-      "id": "tinkerhub-events-rkm8m400zo",
-      "title": "SECURITY TUESDAY",
-      "start": "2026-12-01",
-      "end": "2026-12-01",
-      "startTime": "19:30",
-      "endTime": "21:00",
-      "category": "security",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "A practical cybersecurity session focused on DNS spoofing, ARP poisoning, and network traffic redirection. Explore how domain resolution can be manipulated, understand network interception techniques, and examine potential security risks and mitigation strategies through hands-on",
-      "tags": [
-        "TinkerHub",
-        "Talk Session",
-        "Community Building"
-      ],
-      "url": "https://tinkerhub.org/events/RKM8M400ZO/security-tuesday",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/RKM8M400ZO/security-tuesday"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-01"
-    },
-    {
       "id": "tinkerhub-events-lbg938ri9z",
       "title": "AI Wednesday",
       "start": "2026-12-02",
@@ -489,6 +462,33 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-11-29"
+    },
+    {
+      "id": "tinkerhub-events-7gs6myg10e",
+      "title": "Maker Thursday: Getting Started with ESP32",
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "A beginner-friendly Maker Thursday session on getting started with the ESP32 microcontroller.",
+      "tags": [
+        "TinkerHub",
+        "Meetup",
+        "Community Building"
+      ],
+      "url": "https://tinkerhub.org/events/7GS6MYG10E/maker-thursday-getting-started-with-esp32",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/7GS6MYG10E/maker-thursday-getting-started-with-esp32"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-02"
     },
     {
       "id": "tinkerhub-events-irwwe08c0t",
@@ -543,6 +543,35 @@
       "firstSeenAt": "2026-11-19"
     },
     {
+      "id": "tinkerhub-events-4upay5w97q",
+      "title": "Cyber Carnival",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "startTime": "09:00",
+      "endTime": "14:30",
+      "category": "security",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "🎪 Cyber Carnival 2026 is coming to Kochi! Try your hand at hardware hacking in the Hacking Village, meet the people behind the demos at the Project Showcase, and join talks on vulnerability research and cyber threat investigation. New to cybersecurity? You’re welcome too! In par",
+      "tags": [
+        "TinkerHub",
+        "Talk Session",
+        "Community Building"
+      ],
+      "url": "https://tinkerhub.org/events/4UPAY5W97Q/cyber-carnival",
+      "registerUrl": "https://luma.com/kezv1i8m",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/4UPAY5W97Q/cyber-carnival",
+        "https://luma.com/kezv1i8m"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-02"
+    },
+    {
       "id": "tinkerhub-events-lf5htyxlri",
       "title": "The Enforcement Gap: Reimagining How Courts Secure Appearance",
       "start": "2026-12-11",
@@ -568,6 +597,35 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-11-23"
+    },
+    {
+      "id": "tinkerhub-events-o631hcnnzx",
+      "title": "Demo Room",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "startTime": "17:00",
+      "endTime": "20:00",
+      "category": "ai",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "നമസ്കാരം കൊച്ചി! Demo Room is a small, curated room where AI-native founders show their product live and get honest feedback from other builders. No pitch competition. No networking mixer. Just founders helping founders improve their products. How it works Each founder gets a 25-",
+      "tags": [
+        "TinkerHub",
+        "Meetup",
+        "AI/ML"
+      ],
+      "url": "https://tinkerhub.org/events/O631HCNNZX/demo-room",
+      "registerUrl": "https://luma.com/7yj6d7g5",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/O631HCNNZX/demo-room",
+        "https://luma.com/7yj6d7g5"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-02"
     },
     {
       "id": "tinkerhub-events-cauuxbtzxy",
@@ -653,6 +711,27 @@
       "firstSeenAt": "2026-11-19"
     },
     {
+      "id": "web-international-conference-on-software-engineering-and-in-5b2c762f8d",
+      "title": "International Conference on Software Engineering and Information Technology (ICSEIT 2027)",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "category": "webdev",
+      "venue": "Ernakulam, India",
+      "city": "Ernakulam, Kerala",
+      "organizer": "SARC",
+      "blurb": "4 January 2027, Ernakulam, India: one-day International Conference on Software Engineering and Information Technology (ICSEIT). Hosted by SARC. Call for papers, key dates, registration fees and publication.",
+      "tags": [],
+      "url": "https://www.sarc.net.in/Conference/50989/ICSEIT/",
+      "registerUrl": "https://www.sarc.net.in/Conference/50989/ICSEIT/#registration",
+      "sourceUrls": [
+        "https://sarc.net.in/Conference/50989/ICSEIT"
+      ],
+      "sourceIds": [
+        "openai-web-discovery"
+      ],
+      "firstSeenAt": "2026-12-02"
+    },
+    {
       "id": "tinkerhub-events-8buni6m2mh",
       "title": "bi0s Meetup",
       "start": "2027-01-23",
@@ -680,6 +759,48 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-11-19"
+    },
+    {
+      "id": "web-techspectations-2027-75b84a8204",
+      "title": "Techspectations 2027",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "category": "ai",
+      "venue": "Le Meridien, Kochi",
+      "city": "Kochi",
+      "organizer": "Manorama Online",
+      "blurb": "Technology summit covering AI and future business.",
+      "tags": [],
+      "url": "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html",
+      "sourceUrls": [
+        "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html"
+      ],
+      "sourceIds": [
+        "openai-web-discovery"
+      ],
+      "firstSeenAt": "2026-12-02"
+    },
+    {
+      "id": "web-maker-faire-kochi-2027-feffe56107",
+      "title": "Maker Faire Kochi 2027",
+      "start": "2027-02-05",
+      "end": "2027-02-06",
+      "startTime": "03:30",
+      "endTime": "12:30",
+      "category": "startup",
+      "venue": "The Grounds @ Chakola Mill",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
+      "blurb": "Kerala’s first licensed Maker Faire. A festival of invention, creativity and hands-on learning in Kochi, 5–6 February 2027, at The Grounds @ Chakola Mill. Built together by TinkerHub Foundation, MakerGram and Kerala Startup Mission.",
+      "tags": [],
+      "url": "https://makerfaire.in/",
+      "sourceUrls": [
+        "https://makerfaire.in/"
+      ],
+      "sourceIds": [
+        "openai-web-discovery"
+      ],
+      "firstSeenAt": "2026-12-02"
     }
   ]
 }
