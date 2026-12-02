@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-01T19:34:44.336Z",
-  "queryCursor": 1,
+  "lastRunAt": "2026-12-02T16:14:05.316Z",
+  "queryCursor": 3,
   "seenUrls": {
     "https://ethkochi.devfolio.co/": "2026-08-31",
     "https://hackp.kerala.gov.in/schedule": "2026-10-05",
@@ -173,11 +173,11 @@
     "https://communityday.awsugkochi.in/": "2026-11-21",
     "https://makerfaire.in/": "2026-12-02",
     "https://luma.com/n8n-kochi": "2026-11-22",
-    "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26": "2026-11-30",
+    "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26": "2026-12-02",
     "https://kochi2go.in/event/ai-meetup-and-networking-20261212-144c5d": "2026-11-30",
     "https://indiahackathons.com/events/hack-day-kochi-community-game-jam": "2026-11-21",
     "https://beta.guild.host/events/kochi-graphql-czz18x": "2026-11-24",
-    "https://meetup.com/kochi-ai-user-group/events/317449630": "2026-11-29",
+    "https://meetup.com/kochi-ai-user-group/events/317449630": "2026-12-02",
     "https://in.linkedin.com/in/seetharaman-kalia-murthy-171661a": "2026-11-25",
     "https://tinkerhub.org/events/CAUUXBTZXY/hack-days-kochi": "2026-11-24",
     "https://tinkerhub.org/events/1O5Z0006C4/maker-thursday-prototype-mastery": "2026-11-24",
@@ -187,7 +187,7 @@
     "https://allconferencealert.com/conference/cyber-physical-security-intelligent-networks-and-digital-infrastructure-kochi-india-jan-2027-3214900": "2026-11-24",
     "https://events.mlh.com/events/15674-hack-days-kochi": "2026-11-24",
     "https://communityday.awsugkochi.in/faq": "2026-11-29",
-    "https://codeavour.org/event/kochi-regionals-2": "2026-11-25",
+    "https://codeavour.org/event/kochi-regionals-2": "2026-12-02",
     "https://techxcognicraft.vercel.app/": "2026-11-30",
     "https://machineryexpokerala.in/": "2026-11-30",
     "https://in.linkedin.com/company/techkeralam": "2026-11-30",
@@ -206,12 +206,14 @@
     "https://linkedin.com/posts/adarsh-som-269639154_psus-government-industry-activity-7495457155907506176-5tFK": "2026-11-30",
     "https://id.linkedin.com/company/kerala-startup-mission": "2026-11-30",
     "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html": "2026-12-02",
-    "https://sarc.net.in/Conference/50989/ICSEIT": "2026-12-02"
+    "https://sarc.net.in/Conference/50989/ICSEIT": "2026-12-02",
+    "https://techspectations.com/": "2026-12-02",
+    "https://meetup.com/global-ai-kochi/events/317654202": "2026-12-02"
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
     "searchCalls": 4,
-    "inputTokens": 28929,
-    "outputTokens": 763
+    "inputTokens": 29055,
+    "outputTokens": 1214
   }
 }

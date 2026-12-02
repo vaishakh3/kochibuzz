@@ -436,34 +436,6 @@
       "firstSeenAt": "2026-08-20"
     },
     {
-      "id": "tinkerhub-events-lbg938ri9z",
-      "title": "AI Wednesday",
-      "start": "2026-12-02",
-      "end": "2026-12-02",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "category": "ai",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "System Design in the Open: How IRCTC and Booking Platforms Actually Work 65 crore reserved train tickets a year, a Tatkal rush every morning, and every berth can only go to one person. How does that hold up? This week we break down what happens behind the Book button, from seats ",
-      "tags": [
-        "TinkerHub",
-        "Meetup",
-        "AI/ML",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/LBG938RI9Z/ai-wednesday",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/LBG938RI9Z/ai-wednesday"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-11-29"
-    },
-    {
       "id": "tinkerhub-events-7gs6myg10e",
       "title": "Maker Thursday: Getting Started with ESP32",
       "start": "2026-12-03",
@@ -535,10 +507,12 @@
       "url": "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/",
       "registerUrl": "https://konfhub.com/devfest-kochi-26",
       "sourceUrls": [
-        "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/"
+        "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/",
+        "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26"
       ],
       "sourceIds": [
-        "gdg-cochin"
+        "gdg-cochin",
+        "openai-web-discovery"
       ],
       "firstSeenAt": "2026-11-19"
     },
@@ -657,6 +631,28 @@
       "firstSeenAt": "2026-11-19"
     },
     {
+      "id": "web-ai-meetup-and-networking-e9071b672d",
+      "title": "AI Meetup and Networking",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "09:30",
+      "endTime": "12:30",
+      "category": "ai",
+      "venue": "Saints & Masters",
+      "city": "Kakkanad",
+      "organizer": "Kochi AI User Group",
+      "blurb": "AI is moving fast. While many teams are experimenting with AI agents, only a few are successfully building secure, reliable, and scalable AI solutions that",
+      "tags": [],
+      "url": "https://www.meetup.com/kochi-ai-user-group/events/317449630/",
+      "sourceUrls": [
+        "https://meetup.com/kochi-ai-user-group/events/317449630"
+      ],
+      "sourceIds": [
+        "openai-web-discovery"
+      ],
+      "firstSeenAt": "2026-12-02"
+    },
+    {
       "id": "tinkerhub-events-1o5z0006c4",
       "title": "Maker Thursday: Prototype Mastery",
       "start": "2026-12-17",
@@ -682,6 +678,28 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-11-19"
+    },
+    {
+      "id": "web-global-ai-nights-kochi-83d8a7d754",
+      "title": "Global AI Nights – Kochi ❄️",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "startTime": "18:00",
+      "endTime": "20:30",
+      "category": "ai",
+      "venue": "Jain University Kochi",
+      "city": "Kochi",
+      "organizer": "Global AI Kochi",
+      "blurb": "Cold winter nights. Warm community conversations. Global AI Nights is a worldwide series of community evenings run by Global AI chapters from November to J",
+      "tags": [],
+      "url": "https://www.meetup.com/global-ai-kochi/events/317654202/",
+      "sourceUrls": [
+        "https://meetup.com/global-ai-kochi/events/317654202"
+      ],
+      "sourceIds": [
+        "openai-web-discovery"
+      ],
+      "firstSeenAt": "2026-12-02"
     },
     {
       "id": "tinkerhub-events-qqzp5ky91o",
@@ -711,27 +729,6 @@
       "firstSeenAt": "2026-11-19"
     },
     {
-      "id": "web-international-conference-on-software-engineering-and-in-5b2c762f8d",
-      "title": "International Conference on Software Engineering and Information Technology (ICSEIT 2027)",
-      "start": "2027-01-04",
-      "end": "2027-01-04",
-      "category": "webdev",
-      "venue": "Ernakulam, India",
-      "city": "Ernakulam, Kerala",
-      "organizer": "SARC",
-      "blurb": "4 January 2027, Ernakulam, India: one-day International Conference on Software Engineering and Information Technology (ICSEIT). Hosted by SARC. Call for papers, key dates, registration fees and publication.",
-      "tags": [],
-      "url": "https://www.sarc.net.in/Conference/50989/ICSEIT/",
-      "registerUrl": "https://www.sarc.net.in/Conference/50989/ICSEIT/#registration",
-      "sourceUrls": [
-        "https://sarc.net.in/Conference/50989/ICSEIT"
-      ],
-      "sourceIds": [
-        "openai-web-discovery"
-      ],
-      "firstSeenAt": "2026-12-02"
-    },
-    {
       "id": "tinkerhub-events-8buni6m2mh",
       "title": "bi0s Meetup",
       "start": "2027-01-23",
@@ -759,48 +756,6 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-11-19"
-    },
-    {
-      "id": "web-techspectations-2027-75b84a8204",
-      "title": "Techspectations 2027",
-      "start": "2027-01-29",
-      "end": "2027-01-29",
-      "category": "ai",
-      "venue": "Le Meridien, Kochi",
-      "city": "Kochi",
-      "organizer": "Manorama Online",
-      "blurb": "Technology summit covering AI and future business.",
-      "tags": [],
-      "url": "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html",
-      "sourceUrls": [
-        "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html"
-      ],
-      "sourceIds": [
-        "openai-web-discovery"
-      ],
-      "firstSeenAt": "2026-12-02"
-    },
-    {
-      "id": "web-maker-faire-kochi-2027-feffe56107",
-      "title": "Maker Faire Kochi 2027",
-      "start": "2027-02-05",
-      "end": "2027-02-06",
-      "startTime": "03:30",
-      "endTime": "12:30",
-      "category": "startup",
-      "venue": "The Grounds @ Chakola Mill",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
-      "blurb": "Kerala’s first licensed Maker Faire. A festival of invention, creativity and hands-on learning in Kochi, 5–6 February 2027, at The Grounds @ Chakola Mill. Built together by TinkerHub Foundation, MakerGram and Kerala Startup Mission.",
-      "tags": [],
-      "url": "https://makerfaire.in/",
-      "sourceUrls": [
-        "https://makerfaire.in/"
-      ],
-      "sourceIds": [
-        "openai-web-discovery"
-      ],
-      "firstSeenAt": "2026-12-02"
     }
   ]
 }

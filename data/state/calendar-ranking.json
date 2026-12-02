@@ -14,11 +14,25 @@
       "reason": "A focused Kochi gathering where AI-native founders demonstrate products and receive practical peer feedback.",
       "model": "gpt-5.6-luna",
       "rankedAt": "2026-12-01T19:34:52.979Z"
+    },
+    "2026-12-12": {
+      "signature": "32463316b30455a80d642d1e85017cd762adf8cebee433a606e91391eb308c27",
+      "eventId": "tinkerhub-events-cauuxbtzxy",
+      "reason": "A confirmed Kochi hackathon offering hands-on collaboration and broader community value.",
+      "model": "gpt-5.6-luna",
+      "rankedAt": "2026-12-02T16:14:14.397Z"
+    },
+    "2026-12-17": {
+      "signature": "7fac083c803f651a666f80181cc089772615d8a2f4cbae83c0dbab4ddb2fc9cd",
+      "eventId": "tinkerhub-events-1o5z0006c4",
+      "reason": "A focused, free Kochi meetup with practical guidance on hardware prototyping.",
+      "model": "gpt-5.6-luna",
+      "rankedAt": "2026-12-02T16:14:14.397Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 796,
-    "outputTokens": 116
+    "inputTokens": 682,
+    "outputTokens": 102
   }
 }
