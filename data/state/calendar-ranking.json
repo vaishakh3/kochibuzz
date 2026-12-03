@@ -1,13 +1,6 @@
 {
   "schemaVersion": 1,
   "decisions": {
-    "2026-12-06": {
-      "signature": "378379936487a08f931713464a980d94b41caee0724bf3522d5e48be936a3f3b",
-      "eventId": "gdg-cochin-events-details-google-gdg-cochin-presents-devfest-kochi-26",
-      "reason": "A major Kochi developer conference with talks and hands-on sessions spanning AI, cloud, Flutter and security.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-01T19:34:52.979Z"
-    },
     "2026-12-11": {
       "signature": "3098d6cb3f7115cea2a02aa3fb84e4e363911a7ffd4441758f31fa2f1369d7cb",
       "eventId": "tinkerhub-events-o631hcnnzx",
@@ -15,24 +8,31 @@
       "model": "gpt-5.6-luna",
       "rankedAt": "2026-12-01T19:34:52.979Z"
     },
-    "2026-12-12": {
-      "signature": "32463316b30455a80d642d1e85017cd762adf8cebee433a606e91391eb308c27",
-      "eventId": "tinkerhub-events-cauuxbtzxy",
-      "reason": "A confirmed Kochi hackathon offering hands-on collaboration and broader community value.",
+    "2026-12-05": {
+      "signature": "deb8f624d2a77c8e9df860fd1b15555379eb7aa3f720c51c323b90d34959975f",
+      "eventId": "web-innovation-tour-kochi-ba877887af",
+      "reason": "A public session introducing aspiring entrepreneurs and students to Kerala’s startup ecosystem.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-02T16:14:14.397Z"
+      "rankedAt": "2026-12-03T18:16:16.782Z"
     },
-    "2026-12-17": {
-      "signature": "7fac083c803f651a666f80181cc089772615d8a2f4cbae83c0dbab4ddb2fc9cd",
-      "eventId": "tinkerhub-events-1o5z0006c4",
-      "reason": "A focused, free Kochi meetup with practical guidance on hardware prototyping.",
+    "2026-12-06": {
+      "signature": "6b395a9e2e1df2beb8dcdbd9f9297305032552ff0ddc7a9dd802ee8d7e624b5b",
+      "eventId": "gdg-cochin-events-details-google-gdg-cochin-presents-devfest-kochi-26",
+      "reason": "A major Kochi developer conference offering workshops and talks across AI, cloud, Flutter and security.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-02T16:14:14.397Z"
+      "rankedAt": "2026-12-03T18:16:16.782Z"
+    },
+    "2026-12-19": {
+      "signature": "067ca9d4868a53b669097a6bfc076c7d0a86d4d37caa9aa5fc82746fbd7cb10f",
+      "eventId": "tinkerhub-events-qqzp5ky91o",
+      "reason": "TinkerSpace’s annual carnival is the day’s broadest community event and includes the wider local tinkering community.",
+      "model": "gpt-5.6-luna",
+      "rankedAt": "2026-12-03T18:16:16.782Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 682,
-    "outputTokens": 102
+    "inputTokens": 1247,
+    "outputTokens": 161
   }
 }

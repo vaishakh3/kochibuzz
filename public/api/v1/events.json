@@ -436,33 +436,6 @@
       "firstSeenAt": "2026-08-20"
     },
     {
-      "id": "tinkerhub-events-7gs6myg10e",
-      "title": "Maker Thursday: Getting Started with ESP32",
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "A beginner-friendly Maker Thursday session on getting started with the ESP32 microcontroller.",
-      "tags": [
-        "TinkerHub",
-        "Meetup",
-        "Community Building"
-      ],
-      "url": "https://tinkerhub.org/events/7GS6MYG10E/maker-thursday-getting-started-with-esp32",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/7GS6MYG10E/maker-thursday-getting-started-with-esp32"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-02"
-    },
-    {
       "id": "tinkerhub-events-irwwe08c0t",
       "title": "bi0s Meetup",
       "start": "2026-12-05",
@@ -492,6 +465,56 @@
       "firstSeenAt": "2026-10-17"
     },
     {
+      "id": "tinkerhub-events-o9q2yei47q",
+      "title": "Football Auction & Jersey Reveal",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Football auction and jersey reveal for Space Carnival at TinkerSpace Kochi.",
+      "tags": [
+        "TinkerHub",
+        "Meetup",
+        "Community Building"
+      ],
+      "url": "https://tinkerhub.org/events/O9Q2YEI47Q/football-auction-jersey-reveal",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/O9Q2YEI47Q/football-auction-jersey-reveal"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-03"
+    },
+    {
+      "id": "web-innovation-tour-kochi-ba877887af",
+      "title": "Innovation Tour — Kochi",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "startup",
+      "venue": "Integrated Startup Complex, Kalamassery",
+      "city": "Kochi",
+      "organizer": "Kerala Startup Mission, in association with Tech Keralam",
+      "blurb": "An innovation-tour session for aspiring entrepreneurs, innovators, students and startup enthusiasts to explore Kerala’s startup ecosystem.",
+      "tags": [],
+      "url": "https://pr.linkedin.com/company/kerala-startup-mission",
+      "registerUrl": "https://lnkd.in/gkKBM9MX",
+      "sourceUrls": [
+        "https://pr.linkedin.com/company/kerala-startup-mission"
+      ],
+      "sourceIds": [
+        "openai-web-discovery"
+      ],
+      "firstSeenAt": "2026-12-03"
+    },
+    {
       "id": "gdg-cochin-events-details-google-gdg-cochin-presents-devfest-kochi-26",
       "title": "Devfest Kochi 26",
       "start": "2026-12-06",
@@ -507,12 +530,10 @@
       "url": "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/",
       "registerUrl": "https://konfhub.com/devfest-kochi-26",
       "sourceUrls": [
-        "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/",
-        "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26"
+        "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/"
       ],
       "sourceIds": [
-        "gdg-cochin",
-        "openai-web-discovery"
+        "gdg-cochin"
       ],
       "firstSeenAt": "2026-11-19"
     },
@@ -544,6 +565,33 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-12-02"
+    },
+    {
+      "id": "tinkerhub-events-gdkmph6yyv",
+      "title": "Carnival Mood x Gramasabha",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Carnival Mood x Gramasabha - this month's Gramasabha community meetup, Carnival edition. Sunday, Dec 6, 7:00-8:00 PM at TinkerSpace Kochi. Open to all.",
+      "tags": [
+        "TinkerHub",
+        "Meetup",
+        "Community Building"
+      ],
+      "url": "https://tinkerhub.org/events/GDKMPH6YYV/carnival-mood-x-gramasabha",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/GDKMPH6YYV/carnival-mood-x-gramasabha"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "tinkerhub-events-lf5htyxlri",
@@ -631,28 +679,6 @@
       "firstSeenAt": "2026-11-19"
     },
     {
-      "id": "web-ai-meetup-and-networking-e9071b672d",
-      "title": "AI Meetup and Networking",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "startTime": "09:30",
-      "endTime": "12:30",
-      "category": "ai",
-      "venue": "Saints & Masters",
-      "city": "Kakkanad",
-      "organizer": "Kochi AI User Group",
-      "blurb": "AI is moving fast. While many teams are experimenting with AI agents, only a few are successfully building secure, reliable, and scalable AI solutions that",
-      "tags": [],
-      "url": "https://www.meetup.com/kochi-ai-user-group/events/317449630/",
-      "sourceUrls": [
-        "https://meetup.com/kochi-ai-user-group/events/317449630"
-      ],
-      "sourceIds": [
-        "openai-web-discovery"
-      ],
-      "firstSeenAt": "2026-12-02"
-    },
-    {
       "id": "tinkerhub-events-1o5z0006c4",
       "title": "Maker Thursday: Prototype Mastery",
       "start": "2026-12-17",
@@ -678,28 +704,6 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-11-19"
-    },
-    {
-      "id": "web-global-ai-nights-kochi-83d8a7d754",
-      "title": "Global AI Nights – Kochi ❄️",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "startTime": "18:00",
-      "endTime": "20:30",
-      "category": "ai",
-      "venue": "Jain University Kochi",
-      "city": "Kochi",
-      "organizer": "Global AI Kochi",
-      "blurb": "Cold winter nights. Warm community conversations. Global AI Nights is a worldwide series of community evenings run by Global AI chapters from November to J",
-      "tags": [],
-      "url": "https://www.meetup.com/global-ai-kochi/events/317654202/",
-      "sourceUrls": [
-        "https://meetup.com/global-ai-kochi/events/317654202"
-      ],
-      "sourceIds": [
-        "openai-web-discovery"
-      ],
-      "firstSeenAt": "2026-12-02"
     },
     {
       "id": "tinkerhub-events-qqzp5ky91o",
@@ -729,6 +733,33 @@
       "firstSeenAt": "2026-11-19"
     },
     {
+      "id": "tinkerhub-events-rxnxzgi432",
+      "title": "#JustWokeUpLikeThis: Makeup Workshop",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "#JustWokeUpLikeThis Here's your beginner friendly intro to (gasps), MAKEUP! Learn the basics, try a simple look on your own face, and kick off Space Carnival with korch glam.",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Branding"
+      ],
+      "url": "https://tinkerhub.org/events/RXNXZGI432/justwokeuplikethis-makeup-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/RXNXZGI432/justwokeuplikethis-makeup-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-03"
+    },
+    {
       "id": "tinkerhub-events-8buni6m2mh",
       "title": "bi0s Meetup",
       "start": "2027-01-23",
@@ -756,6 +787,28 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-11-19"
+    },
+    {
+      "id": "web-maker-faire-kochi-2027-feffe56107",
+      "title": "Maker Faire Kochi 2027",
+      "start": "2027-02-05",
+      "end": "2027-02-06",
+      "startTime": "03:30",
+      "endTime": "12:30",
+      "category": "startup",
+      "venue": "The Grounds @ Chakola Mill",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
+      "blurb": "Kerala’s first licensed Maker Faire. A festival of invention, creativity and hands-on learning in Kochi, 5–6 February 2027, at The Grounds @ Chakola Mill. Built together by TinkerHub Foundation, MakerGram and Kerala Startup Mission.",
+      "tags": [],
+      "url": "https://makerfaire.in/",
+      "sourceUrls": [
+        "https://makerfaire.in/"
+      ],
+      "sourceIds": [
+        "openai-web-discovery"
+      ],
+      "firstSeenAt": "2026-12-03"
     }
   ]
 }
