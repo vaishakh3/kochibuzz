@@ -434,35 +434,6 @@
     "firstSeenAt": "2026-08-20"
   },
   {
-    "id": "tinkerhub-events-irwwe08c0t",
-    "title": "bi0s Meetup",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "startTime": "09:30",
-    "endTime": "13:00",
-    "category": "security",
-    "venue": "TinkerSpace, Kalamassery",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation",
-    "blurb": "bi0s Meetup, where the wise meet the passionate, is a monthly cybersecurity meetup conducted by Team bi0s. Our aim is to bridge the gap between students and industry. What happens at bi0s Meetup? - Discussions on current hot topics - Networking - Community growth Whether you're a",
-    "tags": [
-      "TinkerHub",
-      "Meetup",
-      "Community Building"
-    ],
-    "url": "https://tinkerhub.org/events/IRWWE08C0T/bi0s-meetup",
-    "registerUrl": "https://forms.gle/LqUFRybxT4LxMDDi7",
-    "sourceUrls": [
-      "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/IRWWE08C0T/bi0s-meetup",
-      "https://forms.gle/LqUFRybxT4LxMDDi7"
-    ],
-    "sourceIds": [
-      "tinkerhub-events"
-    ],
-    "firstSeenAt": "2026-10-17"
-  },
-  {
     "id": "tinkerhub-events-o9q2yei47q",
     "title": "Football Auction & Jersey Reveal",
     "start": "2026-12-05",
@@ -683,6 +654,33 @@
     "firstSeenAt": "2026-11-19"
   },
   {
+    "id": "tinkerhub-events-ge8u7vkzzq",
+    "title": "Napkin to Narrative: Script Writing Workshop",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "startTime": "12:00",
+    "endTime": "14:00",
+    "category": "webdev",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "Napkin to Narrative: a 2-hour screenwriting workshop. Every film you love started small: an overheard line, a \"what if,\" a doodle on a napkin. Having the idea is the easy part. Turning it into screenplay is where the magic happens. In this workshop, we'll unpack how a simple idea",
+    "tags": [
+      "TinkerHub",
+      "Workshop",
+      "Social Science"
+    ],
+    "url": "https://tinkerhub.org/events/GE8U7VKZZQ/napkin-to-narrative-script-writing-workshop",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/GE8U7VKZZQ/napkin-to-narrative-script-writing-workshop"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-12-05"
+  },
+  {
     "id": "tinkerhub-events-qqzp5ky91o",
     "title": "Space Carnival",
     "start": "2026-12-19",
@@ -735,6 +733,33 @@
       "tinkerhub-events"
     ],
     "firstSeenAt": "2026-12-03"
+  },
+  {
+    "id": "tinkerhub-events-1rh7babw5b",
+    "title": "Kuttymakers Lan Party",
+    "start": "2026-12-26",
+    "end": "2026-12-27",
+    "startTime": "10:00",
+    "endTime": "02:00",
+    "category": "ai",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "A meetup for the kuttymakers community where everyone learns a technical topic in depth like machine learning, cryptography etc. Filled with workshops and fun games, everyone leaves with new knowledge and a fun time.",
+    "tags": [
+      "TinkerHub",
+      "Learning Program",
+      "AI/ML"
+    ],
+    "url": "https://tinkerhub.org/events/1RH7BABW5B/kuttymakers-lan-party",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/1RH7BABW5B/kuttymakers-lan-party"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-12-05"
   },
   {
     "id": "tinkerhub-events-8buni6m2mh",

@@ -16,23 +16,16 @@
       "rankedAt": "2026-12-01T19:34:52.979Z"
     },
     "2026-12-19": {
-      "signature": "067ca9d4868a53b669097a6bfc076c7d0a86d4d37caa9aa5fc82746fbd7cb10f",
+      "signature": "5f8eff422350feb516a8d7eaef981709a7d508a5a2ea2c5cb56e780199c18fbf",
       "eventId": "tinkerhub-events-qqzp5ky91o",
-      "reason": "TinkerSpace’s annual carnival is the day’s broadest community event and includes the wider local tinkering community.",
+      "reason": "The annual Space Carnival offers the broadest community programming and public interest among the listed Kochi events.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-03T18:16:16.782Z"
-    },
-    "2026-12-05": {
-      "signature": "82ce3cc2ad2d04d58a29a8b53cf4cb6f4d1e5a6537c10673926306f5b5f68209",
-      "eventId": "tinkerhub-events-irwwe08c0t",
-      "reason": "A recurring cybersecurity meetup offering current-topic discussions, networking, and student–industry connections in Kochi.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-04T09:45:42.060Z"
+      "rankedAt": "2026-12-04T19:10:37.558Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 450,
+    "inputTokens": 592,
     "outputTokens": 64
   }
 }
