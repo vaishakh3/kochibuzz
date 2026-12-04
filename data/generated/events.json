@@ -490,29 +490,6 @@
     "firstSeenAt": "2026-12-03"
   },
   {
-    "id": "web-innovation-tour-kochi-ba877887af",
-    "title": "Innovation Tour — Kochi",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "startTime": "11:00",
-    "endTime": "13:00",
-    "category": "startup",
-    "venue": "Integrated Startup Complex, Kalamassery",
-    "city": "Kochi",
-    "organizer": "Kerala Startup Mission, in association with Tech Keralam",
-    "blurb": "An innovation-tour session for aspiring entrepreneurs, innovators, students and startup enthusiasts to explore Kerala’s startup ecosystem.",
-    "tags": [],
-    "url": "https://pr.linkedin.com/company/kerala-startup-mission",
-    "registerUrl": "https://lnkd.in/gkKBM9MX",
-    "sourceUrls": [
-      "https://pr.linkedin.com/company/kerala-startup-mission"
-    ],
-    "sourceIds": [
-      "openai-web-discovery"
-    ],
-    "firstSeenAt": "2026-12-03"
-  },
-  {
     "id": "gdg-cochin-events-details-google-gdg-cochin-presents-devfest-kochi-26",
     "title": "Devfest Kochi 26",
     "start": "2026-12-06",
@@ -528,10 +505,12 @@
     "url": "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/",
     "registerUrl": "https://konfhub.com/devfest-kochi-26",
     "sourceUrls": [
-      "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/"
+      "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/",
+      "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26"
     ],
     "sourceIds": [
-      "gdg-cochin"
+      "gdg-cochin",
+      "openai-web-discovery"
     ],
     "firstSeenAt": "2026-11-19"
   },
@@ -787,25 +766,23 @@
     "firstSeenAt": "2026-11-19"
   },
   {
-    "id": "web-maker-faire-kochi-2027-feffe56107",
-    "title": "Maker Faire Kochi 2027",
-    "start": "2027-02-05",
-    "end": "2027-02-06",
-    "startTime": "03:30",
-    "endTime": "12:30",
+    "id": "web-techspectations-2027-75b84a8204",
+    "title": "Techspectations 2027",
+    "start": "2027-01-29",
+    "end": "2027-01-29",
     "category": "startup",
-    "venue": "The Grounds @ Chakola Mill",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
-    "blurb": "Kerala’s first licensed Maker Faire. A festival of invention, creativity and hands-on learning in Kochi, 5–6 February 2027, at The Grounds @ Chakola Mill. Built together by TinkerHub Foundation, MakerGram and Kerala Startup Mission.",
+    "venue": "Le Meridien",
+    "city": "Kochi, Kerala",
+    "organizer": "Manorama Online",
+    "blurb": "Technology summit featuring technology leaders, future business discussions and emerging startup founders.",
     "tags": [],
-    "url": "https://makerfaire.in/",
+    "url": "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html",
     "sourceUrls": [
-      "https://makerfaire.in/"
+      "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html"
     ],
     "sourceIds": [
       "openai-web-discovery"
     ],
-    "firstSeenAt": "2026-12-03"
+    "firstSeenAt": "2026-12-04"
   }
 ]

@@ -181,23 +181,23 @@
   },
   {
     "candidate": {
-      "title": "Make-A-Ton 9.0",
+      "title": "Odoo × Make-A-Ton 9.0 Kochi Hackathon 2026",
       "start": "2026-12-19",
       "end": "2026-12-20",
       "startTime": null,
       "endTime": null,
-      "venue": "Cochin University of Science and Technology (CUSAT), Kalamassery",
+      "venue": "Cochin University of Science and Technology (CUSAT)",
       "city": "Kochi, Kerala",
-      "organizer": "CITTIC, CUSAT, in collaboration with Odoo",
-      "description": "24-hour hiring hackathon for developers and builders, supporting prototypes, technical collaboration and startup-oriented innovation.",
-      "categoryHint": "hackathon / startup technology",
+      "organizer": "Make-A-Ton, in collaboration with Odoo",
+      "description": "Hiring hackathon open to student participants; the organizer page states that registration is available and the event runs on December 19–20, 2026 at CUSAT, Kochi.",
+      "categoryHint": "college hackathon",
       "evidenceUrl": "https://www.makeaton.in/",
-      "registrationUrl": null,
+      "registrationUrl": "https://www.makeaton.in/",
       "sourceKind": "official_event_page",
-      "confidence": 0.97
+      "confidence": 0.96
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-11-30"
+    "discoveredAt": "2026-12-04"
   },
   {
     "candidate": {
@@ -281,26 +281,6 @@
   },
   {
     "candidate": {
-      "title": "TEKNOVA ’26",
-      "start": "2026-12-02",
-      "end": "2026-12-03",
-      "startTime": "09:00",
-      "endTime": null,
-      "venue": "KMM College of Arts and Science, Thrikkakara",
-      "city": "Kochi",
-      "organizer": "Department of MCA, KMM College of Arts and Science",
-      "description": "Two-day technology and innovation festival featuring an ideathon, debugging competitions, interactive exhibitions and creative technology activities. The dated event listing identifies the Kochi-area venue and organizer.",
-      "categoryHint": "technology festival; ideathon; creative technology",
-      "evidenceUrl": "https://campuzine.com/campus_connect/teknova-26/",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.89
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-10-20"
-  },
-  {
-    "candidate": {
       "title": "Make-A-Ton 9.0 — Odoo × CUSAT Hiring Hackathon",
       "start": "2026-12-19",
       "end": "2026-12-20",
@@ -324,20 +304,20 @@
       "title": "Hack For Tomorrow 2026",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Government Model Engineering College, Thrikkakara, Edappally, Kochi, Kerala 682021",
-      "city": "Kochi",
-      "organizer": "Excel MEC / Government Model Engineering College",
-      "description": "24-hour hackathon held as part of Excel 2026, the annual techno-managerial fest of Government Model Engineering College.",
-      "categoryHint": "hackathon",
+      "startTime": "10:00",
+      "endTime": "10:00",
+      "venue": "Government Model Engineering College, Thrikkakara",
+      "city": "Kochi, Kerala",
+      "organizer": "Excel, Government Model Engineering College",
+      "description": "24-hour offline hackathon for teams of 2–4. The official event page states that registration is through Devfolio and that the event takes place on January 2–3, 2027 at Government Model Engineering College, Thrikkakara, Kochi.",
+      "categoryHint": "college coding hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
-      "registrationUrl": null,
+      "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-03"
+    "discoveredAt": "2026-12-04"
   },
   {
     "candidate": {
@@ -541,26 +521,6 @@
   },
   {
     "candidate": {
-      "title": "TEKNOVA ’26",
-      "start": "2026-12-02",
-      "end": "2026-12-03",
-      "startTime": "09:00",
-      "endTime": null,
-      "venue": "KMM College of Arts and Science, Thrikkakara",
-      "city": "Kochi",
-      "organizer": "Department of MCA, KMM College of Arts and Science",
-      "description": "Two-day technology and innovation festival featuring an ideathon, debugging competitions, exhibitions and creative contests.",
-      "categoryHint": "technology / creative-tech",
-      "evidenceUrl": "https://campuzine.com/event/teknova-26/",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.83
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-10-31"
-  },
-  {
-    "candidate": {
       "title": "Cognicraft 2026",
       "start": "2026-12-12",
       "end": "2026-12-13",
@@ -644,20 +604,20 @@
       "title": "Maker Faire Kochi 2027",
       "start": "2027-02-05",
       "end": "2027-02-06",
-      "startTime": "09:00",
+      "startTime": null,
       "endTime": null,
       "venue": "The Grounds @ Chakola Mill",
       "city": "Kochi, Kerala",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public festival of invention, creativity and hands-on learning, featuring makers, inventors, engineers, hobbyists and hardware startups.",
-      "categoryHint": "maker; creative-tech; startups",
+      "description": "Public maker and creative-technology festival with hands-on workshops, live demonstrations and project exhibits. The official page states that admission is free and open to the public on February 5–6, 2027.",
+      "categoryHint": "maker / creative technology",
       "evidenceUrl": "https://makerfaire.in/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-02"
+    "discoveredAt": "2026-12-04"
   },
   {
     "candidate": {
