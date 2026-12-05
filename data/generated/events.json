@@ -598,6 +598,28 @@
     "firstSeenAt": "2026-11-19"
   },
   {
+    "id": "web-ai-meetup-and-networking-e9071b672d",
+    "title": "AI Meetup and Networking",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "startTime": "09:30",
+    "endTime": "12:30",
+    "category": "ai",
+    "venue": "Saints & Masters",
+    "city": "Kakkanad",
+    "organizer": "Kochi AI User Group",
+    "blurb": "AI is moving fast. While many teams are experimenting with AI agents, only a few are successfully building secure, reliable, and scalable AI solutions that",
+    "tags": [],
+    "url": "https://www.meetup.com/kochi-ai-user-group/events/317449630/",
+    "sourceUrls": [
+      "https://meetup.com/kochi-ai-user-group/events/317449630"
+    ],
+    "sourceIds": [
+      "openai-web-discovery"
+    ],
+    "firstSeenAt": "2026-12-06"
+  },
+  {
     "id": "tinkerhub-events-1o5z0006c4",
     "title": "Maker Thursday: Prototype Mastery",
     "start": "2026-12-17",
@@ -623,6 +645,28 @@
       "tinkerhub-events"
     ],
     "firstSeenAt": "2026-11-19"
+  },
+  {
+    "id": "web-global-ai-nights-b1b085dda9",
+    "title": "Global AI Nights",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "startTime": "18:00",
+    "endTime": "20:30",
+    "category": "ai",
+    "venue": "Jain University Kochi",
+    "city": "Kochi",
+    "organizer": "Kerala Microsoft Technology Meetup",
+    "blurb": "Cold winter nights. Warm community conversations. Global AI Nights is a worldwide series of community evenings run by Global AI chapters from November to J",
+    "tags": [],
+    "url": "https://www.meetup.com/kmug-meetup/events/317654502/",
+    "sourceUrls": [
+      "https://meetup.com/kmug-meetup/events/317654502"
+    ],
+    "sourceIds": [
+      "openai-web-discovery"
+    ],
+    "firstSeenAt": "2026-12-06"
   },
   {
     "id": "tinkerhub-events-ge8u7vkzzq",
@@ -760,27 +804,5 @@
       "tinkerhub-events"
     ],
     "firstSeenAt": "2026-11-19"
-  },
-  {
-    "id": "web-maker-faire-kochi-2027-feffe56107",
-    "title": "Maker Faire Kochi 2027",
-    "start": "2027-02-05",
-    "end": "2027-02-06",
-    "startTime": "03:30",
-    "endTime": "12:30",
-    "category": "startup",
-    "venue": "The Grounds @ Chakola Mill",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
-    "blurb": "Kerala’s first licensed Maker Faire. A festival of invention, creativity and hands-on learning in Kochi, 5–6 February 2027, at The Grounds @ Chakola Mill. Built together by TinkerHub Foundation, MakerGram and Kerala Startup Mission.",
-    "tags": [],
-    "url": "https://makerfaire.in/",
-    "sourceUrls": [
-      "https://makerfaire.in/"
-    ],
-    "sourceIds": [
-      "openai-web-discovery"
-    ],
-    "firstSeenAt": "2026-12-05"
   }
 ]

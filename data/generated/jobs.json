@@ -104,6 +104,19 @@
     "firstSeenAt": "2026-12-05"
   },
   {
+    "id": "infopark-412-27219",
+    "title": ".NET & Angular Software Developer",
+    "company": "Onesoft Technologies LLP",
+    "postedAt": "2026-12-05",
+    "deadlineAt": "2026-12-15",
+    "location": "Infopark, Kochi",
+    "category": "engineering",
+    "detailUrl": "https://infopark.in/company-jobs/details/412/27219",
+    "sourceUrl": "https://infopark.in/companies-job",
+    "sourceId": "infopark-jobs",
+    "firstSeenAt": "2026-12-06"
+  },
+  {
     "id": "infopark-107-27191",
     "title": "Junior Engineer– Rebar Detailing",
     "company": "Advenser Engineering Services Private Limited",
@@ -190,84 +203,6 @@
     "location": "Infopark, Kochi",
     "category": "devops-cloud",
     "detailUrl": "https://infopark.in/company-jobs/details/277/27202",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-05"
-  },
-  {
-    "id": "infopark-312-27184",
-    "title": "Sr.DevOps Engineer",
-    "company": "2Base Technologies Pvt Ltd",
-    "postedAt": "2026-12-04",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "devops-cloud",
-    "detailUrl": "https://infopark.in/company-jobs/details/312/27184",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-05"
-  },
-  {
-    "id": "infopark-312-27185",
-    "title": "Business Development Manager",
-    "company": "2Base Technologies Pvt Ltd",
-    "postedAt": "2026-12-04",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/312/27185",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-05"
-  },
-  {
-    "id": "infopark-312-27186",
-    "title": "Marketing & Growth Lead",
-    "company": "2Base Technologies Pvt Ltd",
-    "postedAt": "2026-12-04",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/312/27186",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-05"
-  },
-  {
-    "id": "infopark-312-27187",
-    "title": "Product Manager",
-    "company": "2Base Technologies Pvt Ltd",
-    "postedAt": "2026-12-04",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "product",
-    "detailUrl": "https://infopark.in/company-jobs/details/312/27187",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-05"
-  },
-  {
-    "id": "infopark-312-27188",
-    "title": "B2B Content Specialist",
-    "company": "2Base Technologies Pvt Ltd",
-    "postedAt": "2026-12-04",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/312/27188",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-05"
-  },
-  {
-    "id": "infopark-312-27189",
-    "title": "Sr. Business Analyst",
-    "company": "2Base Technologies Pvt Ltd",
-    "postedAt": "2026-12-04",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "product",
-    "detailUrl": "https://infopark.in/company-jobs/details/312/27189",
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-12-05"
@@ -883,19 +818,6 @@
     "firstSeenAt": "2026-12-02"
   },
   {
-    "id": "infopark-189-27113",
-    "title": "Business Development Executive",
-    "company": "GALTech Technologies Pvt Ltd",
-    "postedAt": "2026-12-01",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/189/27113",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-02"
-  },
-  {
     "id": "infopark-268-27115",
     "title": "Telecaller (Female)",
     "company": "Techware Lab Pvt.Ltd",
@@ -1125,19 +1047,6 @@
     "location": "Infopark, Kochi",
     "category": "other",
     "detailUrl": "https://infopark.in/company-jobs/details/132/27072",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-28"
-  },
-  {
-    "id": "infopark-232-27070",
-    "title": "Graphic Designer + AI Video Creator",
-    "company": "Viewy Digital P(Ltd)",
-    "postedAt": "2026-11-28",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "ai-data",
-    "detailUrl": "https://infopark.in/company-jobs/details/232/27070",
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-11-28"
@@ -1468,19 +1377,6 @@
     "firstSeenAt": "2026-11-25"
   },
   {
-    "id": "infopark-95-27014",
-    "title": "SENIOR TECHNOLOGY SOLUTIONS CONSULTANT",
-    "company": "Aabasoft Technologies India Private Limited",
-    "postedAt": "2026-11-25",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/95/27014",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-25"
-  },
-  {
     "id": "dodge-workable-da72cd9e2d",
     "title": "Senior QA Engineer",
     "company": "Dodge Construction Network",
@@ -1726,19 +1622,6 @@
     "firstSeenAt": "2026-11-23"
   },
   {
-    "id": "infopark-354-26959",
-    "title": "Compliance Analyst – ISO 27001 / SOC 2 / HIPAA",
-    "company": "ORTHOFX PRIVATE LIMITED",
-    "postedAt": "2026-11-22",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "engineering",
-    "detailUrl": "https://infopark.in/company-jobs/details/354/26959",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-22"
-  },
-  {
     "id": "infopark-396-26953",
     "title": "GRAPHIC DESIGNER cum VIDEO EDITOR (AI tools Expertise)",
     "company": "Merabt Technologies Private Limited",
@@ -1776,19 +1659,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-11-21"
-  },
-  {
-    "id": "infopark-189-26931",
-    "title": "HR Manager",
-    "company": "GALTech Technologies Pvt Ltd",
-    "postedAt": "2026-11-20",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/189/26931",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-20"
   },
   {
     "id": "infopark-390-26938",
@@ -2020,19 +1890,6 @@
     "location": "Infopark, Kochi",
     "category": "ai-data",
     "detailUrl": "https://infopark.in/company-jobs/details/401/26890",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-19"
-  },
-  {
-    "id": "infopark-58-26871",
-    "title": "Marketing Trainee(Paid)- Digital Marketing and Branding",
-    "company": "Nuvento Systems Private Limited",
-    "postedAt": "2026-11-18",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "internship",
-    "detailUrl": "https://infopark.in/company-jobs/details/58/26871",
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-11-19"
@@ -2292,19 +2149,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-11-19"
-  },
-  {
-    "id": "infopark-95-26706",
-    "title": "Operations Executive (Fresher)",
-    "company": "Aabasoft Technologies India Private Limited",
-    "postedAt": "2026-11-10",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/95/26706",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-30"
   },
   {
     "id": "infopark-95-26707",
@@ -2578,19 +2422,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-11-03"
-  },
-  {
-    "id": "infopark-189-26533",
-    "title": "AI, Data Science & Full Stack Trainer Cum Developer",
-    "company": "GALTech Technologies Pvt Ltd",
-    "postedAt": "2026-11-02",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "ai-data",
-    "detailUrl": "https://infopark.in/company-jobs/details/189/26533",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-02"
   },
   {
     "id": "infopark-428-26534",
@@ -3185,19 +3016,6 @@
     "firstSeenAt": "2026-09-18"
   },
   {
-    "id": "infopark-103-25498",
-    "title": "Lead AI Engineer",
-    "company": "Experion Technologies",
-    "postedAt": "2026-09-17",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "ai-data",
-    "detailUrl": "https://infopark.in/company-jobs/details/103/25498",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-19"
-  },
-  {
     "id": "infopark-164-25507",
     "title": "Talent Acquisition Intern",
     "company": "WORKSENT TECHNOLOGIES PVT LTD",
@@ -3235,19 +3053,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-09-17"
-  },
-  {
-    "id": "infopark-103-25466",
-    "title": "MS Fabric Lead",
-    "company": "Experion Technologies",
-    "postedAt": "2026-09-15",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/103/25466",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-19"
   },
   {
     "id": "infopark-103-25467",
@@ -3289,19 +3094,6 @@
     "firstSeenAt": "2026-12-02"
   },
   {
-    "id": "infopark-189-25415",
-    "title": "Telecaller Cum Business Development Executive",
-    "company": "GALTech Technologies Pvt Ltd",
-    "postedAt": "2026-09-10",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/189/25415",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-10-27"
-  },
-  {
     "id": "infopark-397-25395",
     "title": "Procurement Executive",
     "company": "In-Tech Group India Private Limited",
@@ -3313,32 +3105,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-12-02"
-  },
-  {
-    "id": "infopark-189-25382",
-    "title": "Digital Marketing Team Lead",
-    "company": "GALTech Technologies Pvt Ltd",
-    "postedAt": "2026-09-08",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/189/25382",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-10-27"
-  },
-  {
-    "id": "infopark-328-25333",
-    "title": "HR - Intern",
-    "company": "Daskalos virtual Academy pvt Limited",
-    "postedAt": "2026-09-04",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "internship",
-    "detailUrl": "https://infopark.in/company-jobs/details/328/25333",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-27"
   },
   {
     "id": "infopark-450-25306",
@@ -3364,19 +3130,6 @@
     "sourceUrl": "https://api.lever.co/v0/postings/paytmpayments?mode=json&location=Kochi%2C%20Kerala",
     "sourceId": "paytm-payments-kochi-lever",
     "firstSeenAt": "2026-09-03"
-  },
-  {
-    "id": "infopark-189-25271",
-    "title": "Content Strategist",
-    "company": "GALTech Technologies Pvt Ltd",
-    "postedAt": "2026-09-02",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/189/25271",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-10-27"
   },
   {
     "id": "infopark-352-25273",
@@ -3454,32 +3207,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-12-02"
-  },
-  {
-    "id": "infopark-189-25158",
-    "title": "Performance Marketing Specialist(2+)",
-    "company": "GALTech Technologies Pvt Ltd",
-    "postedAt": "2026-08-21",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/189/25158",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-10-27"
-  },
-  {
-    "id": "infopark-189-25163",
-    "title": "Senior Digital Marketing Specialist(2+)",
-    "company": "GALTech Technologies Pvt Ltd",
-    "postedAt": "2026-08-21",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/189/25163",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-10-27"
   },
   {
     "id": "infopark-36-25162",
@@ -3580,19 +3307,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-11-19"
-  },
-  {
-    "id": "infopark-189-25059",
-    "title": "Digital Marketing Executive",
-    "company": "GALTech Technologies Pvt Ltd",
-    "postedAt": "2026-08-12",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/189/25059",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-04"
   },
   {
     "id": "infopark-95-25017",
@@ -3810,19 +3524,6 @@
     "sourceUrl": "https://api.lever.co/v0/postings/paytmpayments?mode=json&location=Kochi%2C%20Kerala",
     "sourceId": "paytm-payments-kochi-lever",
     "firstSeenAt": "2026-08-23"
-  },
-  {
-    "id": "infopark-189-24333",
-    "title": "AI & Data Science Trainer Cum Developer",
-    "company": "GALTech Technologies Pvt Ltd",
-    "postedAt": "2026-06-25",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "ai-data",
-    "detailUrl": "https://infopark.in/company-jobs/details/189/24333",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-10-31"
   },
   {
     "id": "infopark-85-24330",
@@ -4964,19 +4665,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-12-02"
-  },
-  {
-    "id": "infopark-460-20569",
-    "title": "Junior Content Creator",
-    "company": "MarketBytes WebWorks Private Limited",
-    "postedAt": "2025-09-27",
-    "deadlineAt": "2026-12-05",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/460/20569",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-19"
   },
   {
     "id": "infopark-439-20547",

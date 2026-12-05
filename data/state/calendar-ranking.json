@@ -21,11 +21,25 @@
       "reason": "The annual Space Carnival offers the broadest community programming and public interest among the listed Kochi events.",
       "model": "gpt-5.6-luna",
       "rankedAt": "2026-12-04T19:10:37.558Z"
+    },
+    "2026-12-12": {
+      "signature": "32463316b30455a80d642d1e85017cd762adf8cebee433a606e91391eb308c27",
+      "eventId": "tinkerhub-events-cauuxbtzxy",
+      "reason": "A Kochi hackathon with hands-on participation and broad appeal for the local technology community.",
+      "model": "gpt-5.6-luna",
+      "rankedAt": "2026-12-05T19:19:44.381Z"
+    },
+    "2026-12-17": {
+      "signature": "2ad35bb6bd6f397a799b05c5359af8d73ca28323f615c9dfa1a8b89b13d15c32",
+      "eventId": "tinkerhub-events-1o5z0006c4",
+      "reason": "A free, practical Kochi meetup focused on hardware prototyping decisions and methods.",
+      "model": "gpt-5.6-luna",
+      "rankedAt": "2026-12-05T19:19:44.381Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 592,
-    "outputTokens": 64
+    "inputTokens": 673,
+    "outputTokens": 106
   }
 }

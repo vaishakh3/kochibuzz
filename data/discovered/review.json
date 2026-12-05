@@ -306,38 +306,18 @@
       "end": "2027-01-03",
       "startTime": null,
       "endTime": null,
-      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
-      "city": "Kochi, Kerala",
-      "organizer": "Excel 2026, Government Model Engineering College",
-      "description": "24-hour hackathon focused on building technical solutions to real-world problems. Registration is handled through Devfolio.",
-      "categoryHint": "hackathon",
+      "venue": "Government Model Engineering College, Thrikkakara, Edappally, Kochi, Kerala",
+      "city": "Kochi",
+      "organizer": "Excel MEC / Government Model Engineering College",
+      "description": "24-hour hackathon focused on collaborative technical problem-solving, innovation, mentorship and networking.",
+      "categoryHint": "maker/hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-05"
-  },
-  {
-    "candidate": {
-      "title": "bi0s Meetup",
-      "start": "2026-12-05",
-      "end": null,
-      "startTime": null,
-      "endTime": null,
-      "venue": "TinkerSpace, Kochi area",
-      "city": "Kochi",
-      "organizer": "bi0s / TinkerHub / TinkerSpace",
-      "description": "Public cybersecurity and technology meetup listed on the TinkerSpace upcoming-events calendar.",
-      "categoryHint": "cybersecurity / technology meetup",
-      "evidenceUrl": "https://tinkerhub.org/tinkerspace",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.78
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-10-23"
+    "discoveredAt": "2026-12-06"
   },
   {
     "candidate": {
@@ -606,18 +586,18 @@
       "end": "2027-02-06",
       "startTime": null,
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill",
-      "city": "Kochi, Kerala",
+      "venue": "The Grounds @ Chakola Mill, Kochi, Kerala",
+      "city": "Kochi",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public maker and creative-technology festival with hands-on workshops, live demonstrations and project exhibits. The official page states that admission is free and open to the public on February 5–6, 2027.",
-      "categoryHint": "maker / creative technology",
+      "description": "Public festival of invention, creativity and hands-on learning featuring makers, engineers, students, hobbyists and hardware startups.",
+      "categoryHint": "maker/creative-tech",
       "evidenceUrl": "https://makerfaire.in/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-04"
+    "discoveredAt": "2026-12-06"
   },
   {
     "candidate": {
@@ -837,26 +817,6 @@
       "confidence": 0.78
     },
     "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-24"
-  },
-  {
-    "candidate": {
-      "title": "Kochi GraphQL",
-      "start": "2026-12-05",
-      "end": null,
-      "startTime": "09:00",
-      "endTime": "13:00",
-      "venue": "IBM Kochi",
-      "city": "Kochi, Kerala",
-      "organizer": "GraphQL Kerala",
-      "description": "In-person GraphQL community meetup covering GraphQL, AI agents, MCP and modern API development. Registration required.",
-      "categoryHint": "technology meetup",
-      "evidenceUrl": "https://beta.guild.host/events/kochi-graphql-czz18x",
-      "registrationUrl": "https://beta.guild.host/events/kochi-graphql-czz18x",
-      "sourceKind": "official_event_page",
-      "confidence": 0.88
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-11-24"
   },
   {
@@ -1221,26 +1181,6 @@
   },
   {
     "candidate": {
-      "title": "Innovation Tour – Kochi",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "venue": "Integrated Startup Complex, Kalamassery",
-      "city": "Kochi, Kerala",
-      "organizer": "Kerala Startup Mission, in association with Tech Keralam",
-      "description": "A startup-ecosystem visit for aspiring entrepreneurs, innovators, students and startup enthusiasts to explore Kerala’s innovation infrastructure and connect with the entrepreneurial community.",
-      "categoryHint": "startup / innovation ecosystem",
-      "evidenceUrl": "https://id.linkedin.com/company/kerala-startup-mission",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.95
-    },
-    "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-11-30"
-  },
-  {
-    "candidate": {
       "title": "Techspectations 2027",
       "start": "2027-01-29",
       "end": null,
@@ -1298,5 +1238,45 @@
     },
     "reason": "This is already covered by an existing calendar event.",
     "discoveredAt": "2026-12-05"
+  },
+  {
+    "candidate": {
+      "title": "Start It Up Edition III",
+      "start": "2026-12-12",
+      "end": "2027-03-06",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Rajagiri School of Engineering and Technology (RSET), Kakkanad, Kochi; online component also listed",
+      "city": "Kochi",
+      "organizer": "IIC RSET",
+      "description": "Entrepreneurship programme with founder, investor and domain-expert sessions, workshops and pitch events aimed at developing student ideas into companies.",
+      "categoryHint": "startup/founder",
+      "evidenceUrl": "https://techsnap.in/events/start-it-up-edition-iil-4c5049f1",
+      "registrationUrl": null,
+      "sourceKind": "organizer_page",
+      "confidence": 0.7
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-06"
+  },
+  {
+    "candidate": {
+      "title": "Zynd GTM Agents Hackathon — Build the Future of AI-Powered GTM",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Venue to be announced",
+      "city": "Kochi-area venue not specified in the public listing",
+      "organizer": "Abhinav Gupta and Chandan Kumar",
+      "description": "24-hour hybrid hackathon focused on building AI agents for lead intelligence, market research, GTM automation, personalized outreach, growth analytics and related workflows. The listing does not provide a Kochi-area venue, so it does not meet the requested venue requirement.",
+      "categoryHint": "AI hackathon",
+      "evidenceUrl": "https://luma.com/dz50bvgp",
+      "registrationUrl": "https://luma.com/dz50bvgp",
+      "sourceKind": "official_event_page",
+      "confidence": 0.55
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-06"
   }
 ]
