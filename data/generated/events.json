@@ -476,12 +476,10 @@
     "url": "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/",
     "registerUrl": "https://konfhub.com/devfest-kochi-26",
     "sourceUrls": [
-      "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/",
-      "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26"
+      "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/"
     ],
     "sourceIds": [
-      "gdg-cochin",
-      "openai-web-discovery"
+      "gdg-cochin"
     ],
     "firstSeenAt": "2026-11-19"
   },
@@ -791,23 +789,25 @@
     "firstSeenAt": "2026-11-19"
   },
   {
-    "id": "web-techspectations-2027-75b84a8204",
-    "title": "Techspectations 2027",
-    "start": "2027-01-29",
-    "end": "2027-01-29",
+    "id": "web-maker-faire-kochi-2027-feffe56107",
+    "title": "Maker Faire Kochi 2027",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "startTime": "03:30",
+    "endTime": "12:30",
     "category": "startup",
-    "venue": "Le Meridien",
-    "city": "Kochi, Kerala",
-    "organizer": "Manorama Online",
-    "blurb": "Technology summit featuring technology leaders, future business discussions and emerging startup founders.",
+    "venue": "The Grounds @ Chakola Mill",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
+    "blurb": "Kerala’s first licensed Maker Faire. A festival of invention, creativity and hands-on learning in Kochi, 5–6 February 2027, at The Grounds @ Chakola Mill. Built together by TinkerHub Foundation, MakerGram and Kerala Startup Mission.",
     "tags": [],
-    "url": "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html",
+    "url": "https://makerfaire.in/",
     "sourceUrls": [
-      "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html"
+      "https://makerfaire.in/"
     ],
     "sourceIds": [
       "openai-web-discovery"
     ],
-    "firstSeenAt": "2026-12-04"
+    "firstSeenAt": "2026-12-05"
   }
 ]

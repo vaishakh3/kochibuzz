@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-04T09:45:32.144Z",
-  "queryCursor": 7,
+  "lastRunAt": "2026-12-05T01:52:24.312Z",
+  "queryCursor": 1,
   "seenUrls": {
     "https://ethkochi.devfolio.co/": "2026-08-31",
     "https://hackp.kerala.gov.in/schedule": "2026-10-05",
@@ -131,7 +131,7 @@
     "https://inmycity.today/": "2026-10-21",
     "https://devinhacks.in/": "2026-10-24",
     "https://huddleglobal.co.in/technology": "2026-10-21",
-    "https://hft.excelmec.org/": "2026-12-04",
+    "https://hft.excelmec.org/": "2026-12-05",
     "https://tinkerhub.org/tinkerspace": "2026-10-23",
     "https://mybzz.com/business-events/fvsko1": "2026-11-05",
     "https://luma.com/uugxqprx": "2026-10-24",
@@ -144,7 +144,7 @@
     "https://bitexindia.com/events": "2026-10-27",
     "https://arinjo.in/events/make-a-ton-9-0": "2026-10-28",
     "https://allai.events/event/bld-day-cochin": "2026-10-28",
-    "https://pacc.fsai.in/": "2026-11-22",
+    "https://pacc.fsai.in/": "2026-12-05",
     "https://events.bluecloude.com/register": "2026-10-28",
     "https://kreepaexpo.com/": "2026-10-28",
     "https://db.devcraftkit.com/category/tech": "2026-10-29",
@@ -171,7 +171,7 @@
     "https://aisc.theides.org/2026/index_files/AISC2026.pdf": "2026-11-05",
     "https://luma.com/opt4pve5": "2026-11-24",
     "https://communityday.awsugkochi.in/": "2026-11-21",
-    "https://makerfaire.in/": "2026-12-04",
+    "https://makerfaire.in/": "2026-12-05",
     "https://luma.com/n8n-kochi": "2026-11-22",
     "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26": "2026-12-04",
     "https://kochi2go.in/event/ai-meetup-and-networking-20261212-144c5d": "2026-11-30",
@@ -205,16 +205,17 @@
     "https://in.linkedin.com/in/awsugkochi": "2026-11-30",
     "https://linkedin.com/posts/adarsh-som-269639154_psus-government-industry-activity-7495457155907506176-5tFK": "2026-11-30",
     "https://id.linkedin.com/company/kerala-startup-mission": "2026-11-30",
-    "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html": "2026-12-04",
+    "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html": "2026-12-05",
     "https://sarc.net.in/Conference/50989/ICSEIT": "2026-12-02",
     "https://techspectations.com/": "2026-12-02",
     "https://meetup.com/global-ai-kochi/events/317654202": "2026-12-02",
-    "https://pr.linkedin.com/company/kerala-startup-mission": "2026-12-03"
+    "https://pr.linkedin.com/company/kerala-startup-mission": "2026-12-03",
+    "https://techspectations.com/attend.html": "2026-12-05"
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
     "searchCalls": 4,
-    "inputTokens": 29208,
-    "outputTokens": 1466
+    "inputTokens": 29209,
+    "outputTokens": 1226
   }
 }

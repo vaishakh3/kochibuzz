@@ -304,20 +304,20 @@
       "title": "Hack For Tomorrow 2026",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": "10:00",
-      "endTime": "10:00",
-      "venue": "Government Model Engineering College, Thrikkakara",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
       "city": "Kochi, Kerala",
-      "organizer": "Excel, Government Model Engineering College",
-      "description": "24-hour offline hackathon for teams of 2–4. The official event page states that registration is through Devfolio and that the event takes place on January 2–3, 2027 at Government Model Engineering College, Thrikkakara, Kochi.",
-      "categoryHint": "college coding hackathon",
+      "organizer": "Excel 2026, Government Model Engineering College",
+      "description": "24-hour hackathon focused on building technical solutions to real-world problems. Registration is handled through Devfolio.",
+      "categoryHint": "hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-04"
+    "discoveredAt": "2026-12-05"
   },
   {
     "candidate": {
@@ -428,16 +428,16 @@
       "endTime": null,
       "venue": "Grand Hyatt Kochi Bolgatty",
       "city": "Kochi, Kerala",
-      "organizer": "FSAI",
-      "description": "Technology conclave featuring technology-evolution discussions, panels, debates, implementation practices, standards and industry growth topics.",
-      "categoryHint": "technology / industry",
+      "organizer": "Food Safety and Allied Industries (FSAI)",
+      "description": "A technology-focused conclave featuring product launches, technology-evolution discussions, case studies, implementation sessions, standards, market challenges, networking and B2B meetings.",
+      "categoryHint": "Technology; product; smart city; infrastructure",
       "evidenceUrl": "https://www.pacc.fsai.in/",
-      "registrationUrl": "https://www.pacc.fsai.in/",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-11-22"
+    "discoveredAt": "2026-12-05"
   },
   {
     "candidate": {
@@ -1258,5 +1258,45 @@
     },
     "reason": "This is already covered by an existing calendar event.",
     "discoveredAt": "2026-12-02"
+  },
+  {
+    "candidate": {
+      "title": "Techspectations 2027",
+      "start": "2027-01-29",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "Le Méridien, Kochi",
+      "city": "Kochi, Kerala",
+      "organizer": "Manorama Online",
+      "description": "Technology summit covering AI, emerging technology, entrepreneurship, venture capital, product leadership and digital transformation.",
+      "categoryHint": "AI; product; startup; technology",
+      "evidenceUrl": "https://www.onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.98
+    },
+    "reason": "This is already covered by an existing calendar event.",
+    "discoveredAt": "2026-12-05"
+  },
+  {
+    "candidate": {
+      "title": "Techspectations 2027",
+      "start": "2027-01-29",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "Le Méridien, Kochi",
+      "city": "Kochi, Kerala",
+      "organizer": "Malayala Manorama, led by Manorama Digital",
+      "description": "One-day technology summit for business leaders, founders, investors, technology and product leaders, researchers and builders. Official ticketing is through QuicKerala.",
+      "categoryHint": "conference",
+      "evidenceUrl": "https://www.techspectations.com/attend.html",
+      "registrationUrl": "https://www.techspectations.com/attend.html",
+      "sourceKind": "official_event_page",
+      "confidence": 0.99
+    },
+    "reason": "This is already covered by an existing calendar event.",
+    "discoveredAt": "2026-12-05"
   }
 ]
