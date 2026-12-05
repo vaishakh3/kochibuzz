@@ -434,33 +434,6 @@
     "firstSeenAt": "2026-08-20"
   },
   {
-    "id": "tinkerhub-events-o9q2yei47q",
-    "title": "Football Auction & Jersey Reveal",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "startTime": "19:00",
-    "endTime": "20:00",
-    "category": "webdev",
-    "venue": "TinkerSpace, Kalamassery",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation",
-    "blurb": "Football auction and jersey reveal for Space Carnival at TinkerSpace Kochi.",
-    "tags": [
-      "TinkerHub",
-      "Meetup",
-      "Community Building"
-    ],
-    "url": "https://tinkerhub.org/events/O9Q2YEI47Q/football-auction-jersey-reveal",
-    "sourceUrls": [
-      "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/O9Q2YEI47Q/football-auction-jersey-reveal"
-    ],
-    "sourceIds": [
-      "tinkerhub-events"
-    ],
-    "firstSeenAt": "2026-12-03"
-  },
-  {
     "id": "gdg-cochin-events-details-google-gdg-cochin-presents-devfest-kochi-26",
     "title": "Devfest Kochi 26",
     "start": "2026-12-06",
