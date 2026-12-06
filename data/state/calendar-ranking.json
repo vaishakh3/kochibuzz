@@ -9,23 +9,16 @@
       "rankedAt": "2026-12-01T19:34:52.979Z"
     },
     "2026-12-19": {
-      "signature": "5f8eff422350feb516a8d7eaef981709a7d508a5a2ea2c5cb56e780199c18fbf",
+      "signature": "dfbbb610c06175af018d2af22d01a89a316cef24e07a9e0c23eb785c3faee8a9",
       "eventId": "tinkerhub-events-qqzp5ky91o",
-      "reason": "The annual Space Carnival offers the broadest community programming and public interest among the listed Kochi events.",
+      "reason": "The annual TinkerSpace carnival offers the broadest community appeal among the day’s Kochi events.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-04T19:10:37.558Z"
-    },
-    "2026-12-06": {
-      "signature": "51ea0bf207205976e73cff8b3ead3c29d9ff7fa501b58a798f540fef90e7d3ea",
-      "eventId": "gdg-cochin-events-details-google-gdg-cochin-presents-devfest-kochi-26",
-      "reason": "A confirmed full-day Kochi conference with workshops and talks on AI, cloud, Flutter and related technologies.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-06T10:28:53.498Z"
+      "rankedAt": "2026-12-06T19:19:38.027Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 487,
-    "outputTokens": 73
+    "inputTokens": 1131,
+    "outputTokens": 64
   }
 }

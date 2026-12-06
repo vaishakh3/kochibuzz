@@ -434,56 +434,6 @@
     "firstSeenAt": "2026-08-20"
   },
   {
-    "id": "gdg-cochin-events-details-google-gdg-cochin-presents-devfest-kochi-26",
-    "title": "Devfest Kochi 26",
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "startTime": "09:30",
-    "endTime": "17:00",
-    "category": "ai",
-    "venue": "Jain University Kochi",
-    "city": "Kochi",
-    "organizer": "Google Developer Groups",
-    "blurb": "🚀 DevFest Kochi 2026 Kochi’s flagship community-led Google tech conference by GDG Kochi! Join developers & builders for hands-on workshops, expert talks on AI/Gemini, Flutter, Cloud & more. Build, Secure, Scale in the Agentic Era. Limited seats. Grab tickets now!",
-    "tags": [],
-    "url": "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/",
-    "registerUrl": "https://konfhub.com/devfest-kochi-26",
-    "sourceUrls": [
-      "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/"
-    ],
-    "sourceIds": [
-      "gdg-cochin"
-    ],
-    "firstSeenAt": "2026-11-19"
-  },
-  {
-    "id": "tinkerhub-events-gdkmph6yyv",
-    "title": "Carnival Mood x Gramasabha",
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "startTime": "19:00",
-    "endTime": "20:00",
-    "category": "webdev",
-    "venue": "TinkerSpace, Kalamassery",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation",
-    "blurb": "Carnival Mood x Gramasabha - this month's Gramasabha community meetup, Carnival edition. Sunday, Dec 6, 7:00-8:00 PM at TinkerSpace Kochi. Open to all.",
-    "tags": [
-      "TinkerHub",
-      "Meetup",
-      "Community Building"
-    ],
-    "url": "https://tinkerhub.org/events/GDKMPH6YYV/carnival-mood-x-gramasabha",
-    "sourceUrls": [
-      "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/GDKMPH6YYV/carnival-mood-x-gramasabha"
-    ],
-    "sourceIds": [
-      "tinkerhub-events"
-    ],
-    "firstSeenAt": "2026-12-03"
-  },
-  {
     "id": "tinkerhub-events-lf5htyxlri",
     "title": "The Enforcement Gap: Reimagining How Courts Secure Appearance",
     "start": "2026-12-11",
@@ -596,6 +546,33 @@
     "firstSeenAt": "2026-11-19"
   },
   {
+    "id": "tinkerhub-events-9ewublg160",
+    "title": "What's the Twist?: Pipe Cleaner Craft Workshop",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "category": "webdev",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "What's the twist? A fun, hands-on craft workshop where you'll learn to bend, twist and shape colourful pipe cleaners into different creations like flowers, animals, accessories and more. Participants will get to explore basic pipe cleaner crafting techniques, learn how to twist, ",
+    "tags": [
+      "TinkerHub",
+      "Workshop",
+      "Product Design"
+    ],
+    "url": "https://tinkerhub.org/events/9EWUBLG160/what-s-the-twist-pipe-cleaner-craft-workshop",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/9EWUBLG160/what-s-the-twist-pipe-cleaner-craft-workshop"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-12-07"
+  },
+  {
     "id": "tinkerhub-events-ge8u7vkzzq",
     "title": "Napkin to Narrative: Script Writing Workshop",
     "start": "2026-12-19",
@@ -621,6 +598,60 @@
       "tinkerhub-events"
     ],
     "firstSeenAt": "2026-12-05"
+  },
+  {
+    "id": "tinkerhub-events-ksdmb5ud3p",
+    "title": "Absolute Balloonary: Balloon Modelling Workshop",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "startTime": "16:00",
+    "endTime": "18:00",
+    "category": "webdev",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "Absolute Balloonary: a two-hour workshop on how to manipulate balloons into beings and things, with some activities sprinkled in between.",
+    "tags": [
+      "TinkerHub",
+      "Workshop",
+      "Product Design"
+    ],
+    "url": "https://tinkerhub.org/events/KSDMB5UD3P/absolute-balloonary-balloon-modelling-workshop",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/KSDMB5UD3P/absolute-balloonary-balloon-modelling-workshop"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-12-07"
+  },
+  {
+    "id": "tinkerhub-events-qjfz8iwjpa",
+    "title": "Bottle Got Art: Bottle Art Workshop",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "category": "webdev",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "Bottle Got Art: Unleash your creativity and transform ordinary bottles into beautiful works of art. Whether you're a beginner or an art enthusiast, everyone is welcome! No prior experience is needed, and all materials will be provided. Join us for two hours of colours, creativity",
+    "tags": [
+      "TinkerHub",
+      "Workshop",
+      "Product Design"
+    ],
+    "url": "https://tinkerhub.org/events/QJFZ8IWJPA/bottle-got-art-bottle-art-workshop",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/QJFZ8IWJPA/bottle-got-art-bottle-art-workshop"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-12-07"
   },
   {
     "id": "tinkerhub-events-qqzp5ky91o",
@@ -675,6 +706,33 @@
       "tinkerhub-events"
     ],
     "firstSeenAt": "2026-12-03"
+  },
+  {
+    "id": "tinkerhub-events-upijcseapf",
+    "title": "Get Lit: Candle Making Workshop",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "category": "webdev",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "Get Lit: Design a candle that’s uniquely yours. Mix custom scents, experiment with rich wax colors, and learn the art of hand pouring in a relaxed, beginner friendly session. Also learn how not to burn your hand while doing it (optional).",
+    "tags": [
+      "TinkerHub",
+      "Workshop",
+      "Product Design"
+    ],
+    "url": "https://tinkerhub.org/events/UPIJCSEAPF/get-lit-candle-making-workshop",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/UPIJCSEAPF/get-lit-candle-making-workshop"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-12-07"
   },
   {
     "id": "tinkerhub-events-1rh7babw5b",
