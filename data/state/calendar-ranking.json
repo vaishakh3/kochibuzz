@@ -1,13 +1,6 @@
 {
   "schemaVersion": 1,
   "decisions": {
-    "2026-12-06": {
-      "signature": "6b395a9e2e1df2beb8dcdbd9f9297305032552ff0ddc7a9dd802ee8d7e624b5b",
-      "eventId": "gdg-cochin-events-details-google-gdg-cochin-presents-devfest-kochi-26",
-      "reason": "A major Kochi developer conference offering workshops and talks across AI, cloud, Flutter and security.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-03T18:16:16.782Z"
-    },
     "2026-12-11": {
       "signature": "3098d6cb3f7115cea2a02aa3fb84e4e363911a7ffd4441758f31fa2f1369d7cb",
       "eventId": "tinkerhub-events-o631hcnnzx",
@@ -15,31 +8,24 @@
       "model": "gpt-5.6-luna",
       "rankedAt": "2026-12-01T19:34:52.979Z"
     },
-    "2026-12-12": {
-      "signature": "32463316b30455a80d642d1e85017cd762adf8cebee433a606e91391eb308c27",
-      "eventId": "tinkerhub-events-cauuxbtzxy",
-      "reason": "A Kochi hackathon with hands-on participation and broad appeal for the local technology community.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-05T19:19:44.381Z"
-    },
-    "2026-12-17": {
-      "signature": "2ad35bb6bd6f397a799b05c5359af8d73ca28323f615c9dfa1a8b89b13d15c32",
-      "eventId": "tinkerhub-events-1o5z0006c4",
-      "reason": "A free, practical Kochi meetup focused on hardware prototyping decisions and methods.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-05T19:19:44.381Z"
-    },
     "2026-12-19": {
       "signature": "5f8eff422350feb516a8d7eaef981709a7d508a5a2ea2c5cb56e780199c18fbf",
       "eventId": "tinkerhub-events-qqzp5ky91o",
       "reason": "The annual Space Carnival offers the broadest community programming and public interest among the listed Kochi events.",
       "model": "gpt-5.6-luna",
       "rankedAt": "2026-12-04T19:10:37.558Z"
+    },
+    "2026-12-06": {
+      "signature": "51ea0bf207205976e73cff8b3ead3c29d9ff7fa501b58a798f540fef90e7d3ea",
+      "eventId": "gdg-cochin-events-details-google-gdg-cochin-presents-devfest-kochi-26",
+      "reason": "A confirmed full-day Kochi conference with workshops and talks on AI, cloud, Flutter and related technologies.",
+      "model": "gpt-5.6-luna",
+      "rankedAt": "2026-12-06T10:28:53.498Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 673,
-    "outputTokens": 106
+    "inputTokens": 487,
+    "outputTokens": 73
   }
 }

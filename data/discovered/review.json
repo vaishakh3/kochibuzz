@@ -1246,15 +1246,15 @@
       "end": "2027-03-06",
       "startTime": null,
       "endTime": null,
-      "venue": "Rajagiri School of Engineering and Technology (RSET), Kakkanad, Kochi; online component also listed",
-      "city": "Kochi",
+      "venue": "In-person/Online, Kakkanad, Kochi",
+      "city": "Kakkanad, Kochi",
       "organizer": "IIC RSET",
-      "description": "Entrepreneurship programme with founder, investor and domain-expert sessions, workshops and pitch events aimed at developing student ideas into companies.",
-      "categoryHint": "startup/founder",
+      "description": "Entrepreneurship programme with workshops, pitch events, mentors, investors and domain experts.",
+      "categoryHint": "startup / entrepreneurship",
       "evidenceUrl": "https://techsnap.in/events/start-it-up-edition-iil-4c5049f1",
       "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.7
+      "sourceKind": "news_listing",
+      "confidence": 0.82
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-06"
@@ -1277,6 +1277,26 @@
       "confidence": 0.55
     },
     "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-06"
+  },
+  {
+    "candidate": {
+      "title": "COKPIT 2027 — Global Aviation GCC Leadership Summit",
+      "start": "2027-01-28",
+      "end": "2027-01-29",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Grand Hyatt Kochi Bolgatty",
+      "city": "Kochi",
+      "organizer": "Infopark Kerala",
+      "description": "A two-day aviation-technology and global capability-centre leadership summit announced for Kochi. The announcement describes participation by C-suite leaders, CIOs, CTOs and global delivery heads from major airlines.",
+      "categoryHint": "technology / aviation GCC / leadership summit",
+      "evidenceUrl": "https://www.linkedin.com/company/techkeralam/",
+      "registrationUrl": "https://www.thecokpit.com/",
+      "sourceKind": "social_post",
+      "confidence": 0.91
+    },
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-06"
   }
 ]
