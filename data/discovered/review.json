@@ -181,23 +181,23 @@
   },
   {
     "candidate": {
-      "title": "Odoo × Make-A-Ton 9.0 Kochi Hackathon 2026",
+      "title": "Make-A-Ton 9.0 — Odoo × CUSAT Hiring Hackathon",
       "start": "2026-12-19",
       "end": "2026-12-20",
       "startTime": null,
       "endTime": null,
-      "venue": "Cochin University of Science and Technology (CUSAT)",
+      "venue": "Cochin University of Science and Technology, Kalamassery",
       "city": "Kochi, Kerala",
-      "organizer": "Make-A-Ton, in collaboration with Odoo",
-      "description": "Hiring hackathon open to student participants; the organizer page states that registration is available and the event runs on December 19–20, 2026 at CUSAT, Kochi.",
-      "categoryHint": "college hackathon",
+      "organizer": "CUSAT Centre for Innovation, Technology Transfer and Industrial Collaboration (CITTIC) and Odoo",
+      "description": "A hackathon focused on innovation, collaboration and technical problem-solving at CUSAT.",
+      "categoryHint": "technology; hackathon; startup",
       "evidenceUrl": "https://www.makeaton.in/",
       "registrationUrl": "https://www.makeaton.in/",
       "sourceKind": "official_event_page",
       "confidence": 0.96
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-04"
+    "discoveredAt": "2026-12-07"
   },
   {
     "candidate": {
@@ -261,26 +261,6 @@
   },
   {
     "candidate": {
-      "title": "BITEX AI Summit 2026",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Kochi, Kerala; specific venue not stated on the public event page",
-      "city": "Kochi",
-      "organizer": "BITEX India",
-      "description": "AI summit with sessions, demos, panels, startup pitches, investor meetings and product-focused participation.",
-      "categoryHint": "AI / startups / product",
-      "evidenceUrl": "https://bitexindia.com/events/ai-summit-2026",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.86
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-10-28"
-  },
-  {
-    "candidate": {
       "title": "Make-A-Ton 9.0 — Odoo × CUSAT Hiring Hackathon",
       "start": "2026-12-19",
       "end": "2026-12-20",
@@ -306,18 +286,18 @@
       "end": "2027-01-03",
       "startTime": null,
       "endTime": null,
-      "venue": "Government Model Engineering College, Thrikkakara, Edappally, Kochi, Kerala",
-      "city": "Kochi",
-      "organizer": "Excel MEC / Government Model Engineering College",
-      "description": "24-hour hackathon focused on collaborative technical problem-solving, innovation, mentorship and networking.",
-      "categoryHint": "maker/hackathon",
+      "venue": "Government Model Engineering College, Thrikkakara",
+      "city": "Kochi, Kerala",
+      "organizer": "Excel 2026 / Government Model Engineering College",
+      "description": "A public, student-focused 24-hour hackathon. Registration is handled through Devfolio; the official page states that teams must register and may be shortlisted for the on-campus event.",
+      "categoryHint": "college coding hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
       "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-06"
+    "discoveredAt": "2026-12-07"
   },
   {
     "candidate": {
@@ -381,26 +361,6 @@
   },
   {
     "candidate": {
-      "title": "BITEX AI Summit 2026",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Kochi, Kerala",
-      "city": "Kochi",
-      "organizer": "BITEX India",
-      "description": "An AI summit for innovators, technology leaders, startups and investors.",
-      "categoryHint": "technology; AI; startup",
-      "evidenceUrl": "https://bitexindia.com/events",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.9
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-10-27"
-  },
-  {
-    "candidate": {
       "title": "PACC 2027",
       "start": "2027-02-25",
       "end": "2027-02-28",
@@ -418,26 +378,6 @@
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-05"
-  },
-  {
-    "candidate": {
-      "title": "ETGovernment National PSU Residential Summit ’26",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Crowne Plaza Hotel, Kochi, Kerala",
-      "city": "Kochi",
-      "organizer": "ETGovernment",
-      "description": "Three-day summit focused on public-sector transformation and next-generation technology, including digital capabilities, innovation and technology priorities.",
-      "categoryHint": "technology / digital transformation",
-      "evidenceUrl": "https://www.linkedin.com/posts/vandana-chaudhary-015113109_etpsu-etgovernment-nationalpsusummit-activity-7497606404237807616-hL8O",
-      "registrationUrl": null,
-      "sourceKind": "social_post",
-      "confidence": 0.9
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-10-30"
   },
   {
     "candidate": {
@@ -561,43 +501,23 @@
   },
   {
     "candidate": {
-      "title": "ET Government PSU Summit 2026",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "startTime": "13:00",
-      "endTime": "22:00",
-      "venue": "Crowne Plaza Kochi, Kundanoor Junction, Maradu",
-      "city": "Kochi, Kerala",
-      "organizer": "ETGovernment, The Economic Times",
-      "description": "Summit focused on technology-first and AI-ready enterprises, digital sovereignty, agentic AI, hybrid cloud, IIoT, data protection and cybersecurity.",
-      "categoryHint": "AI; cloud; cybersecurity; enterprise technology",
-      "evidenceUrl": "https://redis.io/events/et-government-psu-summit26/",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.84
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-05"
-  },
-  {
-    "candidate": {
       "title": "Maker Faire Kochi 2027",
       "start": "2027-02-05",
       "end": "2027-02-06",
-      "startTime": null,
+      "startTime": "09:00",
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill, Kochi, Kerala",
-      "city": "Kochi",
+      "venue": "The Grounds @ Chakola Mill",
+      "city": "Kochi, Kerala",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public festival of invention, creativity and hands-on learning featuring makers, engineers, students, hobbyists and hardware startups.",
-      "categoryHint": "maker/creative-tech",
+      "description": "A free public maker event with hands-on workshops, live demonstrations and technology-focused making activities. Public participation is stated on the official event page.",
+      "categoryHint": "maker / creative technology event",
       "evidenceUrl": "https://makerfaire.in/",
-      "registrationUrl": null,
+      "registrationUrl": "https://makerfaire.in/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-06"
+    "discoveredAt": "2026-12-07"
   },
   {
     "candidate": {
@@ -618,26 +538,6 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-11-21"
-  },
-  {
-    "candidate": {
-      "title": "DevFest Kochi 26",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "startTime": "09:30",
-      "endTime": "17:00",
-      "venue": "Jain University Kochi, Infopark",
-      "city": "Kochi",
-      "organizer": "GDG Cochin",
-      "description": "Developer conference covering AI, Gemini, Google AI Studio, Google Cloud, Firebase, Flutter, Android, web and agentic development.",
-      "categoryHint": "GDG / developer conference",
-      "evidenceUrl": "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26/",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.99
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-11-28"
   },
   {
     "candidate": {
@@ -941,26 +841,6 @@
   },
   {
     "candidate": {
-      "title": "DevFest Kochi 2026",
-      "start": "2026-12-06",
-      "end": null,
-      "startTime": "09:30",
-      "endTime": "17:00",
-      "venue": "Jain Infopark",
-      "city": "Kochi, Kerala",
-      "organizer": "Google Developer Groups Cochin",
-      "description": "Community-driven technology conference for developers and AI builders, featuring Google technologies, industry trends, workshops and networking.",
-      "categoryHint": "technology / developer conference / AI",
-      "evidenceUrl": "https://devfestkochi.in/",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.98
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-11-28"
-  },
-  {
-    "candidate": {
       "title": "COGNICRAFT 2026",
       "start": "2026-12-12",
       "end": "2026-12-13",
@@ -1161,26 +1041,6 @@
   },
   {
     "candidate": {
-      "title": "ETGovernment 10th National PSU Residential Summit 2026",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Crowne Plaza Hotel",
-      "city": "Kochi, Kerala",
-      "organizer": "ETGovernment",
-      "description": "A three-day summit focused on public-sector transformation, next-generation technology, digital leadership and technology resilience.",
-      "categoryHint": "enterprise technology / digital transformation",
-      "evidenceUrl": "https://www.linkedin.com/posts/adarsh-som-269639154_psus-government-industry-activity-7495457155907506176-5tFK",
-      "registrationUrl": null,
-      "sourceKind": "social_post",
-      "confidence": 0.89
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-11-30"
-  },
-  {
-    "candidate": {
       "title": "Techspectations 2027",
       "start": "2027-01-29",
       "end": null,
@@ -1221,23 +1081,23 @@
   },
   {
     "candidate": {
-      "title": "Techspectations 2027",
+      "title": "Techspectations 2027 — The Next Move",
       "start": "2027-01-29",
       "end": null,
       "startTime": null,
       "endTime": null,
       "venue": "Le Méridien, Kochi",
       "city": "Kochi, Kerala",
-      "organizer": "Malayala Manorama, led by Manorama Digital",
-      "description": "One-day technology summit for business leaders, founders, investors, technology and product leaders, researchers and builders. Official ticketing is through QuicKerala.",
-      "categoryHint": "conference",
+      "organizer": "Malayala Manorama / Manorama Digital",
+      "description": "A one-day technology summit for business leaders, founders, investors, technology and product leaders, researchers and builders.",
+      "categoryHint": "technology; startup; business",
       "evidenceUrl": "https://www.techspectations.com/attend.html",
       "registrationUrl": "https://www.techspectations.com/attend.html",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-05"
+    "reason": "Official page could not be fetched: TypeError: fetch failed",
+    "discoveredAt": "2026-12-07"
   },
   {
     "candidate": {

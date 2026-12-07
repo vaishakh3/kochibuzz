@@ -1,20 +1,19 @@
 [
   {
-    "id": "web-maker-faire-kochi-2027-feffe56107",
-    "title": "Maker Faire Kochi 2027",
-    "start": "2027-02-05",
-    "end": "2027-02-06",
-    "startTime": "03:30",
-    "endTime": "12:30",
-    "category": "startup",
-    "venue": "The Grounds @ Chakola Mill",
+    "id": "web-ieee-cs-syp-techx-cognicraft-2026-81ec498558",
+    "title": "IEEE CS SYP TechX CogniCraft 2026",
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "category": "hackathon",
+    "venue": "Rajagiri School of Engineering and Technology",
     "city": "Kochi",
-    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
-    "blurb": "Kerala’s first licensed Maker Faire. A festival of invention, creativity and hands-on learning in Kochi, 5–6 February 2027, at The Grounds @ Chakola Mill. Built together by TinkerHub Foundation, MakerGram and Kerala Startup Mission.",
+    "organizer": "Rajagiri School of Engineering and Technology",
+    "blurb": "A free, two-day residential solo hackathon in Kochi on 12-13 December 2026. Build an individual cognitive assistive technology project.",
     "tags": [],
-    "url": "https://makerfaire.in/",
+    "url": "https://techxcognicraft.online/",
+    "registerUrl": "https://luma.com/opt4pve5",
     "sourceUrls": [
-      "https://makerfaire.in/"
+      "https://techxcognicraft.vercel.app/"
     ],
     "sourceIds": [
       "openai-web-discovery"
