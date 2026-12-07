@@ -8,19 +8,19 @@
       "model": "gpt-5.6-luna",
       "rankedAt": "2026-12-01T19:34:52.979Z"
     },
-    "2026-12-19": {
-      "signature": "dfbbb610c06175af018d2af22d01a89a316cef24e07a9e0c23eb785c3faee8a9",
-      "eventId": "tinkerhub-events-qqzp5ky91o",
-      "reason": "The annual TinkerSpace carnival offers the broadest community appeal among the day’s Kochi events.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-06T19:19:38.027Z"
-    },
     "2026-12-12": {
       "signature": "96c51c6684209c6673f40f566164e6da01af860109ca696091fd0e3d06571029",
       "eventId": "tinkerhub-events-cauuxbtzxy",
       "reason": "A Kochi hackathon with established community backing and MLH support, offering broad participation and practical programming.",
       "model": "gpt-5.6-luna",
       "rankedAt": "2026-12-07T01:55:21.425Z"
+    },
+    "2026-12-19": {
+      "signature": "dfbbb610c06175af018d2af22d01a89a316cef24e07a9e0c23eb785c3faee8a9",
+      "eventId": "tinkerhub-events-qqzp5ky91o",
+      "reason": "The annual TinkerSpace carnival offers the broadest community appeal among the day’s Kochi events.",
+      "model": "gpt-5.6-luna",
+      "rankedAt": "2026-12-06T19:19:38.027Z"
     }
   },
   "lastUsage": {
