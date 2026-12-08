@@ -286,38 +286,38 @@
       "end": "2027-01-03",
       "startTime": null,
       "endTime": null,
-      "venue": "Government Model Engineering College, Thrikkakara",
+      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
       "city": "Kochi, Kerala",
-      "organizer": "Excel 2026 / Government Model Engineering College",
-      "description": "A public, student-focused 24-hour hackathon. Registration is handled through Devfolio; the official page states that teams must register and may be shortlisted for the on-campus event.",
-      "categoryHint": "college coding hackathon",
+      "organizer": "Excel MEC / Government Model Engineering College",
+      "description": "A 24-hour national-level hackathon focused on solving real-world problems with technical solutions. The official page states the event dates, Kochi venue and registration route.",
+      "categoryHint": "hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-07"
+    "discoveredAt": "2026-12-08"
   },
   {
     "candidate": {
-      "title": "Kerala Databricks Community Meetup",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
+      "title": "Hack For Tomorrow 2026",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
       "startTime": "10:00",
       "endTime": null,
-      "venue": "Trans Asia Cyber Park, Infopark & SmartCity",
-      "city": "Kakkanad, Kochi",
-      "organizer": "Kerala Databricks Community",
-      "description": "A public technology community meetup focused on Databricks and related data technologies.",
-      "categoryHint": "data / cloud technology meetup",
+      "venue": "Government Model Engineering College",
+      "city": "Thrikkakara, Kochi, Kerala",
+      "organizer": "Not stated on the evidence page",
+      "description": "Two-day hackathon listed for January 2–3, 2027.",
+      "categoryHint": "technology; software; product",
       "evidenceUrl": "https://kochi2go.in/events/tech",
       "registrationUrl": null,
       "sourceKind": "news_listing",
       "confidence": 0.62
     },
     "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-28"
+    "discoveredAt": "2026-12-08"
   },
   {
     "candidate": {
@@ -478,26 +478,6 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-11-04"
-  },
-  {
-    "candidate": {
-      "title": "International Conference on Big Data, IoT, Cyber Security and Information Technology (ICBDICSIT)",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Kochi, Kerala, India",
-      "city": "Kochi, Kerala",
-      "organizer": "IRAJ",
-      "description": "Conference covering big data, IoT, cybersecurity and information technology.",
-      "categoryHint": "Data; cybersecurity; IT",
-      "evidenceUrl": "https://www.conferencealerts.in/eventdetail/2276884",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.62
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-05"
   },
   {
     "candidate": {
@@ -961,23 +941,23 @@
   },
   {
     "candidate": {
-      "title": "Maker Thursday: Prototype Mastery",
-      "start": "2026-12-17",
-      "end": null,
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "venue": "TinkerSpace, Kalamassery",
+      "title": "COGNICRAFT 2026",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "startTime": "10:00",
+      "endTime": null,
+      "venue": "Rajagiri School of Engineering and Technology on December 12; Kochi Water Metro on December 13",
       "city": "Kochi, Kerala",
-      "organizer": "Fruitworks Electronics",
-      "description": "Open hardware-prototyping meetup covering microcontrollers, displays, batteries and power, PCB choices, module quality, a live hardware demonstration and Q&A.",
-      "categoryHint": "maker / hardware / prototyping",
+      "organizer": "RSET IEEE Student Branch in collaboration with Rajagiri School of Engineering and Technology",
+      "description": "Innovation event focused on designing cognitive assistive technologies for neurodivergent individuals, with cognitive software and physical cognitive-device tracks.",
+      "categoryHint": "AI; design; assistive technology; creative technology",
       "evidenceUrl": "https://eventnews.in/tech-events-in-kochi/",
       "registrationUrl": null,
       "sourceKind": "news_listing",
-      "confidence": 0.82
+      "confidence": 0.86
     },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-28"
+    "reason": "This is already covered by an existing calendar event.",
+    "discoveredAt": "2026-12-08"
   },
   {
     "candidate": {
@@ -1158,5 +1138,45 @@
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-06"
+  },
+  {
+    "candidate": {
+      "title": "Odoo x Make-A-Ton 9.0 Kochi Hackathon 2026",
+      "start": "2026-12-19",
+      "end": null,
+      "startTime": "07:00",
+      "endTime": null,
+      "venue": "Cochin University of Science and Technology",
+      "city": "Kochi, Kerala",
+      "organizer": "Odoo and Make-A-Ton",
+      "description": "Kochi hackathon listed for December 19, 2026.",
+      "categoryHint": "product; software; technology",
+      "evidenceUrl": "https://techsnap.in/hackathons/city/kochi",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.72
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-08"
+  },
+  {
+    "candidate": {
+      "title": "IGNITE 2.0",
+      "start": "2027-01-01",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "Grand Finale venue in Kochi, Kerala; exact venue not stated on the official page",
+      "city": "Kochi, Kerala",
+      "organizer": "I HUB School of Learning",
+      "description": "A national AI and Robotics ideathon whose offline grand finale is stated to take place in Kochi. The official page provides team registration, but does not state the exact finale date or venue; therefore this entry is excluded from the strict results.",
+      "categoryHint": "ideathon / AI and robotics",
+      "evidenceUrl": "https://www.ihubschooloflearning.ignite2.in/",
+      "registrationUrl": "https://www.ihubschooloflearning.ignite2.in/",
+      "sourceKind": "official_event_page",
+      "confidence": 0.2
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-08"
   }
 ]
