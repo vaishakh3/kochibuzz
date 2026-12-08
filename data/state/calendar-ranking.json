@@ -1,13 +1,6 @@
 {
   "schemaVersion": 1,
   "decisions": {
-    "2026-12-11": {
-      "signature": "3098d6cb3f7115cea2a02aa3fb84e4e363911a7ffd4441758f31fa2f1369d7cb",
-      "eventId": "tinkerhub-events-o631hcnnzx",
-      "reason": "A focused Kochi gathering where AI-native founders demonstrate products and receive practical peer feedback.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-01T19:34:52.979Z"
-    },
     "2026-12-19": {
       "signature": "dfbbb610c06175af018d2af22d01a89a316cef24e07a9e0c23eb785c3faee8a9",
       "eventId": "tinkerhub-events-qqzp5ky91o",
