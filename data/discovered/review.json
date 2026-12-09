@@ -284,17 +284,17 @@
       "title": "Hack For Tomorrow 2026",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": "10:00",
-      "endTime": "10:00",
-      "venue": "Government Model Engineering College, Thrikkakara, Edappally, Kochi, Kerala",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Government Model Engineering College, Thrikkakara, Edappally, Kochi, Kerala 682021",
       "city": "Kochi",
-      "organizer": "Excel MEC Kochi / Government Model Engineering College",
-      "description": "A 24-hour offline hackathon focused on building technical solutions and prototypes.",
-      "categoryHint": "Developer / hackathon",
+      "organizer": "Excel MEC",
+      "description": "24-hour hackathon held as part of Excel 2026, the annual techno-managerial fest of Government Model Engineering College.",
+      "categoryHint": "hackathon / technology",
       "evidenceUrl": "https://hft.excelmec.org/",
-      "registrationUrl": "https://hft.excelmec.org/",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.97
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-09"
@@ -861,23 +861,23 @@
   },
   {
     "candidate": {
-      "title": "COGNICRAFT 2026",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "startTime": "10:00",
-      "endTime": null,
-      "venue": "RSET and Kochi Water Metro",
+      "title": "Maker Thursday: Prototype Mastery",
+      "start": "2026-12-17",
+      "end": null,
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "venue": "TinkerSpace, Kalamassery, Kochi",
       "city": "Kochi",
-      "organizer": "Not stated on the available evidence page",
-      "description": "A public innovation event focused on cognitive assistive technology.",
-      "categoryHint": "AI / innovation / creative technology",
+      "organizer": "TinkerHub",
+      "description": "Hardware-prototyping meetup at TinkerSpace.",
+      "categoryHint": "maker / hardware",
       "evidenceUrl": "https://eventnews.in/cities/kochi/",
       "registrationUrl": null,
       "sourceKind": "news_listing",
-      "confidence": 0.67
+      "confidence": 0.82
     },
     "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-28"
+    "discoveredAt": "2026-12-09"
   },
   {
     "candidate": {
@@ -1127,17 +1127,17 @@
       "startTime": null,
       "endTime": null,
       "venue": "Grand Hyatt Kochi Bolgatty",
-      "city": "Kochi",
+      "city": "Kochi, Kerala",
       "organizer": "Infopark Kerala",
-      "description": "A two-day aviation-technology and global capability-centre leadership summit announced for Kochi. The announcement describes participation by C-suite leaders, CIOs, CTOs and global delivery heads from major airlines.",
-      "categoryHint": "technology / aviation GCC / leadership summit",
-      "evidenceUrl": "https://www.linkedin.com/company/techkeralam/",
-      "registrationUrl": "https://www.thecokpit.com/",
+      "description": "A two-day aviation-technology and GCC leadership summit announced through an Infopark Kerala post shared by Tech Keralam. The post states that the summit is invitation-only and will bring together aviation-sector C-suite, CIO, CTO and global delivery leaders.",
+      "categoryHint": "technology / GCC / aviation technology",
+      "evidenceUrl": "https://www.linkedin.com/company/techkeralam",
+      "registrationUrl": "https://thecokpit.com/",
       "sourceKind": "social_post",
-      "confidence": 0.91
+      "confidence": 0.94
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-06"
+    "discoveredAt": "2026-12-09"
   },
   {
     "candidate": {
@@ -1178,5 +1178,25 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-08"
+  },
+  {
+    "candidate": {
+      "title": "Start It Up Edition III",
+      "start": "2026-12-12",
+      "end": "2027-03-06",
+      "startTime": null,
+      "endTime": null,
+      "venue": "In-person/Online, Kakkanad, Kochi",
+      "city": "Kochi",
+      "organizer": "IIC RSET",
+      "description": "Entrepreneurship programme with sessions, workshops and pitch events for student ideas, founders, investors and domain experts.",
+      "categoryHint": "startup / entrepreneurship",
+      "evidenceUrl": "https://kochi2go.in/event/start-it-up-edition-iii-20261212-298082",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.78
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-09"
   }
 ]

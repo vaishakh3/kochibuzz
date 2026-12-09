@@ -1,20 +1,20 @@
 [
   {
-    "id": "web-aiboomi-demo-room-kochi-5ff4689752",
-    "title": "AIBoomi Demo Room Kochi",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "startTime": "17:00",
-    "endTime": "20:00",
-    "category": "ai",
-    "venue": "Kochi, India",
+    "id": "web-maker-faire-kochi-2027-feffe56107",
+    "title": "Maker Faire Kochi 2027",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "startTime": "03:30",
+    "endTime": "12:30",
+    "category": "startup",
+    "venue": "The Grounds @ Chakola Mill",
     "city": "Kochi",
-    "organizer": "AIBoomi, Sradha Suresh",
-    "blurb": "നമസ്കാരം കൊച്ചി! Demo Room is a small, curated room where AI-native founders show their product live and get honest feedback from other builders.",
+    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
+    "blurb": "Kerala’s first licensed Maker Faire. A festival of invention, creativity and hands-on learning in Kochi, 5–6 February 2027, at The Grounds @ Chakola Mill. Built together by TinkerHub Foundation, MakerGram and Kerala Startup Mission.",
     "tags": [],
-    "url": "https://luma.com/7yj6d7g5",
+    "url": "https://makerfaire.in/",
     "sourceUrls": [
-      "https://luma.com/7yj6d7g5"
+      "https://makerfaire.in/"
     ],
     "sourceIds": [
       "openai-web-discovery"
