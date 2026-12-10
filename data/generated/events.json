@@ -542,6 +542,33 @@
     "firstSeenAt": "2026-12-07"
   },
   {
+    "id": "tinkerhub-events-lo58bvm5ps",
+    "title": "Craft Your Signature Scent: Perfume Making Workshop",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "startTime": "15:00",
+    "endTime": "17:00",
+    "category": "webdev",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "Along with theory sessions covering how perfumes are made and how to combine different scents in exact proportions (blending), this class also includes a practical session to create your own perfume. It also helps you understand perfume notes. Curated by Muhammed Mashood OK and M",
+    "tags": [
+      "TinkerHub",
+      "Workshop",
+      "Product Design"
+    ],
+    "url": "https://tinkerhub.org/events/LO58BVM5PS/craft-your-signature-scent-perfume-making-workshop",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/LO58BVM5PS/craft-your-signature-scent-perfume-making-workshop"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-12-11"
+  },
+  {
     "id": "tinkerhub-events-qjfz8iwjpa",
     "title": "Bottle Got Art: Bottle Art Workshop",
     "start": "2026-12-19",
@@ -704,5 +731,27 @@
       "tinkerhub-events"
     ],
     "firstSeenAt": "2026-11-19"
+  },
+  {
+    "id": "web-maker-faire-kochi-2027-feffe56107",
+    "title": "Maker Faire Kochi 2027",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "startTime": "03:30",
+    "endTime": "12:30",
+    "category": "startup",
+    "venue": "The Grounds @ Chakola Mill",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
+    "blurb": "Kerala’s first licensed Maker Faire. A festival of invention, creativity and hands-on learning in Kochi, 5–6 February 2027, at The Grounds @ Chakola Mill. Built together by TinkerHub Foundation, MakerGram and Kerala Startup Mission.",
+    "tags": [],
+    "url": "https://makerfaire.in/",
+    "sourceUrls": [
+      "https://makerfaire.in/"
+    ],
+    "sourceIds": [
+      "openai-web-discovery"
+    ],
+    "firstSeenAt": "2026-12-11"
   }
 ]

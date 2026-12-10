@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "decisions": {
     "2026-12-19": {
-      "signature": "dfbbb610c06175af018d2af22d01a89a316cef24e07a9e0c23eb785c3faee8a9",
+      "signature": "4c82f3ef86b005c2d3432c8f88e171db56913fb5d1220ff97fc748a51b1d34b2",
       "eventId": "tinkerhub-events-qqzp5ky91o",
-      "reason": "The annual TinkerSpace carnival offers the broadest community appeal among the day’s Kochi events.",
+      "reason": "TinkerSpace’s annual carnival offers the broadest community-focused programme among the listed Kochi events.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-06T19:19:38.027Z"
+      "rankedAt": "2026-12-10T19:47:23.208Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 426,
+    "inputTokens": 1276,
     "outputTokens": 64
   }
 }

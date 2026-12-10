@@ -284,20 +284,20 @@
       "title": "Hack For Tomorrow 2026",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
-      "city": "Kochi, Kerala",
-      "organizer": "Excel 2026, Government Model Engineering College",
-      "description": "Public, free 24-hour college hackathon for teams of 2–4. The official page says registration is handled through Devfolio, but also states that registration closed on December 5, 2026; therefore public registration may no longer be available.",
-      "categoryHint": "college coding hackathon",
+      "startTime": "10:00",
+      "endTime": "10:00",
+      "venue": "Government Model Engineering College, Thrikkakara",
+      "city": "Kochi",
+      "organizer": "Excel, Government Model Engineering College Kochi",
+      "description": "24-hour offline hackathon themed “Beyond Intelligence: Why Cognition Matters in an AI-First World.” The official page provides registration through Devfolio; the listed registration deadline was December 5, 2026.",
+      "categoryHint": "hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
-      "registrationUrl": null,
+      "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-10"
+    "discoveredAt": "2026-12-11"
   },
   {
     "candidate": {
@@ -1061,23 +1061,23 @@
   },
   {
     "candidate": {
-      "title": "Techspectations 2027 — The Next Move",
+      "title": "Techspectations 2027",
       "start": "2027-01-29",
-      "end": null,
+      "end": "2027-01-29",
       "startTime": null,
       "endTime": null,
       "venue": "Le Méridien, Kochi",
-      "city": "Kochi, Kerala",
-      "organizer": "Malayala Manorama / Manorama Digital",
-      "description": "A one-day technology summit for business leaders, founders, investors, technology and product leaders, researchers and builders.",
-      "categoryHint": "technology; startup; business",
+      "city": "Kochi",
+      "organizer": "Manorama Digital, Malayala Manorama Group",
+      "description": "One-day technology summit for business leaders, founders, investors, technology and product professionals, researchers and builders. The official attendance page states that tickets are available through QuicKerala.",
+      "categoryHint": "technology conference / startup summit",
       "evidenceUrl": "https://www.techspectations.com/attend.html",
       "registrationUrl": "https://www.techspectations.com/attend.html",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "Official page could not be fetched: TypeError: fetch failed",
-    "discoveredAt": "2026-12-07"
+    "discoveredAt": "2026-12-11"
   },
   {
     "candidate": {
@@ -1238,5 +1238,45 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-10"
+  },
+  {
+    "candidate": {
+      "title": "Communicating Futures – 2027 International Media Symposium",
+      "start": "2027-01-28",
+      "end": "2027-01-29",
+      "startTime": null,
+      "endTime": null,
+      "venue": "SH School of Communication, Sacred Heart College (Autonomous), Thevara",
+      "city": "Kochi, Kerala",
+      "organizer": "Sacred Heart College (Autonomous), through the SH School of Communication",
+      "description": "International media symposium covering media, education, technology, creativity and society, including technology, convergence and creative practice.",
+      "categoryHint": "creative technology; design; media technology",
+      "evidenceUrl": "https://www.shcollege.ac.in/event/communicating-futures-2027-international-media-symposium/",
+      "registrationUrl": null,
+      "sourceKind": "official_event_page",
+      "confidence": 0.98
+    },
+    "reason": "Official page could not be fetched: TypeError: fetch failed",
+    "discoveredAt": "2026-12-11"
+  },
+  {
+    "candidate": {
+      "title": "Techspectations 2027",
+      "start": "2027-01-29",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "Le Méridien Kochi",
+      "city": "Kochi, Kerala",
+      "organizer": "Manorama Digital, Malayala Manorama Group",
+      "description": "Technology summit with a broad technology and business focus.",
+      "categoryHint": "technology; startups; AI/product technology",
+      "evidenceUrl": "https://eventnews.in/events/techspectations-2027/",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.78
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-11"
   }
 ]

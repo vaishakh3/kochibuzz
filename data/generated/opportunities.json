@@ -71,6 +71,31 @@
     "firstSeenAt": "2026-12-02"
   },
   {
+    "id": "ksum-tenders-ksum-ktiz-eoi-ela-hr-2025-26-01",
+    "title": "EXPRESSION OF INTEREST (EOI) Invitation for Empanelment of Legal Advisors for Handling Recovery and Legal Proceedings against Defaulters",
+    "type": "other",
+    "organization": "Kerala Startup Mission",
+    "summary": "EXPRESSION OF INTEREST (EOI) Invitation for Empanelment of Legal Advisors for Handling Recovery and Legal Proceedings against Defaulters",
+    "deadlineAt": "2026-12-21",
+    "locationScope": "kerala",
+    "benefit": "Closed Hardcopy",
+    "applicationUrl": "https://startupmission.kerala.gov.in/storage/tenders/eedNJDwGxMrrZLtav9EaZH4XC6dRHnIi19gxYtb7.pdf",
+    "url": "https://startupmission.kerala.gov.in/storage/tenders/eedNJDwGxMrrZLtav9EaZH4XC6dRHnIi19gxYtb7.pdf",
+    "sourceUrls": [
+      "https://startupmission.kerala.gov.in/api/public/tenders",
+      "https://startupmission.kerala.gov.in/storage/tenders/eedNJDwGxMrrZLtav9EaZH4XC6dRHnIi19gxYtb7.pdf"
+    ],
+    "sourceIds": [
+      "ksum-tenders"
+    ],
+    "tags": [
+      "KSUM",
+      "RFP",
+      "tender"
+    ],
+    "firstSeenAt": "2026-12-11"
+  },
+  {
     "id": "ksum-early-stage-funding",
     "title": "KSUM Early Stage Funding",
     "type": "grant",
