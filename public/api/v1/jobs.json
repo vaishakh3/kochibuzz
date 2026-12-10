@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "jobs": [
     {
+      "id": "paytm-payments-kochi-lever-9f9d7f42-bccb-46a8-80de-8487fdc562f0",
+      "title": "Area Sales Manager - Manager - EDC Retail - Kochi",
+      "company": "Paytm Payments",
+      "postedAt": "2026-12-09",
+      "location": "Kochi, Kerala",
+      "category": "business",
+      "detailUrl": "https://jobs.lever.co/paytmpayments/9f9d7f42-bccb-46a8-80de-8487fdc562f0",
+      "sourceUrl": "https://api.lever.co/v0/postings/paytmpayments?mode=json&location=Kochi%2C%20Kerala",
+      "sourceId": "paytm-payments-kochi-lever",
+      "firstSeenAt": "2026-12-10"
+    },
+    {
       "id": "infopark-481-27228",
       "title": "Oracle Database Administrator",
       "company": "CSEIDC TECHNOLOGIES PVT LTD",
@@ -425,19 +437,6 @@
       "location": "Infopark, Kochi",
       "category": "business",
       "detailUrl": "https://infopark.in/company-jobs/details/160/27142",
-      "sourceUrl": "https://infopark.in/companies-job",
-      "sourceId": "infopark-jobs",
-      "firstSeenAt": "2026-12-02"
-    },
-    {
-      "id": "infopark-227-27144",
-      "title": "Business Development Manager – Brand Partnerships, Events & Experiences",
-      "company": "Bhooshan's Junior",
-      "postedAt": "2026-12-02",
-      "deadlineAt": "2026-12-09",
-      "location": "Infopark, Kochi",
-      "category": "business",
-      "detailUrl": "https://infopark.in/company-jobs/details/227/27144",
       "sourceUrl": "https://infopark.in/companies-job",
       "sourceId": "infopark-jobs",
       "firstSeenAt": "2026-12-02"
@@ -2036,19 +2035,6 @@
       "firstSeenAt": "2026-12-02"
     },
     {
-      "id": "infopark-559-26698",
-      "title": "Odoo Functional Consultant",
-      "company": "Scasys Software Solutions Private Limited",
-      "postedAt": "2026-11-09",
-      "deadlineAt": "2026-12-09",
-      "location": "Infopark, Kochi",
-      "category": "other",
-      "detailUrl": "https://infopark.in/company-jobs/details/559/26698",
-      "sourceUrl": "https://infopark.in/companies-job",
-      "sourceId": "infopark-jobs",
-      "firstSeenAt": "2026-11-19"
-    },
-    {
       "id": "infopark-61-26697",
       "title": "IT Operations Assistant",
       "company": "HashRoot Technologies Pvt Ltd",
@@ -2796,19 +2782,6 @@
       "sourceUrl": "https://infopark.in/companies-job",
       "sourceId": "infopark-jobs",
       "firstSeenAt": "2026-09-11"
-    },
-    {
-      "id": "infopark-164-25424",
-      "title": "Sales Development Representative",
-      "company": "WORKSENT TECHNOLOGIES PVT LTD",
-      "postedAt": "2026-09-10",
-      "deadlineAt": "2026-12-09",
-      "location": "Infopark, Kochi",
-      "category": "business",
-      "detailUrl": "https://infopark.in/company-jobs/details/164/25424",
-      "sourceUrl": "https://infopark.in/companies-job",
-      "sourceId": "infopark-jobs",
-      "firstSeenAt": "2026-12-02"
     },
     {
       "id": "infopark-397-25395",
@@ -4459,19 +4432,6 @@
       "sourceUrl": "https://infopark.in/companies-job",
       "sourceId": "infopark-jobs",
       "firstSeenAt": "2026-08-20"
-    },
-    {
-      "id": "infopark-148-18958",
-      "title": "Social Media Marketing Executive",
-      "company": "AVENTUS INFORMATICS",
-      "postedAt": "2025-05-22",
-      "deadlineAt": "2026-12-09",
-      "location": "Infopark, Kochi",
-      "category": "business",
-      "detailUrl": "https://infopark.in/company-jobs/details/148/18958",
-      "sourceUrl": "https://infopark.in/companies-job",
-      "sourceId": "infopark-jobs",
-      "firstSeenAt": "2026-11-19"
     },
     {
       "id": "infopark-250-18022",

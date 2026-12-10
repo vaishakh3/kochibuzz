@@ -147,7 +147,6 @@
     "infopark-95-26707": "2026-11-19",
     "infopark-142-26701": "2026-11-19",
     "infopark-143-26694": "2026-11-19",
-    "infopark-559-26698": "2026-11-19",
     "infopark-61-26697": "2026-11-19",
     "infopark-211-26641": "2026-11-19",
     "infopark-250-26642": "2026-11-19",
@@ -179,7 +178,6 @@
     "infopark-439-20547": "2026-11-19",
     "infopark-439-20548": "2026-11-19",
     "infopark-423-20136": "2026-11-19",
-    "infopark-148-18958": "2026-11-19",
     "infopark-250-17451": "2026-11-19",
     "infopark-250-14090": "2026-11-19",
     "infopark-259-9425": "2026-11-19",
@@ -273,7 +271,6 @@
     "infopark-95-16677": "2026-12-02",
     "ksum-tenders-ksum-gcp-door-2026-27-01": "2026-12-02",
     "infopark-160-27142": "2026-12-02",
-    "infopark-227-27144": "2026-12-02",
     "infopark-423-27143": "2026-12-02",
     "infopark-49-27119": "2026-12-02",
     "infopark-554-27147": "2026-12-02",
@@ -306,7 +303,6 @@
     "infopark-428-26348": "2026-12-02",
     "infopark-428-26265": "2026-12-02",
     "infopark-428-26234": "2026-12-02",
-    "infopark-164-25424": "2026-12-02",
     "infopark-49-25229": "2026-12-02",
     "infopark-85-25141": "2026-12-02",
     "infopark-85-24330": "2026-12-02",
@@ -398,7 +394,7 @@
     "tinkerhub-events-ksdmb5ud3p": "2026-12-07",
     "tinkerhub-events-qjfz8iwjpa": "2026-12-07",
     "tinkerhub-events-upijcseapf": "2026-12-07",
-    "web-maker-faire-kochi-2027-feffe56107": "2026-12-09"
+    "paytm-payments-kochi-lever-9f9d7f42-bccb-46a8-80de-8487fdc562f0": "2026-12-10"
   },
   "lastCounts": {
     "infopark-jobs": 371,
@@ -409,10 +405,10 @@
     "reply-lever": 3,
     "ksum-careers": 0,
     "luma-kochi": 3,
-    "codex-community-luma": 282,
+    "codex-community-luma": 281,
     "ksum-events": 0,
     "ksum-tenders": 1,
-    "paytm-payments-kochi-lever": 8,
+    "paytm-payments-kochi-lever": 9,
     "gdg-cloud-kochi": 4,
     "gdg-cochin": 4,
     "tinkerhub-events": 10

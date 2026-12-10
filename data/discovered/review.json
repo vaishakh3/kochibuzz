@@ -286,18 +286,18 @@
       "end": "2027-01-03",
       "startTime": null,
       "endTime": null,
-      "venue": "Government Model Engineering College, Thrikkakara, Edappally, Kochi, Kerala 682021",
-      "city": "Kochi",
-      "organizer": "Excel MEC",
-      "description": "24-hour hackathon held as part of Excel 2026, the annual techno-managerial fest of Government Model Engineering College.",
-      "categoryHint": "hackathon / technology",
+      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
+      "city": "Kochi, Kerala",
+      "organizer": "Excel 2026, Government Model Engineering College",
+      "description": "Public, free 24-hour college hackathon for teams of 2–4. The official page says registration is handled through Devfolio, but also states that registration closed on December 5, 2026; therefore public registration may no longer be available.",
+      "categoryHint": "college coding hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.97
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-09"
+    "discoveredAt": "2026-12-10"
   },
   {
     "candidate": {
@@ -484,20 +484,20 @@
       "title": "Maker Faire Kochi 2027",
       "start": "2027-02-05",
       "end": "2027-02-06",
-      "startTime": "09:00",
+      "startTime": null,
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill, Kochi, Kerala",
-      "city": "Kochi",
+      "venue": "The Grounds @ Chakola Mill",
+      "city": "Kochi, Kerala",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "A public festival of invention, creativity, hands-on learning and technology making, with exhibits, workshops and demonstrations.",
-      "categoryHint": "Maker / creative technology",
+      "description": "Free, public maker event with hands-on workshops and live demonstrations for makers, students and hobbyists. The official page states that it is open to the public.",
+      "categoryHint": "maker / creative technology event",
       "evidenceUrl": "https://makerfaire.in/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-09"
+    "discoveredAt": "2026-12-10"
   },
   {
     "candidate": {
@@ -861,23 +861,23 @@
   },
   {
     "candidate": {
-      "title": "Maker Thursday: Prototype Mastery",
-      "start": "2026-12-17",
+      "title": "Techspectations 2027",
+      "start": "2027-01-29",
       "end": null,
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "venue": "TinkerSpace, Kalamassery, Kochi",
-      "city": "Kochi",
-      "organizer": "TinkerHub",
-      "description": "Hardware-prototyping meetup at TinkerSpace.",
-      "categoryHint": "maker / hardware",
+      "startTime": "09:00",
+      "endTime": null,
+      "venue": "Le Méridien Kochi, Grand Ballroom",
+      "city": "Kochi, Kerala",
+      "organizer": "Techspectations",
+      "description": "A startup and entrepreneurship event listed for Kochi.",
+      "categoryHint": "technology / startups / entrepreneurship",
       "evidenceUrl": "https://eventnews.in/cities/kochi/",
       "registrationUrl": null,
       "sourceKind": "news_listing",
-      "confidence": 0.82
+      "confidence": 0.7
     },
     "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-09"
+    "discoveredAt": "2026-12-10"
   },
   {
     "candidate": {
@@ -1198,5 +1198,45 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-09"
+  },
+  {
+    "candidate": {
+      "title": "Maker Faire Kochi 2027",
+      "start": "2027-02-05",
+      "end": "2027-02-06",
+      "startTime": null,
+      "endTime": null,
+      "venue": "The Grounds, Chakola Mill",
+      "city": "Kochi, Kerala",
+      "organizer": "Maker Faire Kochi",
+      "description": "A public maker event focused on technology, making and creative projects.",
+      "categoryHint": "maker / creative technology",
+      "evidenceUrl": "https://makerfaire.in/makewithmakey",
+      "registrationUrl": "https://makerfaire.in/",
+      "sourceKind": "official_event_page",
+      "confidence": 0.98
+    },
+    "reason": "This is already covered by an existing calendar event.",
+    "discoveredAt": "2026-12-10"
+  },
+  {
+    "candidate": {
+      "title": "Media, Education, Technology, Creativity and Society — conference",
+      "start": "2027-01-28",
+      "end": "2027-01-29",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Sacred Heart College, Kochi",
+      "city": "Kochi, Kerala",
+      "organizer": "Sacred Heart College (Autonomous)",
+      "description": "A conference covering media, education, technology, creativity and society, including technology, convergence and creative practice.",
+      "categoryHint": "technology / creative technology",
+      "evidenceUrl": "https://www.shcollege.ac.in/wp-content/uploads/call-for-papers-IMS.pdf",
+      "registrationUrl": null,
+      "sourceKind": "official_event_page",
+      "confidence": 0.78
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-10"
   }
 ]
