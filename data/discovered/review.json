@@ -186,18 +186,18 @@
       "end": "2026-12-20",
       "startTime": null,
       "endTime": null,
-      "venue": "Cochin University of Science and Technology, Kalamassery",
+      "venue": "Cochin University of Science and Technology (CUSAT), Kalamassery",
       "city": "Kochi, Kerala",
-      "organizer": "CUSAT Centre for Innovation, Technology Transfer and Industrial Collaboration (CITTIC) and Odoo",
-      "description": "A hackathon focused on innovation, collaboration and technical problem-solving at CUSAT.",
-      "categoryHint": "technology; hackathon; startup",
+      "organizer": "CITTIC, CUSAT, in collaboration with Odoo",
+      "description": "Public hiring hackathon for participants aged 18 or older with basic coding knowledge. The event page lists a 24-hour final and public registration.",
+      "categoryHint": "college coding hackathon",
       "evidenceUrl": "https://www.makeaton.in/",
       "registrationUrl": "https://www.makeaton.in/",
       "sourceKind": "official_event_page",
-      "confidence": 0.96
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-07"
+    "discoveredAt": "2026-12-13"
   },
   {
     "candidate": {
@@ -281,23 +281,23 @@
   },
   {
     "candidate": {
-      "title": "Hack For Tomorrow 2026",
+      "title": "Hack For Tomorrow 2026 — Excel MEC Kochi Hackathon",
       "start": "2027-01-02",
       "end": "2027-01-03",
       "startTime": null,
       "endTime": null,
       "venue": "Government Model Engineering College, Thrikkakara, Edappally",
-      "city": "Kochi, Kerala",
-      "organizer": "Excel, Government Model Engineering College, Kochi",
-      "description": "24-hour offline hackathon focused on building technical solutions; beginners are welcome.",
-      "categoryHint": "developer; hackathon; AI/ML",
+      "city": "Kochi",
+      "organizer": "Excel MEC / Government Model Engineering College",
+      "description": "A 24-hour technology hackathon focused on building technical solutions, with mentorship and an AI-focused theme.",
+      "categoryHint": "AI; hackathon; startup/product building",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-11"
+    "discoveredAt": "2026-12-13"
   },
   {
     "candidate": {
@@ -378,26 +378,6 @@
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-05"
-  },
-  {
-    "candidate": {
-      "title": "The NEXT Strategic Alliance Playbook",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "startTime": "15:00",
-      "endTime": "17:00",
-      "venue": "Novotel Kochi Infopark, Kakkanad",
-      "city": "Kochi",
-      "organizer": "TaxBuddy",
-      "description": "In-person roundtable for business, technology and partnership leaders, covering partnership-led innovation, strategic alliances, integrations and ecosystems.",
-      "categoryHint": "startup / technology / business networking",
-      "evidenceUrl": "https://luma.com/l1jykzlv",
-      "registrationUrl": "https://luma.com/l1jykzlv",
-      "sourceKind": "official_event_page",
-      "confidence": 0.98
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-10-30"
   },
   {
     "candidate": {
@@ -484,20 +464,20 @@
       "title": "Maker Faire Kochi 2027",
       "start": "2027-02-05",
       "end": "2027-02-06",
-      "startTime": null,
+      "startTime": "09:00",
       "endTime": null,
       "venue": "The Grounds @ Chakola Mill",
       "city": "Kochi, Kerala",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public maker festival featuring inventions, hardware, hands-on workshops and live demonstrations.",
-      "categoryHint": "maker; hardware; creative-tech",
+      "description": "Public festival of invention, creativity and hands-on learning featuring makers, inventors, engineers, students, hobbyists and hardware startups.",
+      "categoryHint": "maker; creative technology; hardware startup",
       "evidenceUrl": "https://makerfaire.in/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-11"
+    "discoveredAt": "2026-12-13"
   },
   {
     "candidate": {
@@ -518,26 +498,6 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-11-21"
-  },
-  {
-    "candidate": {
-      "title": "AI Meetup and Networking",
-      "start": "2026-12-12",
-      "end": null,
-      "startTime": "09:30",
-      "endTime": "12:30",
-      "venue": "Saints & Masters, 9th Floor, Tower 2, Caspian TechPark, Infopark Phase 2, Kakkanad",
-      "city": "Kochi",
-      "organizer": "Kochi AI User Group; hosted by Krishnamurthy A. and Gino V.",
-      "description": "Meetup for AI enthusiasts, developers, software engineers, students, architects and innovators focused on agent evaluation, security and production AI systems.",
-      "categoryHint": "Developer / AI",
-      "evidenceUrl": "https://www.meetup.com/kochi-ai-user-group/events/317449630/",
-      "registrationUrl": "https://www.meetup.com/kochi-ai-user-group/events/317449630/",
-      "sourceKind": "official_event_page",
-      "confidence": 0.99
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-11-22"
   },
   {
     "candidate": {
@@ -577,26 +537,6 @@
       "confidence": 0.79
     },
     "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-24"
-  },
-  {
-    "candidate": {
-      "title": "Hack Days Kochi",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "startTime": null,
-      "endTime": null,
-      "venue": "TinkerSpace",
-      "city": "Kochi, Kerala",
-      "organizer": "TinkerHub",
-      "description": "Public hack-day event listed by the organizer for Kochi.",
-      "categoryHint": "maker; software; technology",
-      "evidenceUrl": "https://tinkerhub.org/events/CAUUXBTZXY/hack-days-kochi",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.98
-    },
-    "reason": "This is already covered by an existing calendar event.",
     "discoveredAt": "2026-11-24"
   },
   {
@@ -713,26 +653,6 @@
       "categoryHint": "creative technology / AI workshop",
       "evidenceUrl": "https://luma.com/opt4pve5",
       "registrationUrl": "https://luma.com/opt4pve5",
-      "sourceKind": "official_event_page",
-      "confidence": 0.9
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-11-24"
-  },
-  {
-    "candidate": {
-      "title": "Hack Days Kochi",
-      "start": "2026-12-12",
-      "end": null,
-      "startTime": "10:00",
-      "endTime": "16:00",
-      "venue": "Tinkerspace, Seaport-Airport Road, Vidya Nagar Colony, Kalamassery",
-      "city": "Ernakulam, Kerala",
-      "organizer": "Gatheribe; hosted by Abimel S. B. Kulumala and Goutham Rajesh",
-      "description": "In-person Hack Days event open to working professionals and secondary/high-school students.",
-      "categoryHint": "hackathon",
-      "evidenceUrl": "https://events.mlh.com/events/15674-hack-days-kochi",
-      "registrationUrl": "https://events.mlh.com/events/15674-hack-days-kochi",
       "sourceKind": "official_event_page",
       "confidence": 0.9
     },
@@ -861,26 +781,6 @@
   },
   {
     "candidate": {
-      "title": "9th CXOs Leadership Conclave – Kochi",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Novotel Kochi Infopark",
-      "city": "Kakkanad, Kochi",
-      "organizer": "TaxBuddy",
-      "description": "A public leadership conclave listed as a technology/business event in Kochi.",
-      "categoryHint": "startup / technology leadership",
-      "evidenceUrl": "https://techsnap.in/events/city/kochi/free-events",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.61
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-28"
-  },
-  {
-    "candidate": {
       "title": "ELECRAMA 2027 Ideathon Demo Day",
       "start": "2026-12-17",
       "end": "2026-12-17",
@@ -941,26 +841,6 @@
   },
   {
     "candidate": {
-      "title": "AI Meetup and Networking",
-      "start": "2026-12-12",
-      "end": null,
-      "startTime": "09:30",
-      "endTime": null,
-      "venue": "Saints & Masters, Caspian TechPark, Infopark Phase 2",
-      "city": "Kakkanad, Kochi",
-      "organizer": "Kochi AI User Group",
-      "description": "AI meetup and networking session.",
-      "categoryHint": "Artificial intelligence / networking",
-      "evidenceUrl": "https://kochi2go.in/event/ai-meetup-and-networking-20261212-144c5d",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.78
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-30"
-  },
-  {
-    "candidate": {
       "title": "AWS Community Connect Kochi 2026",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -981,23 +861,23 @@
   },
   {
     "candidate": {
-      "title": "Techspectations 2027",
+      "title": "Techspectations 2027 — The Next Move",
       "start": "2027-01-29",
-      "end": "2027-01-29",
+      "end": null,
       "startTime": null,
       "endTime": null,
-      "venue": "Le Méridien, Kochi, Kerala",
-      "city": "Kochi",
-      "organizer": "Manorama Digital, Malayala Manorama Group",
-      "description": "A technology summit covering technology, entrepreneurship, venture capital and business innovation, with an associated open hackathon.",
-      "categoryHint": "Technology / startup summit",
-      "evidenceUrl": "https://techspectations.com/",
-      "registrationUrl": "https://techspectations.com/attend.html",
+      "venue": "Le Méridien Kochi",
+      "city": "Kochi, Kerala",
+      "organizer": "Manorama Online",
+      "description": "Technology summit covering technology, business, startups and future-oriented innovation discussions.",
+      "categoryHint": "technology; startup; business summit",
+      "evidenceUrl": "https://www.techspectations.com/",
+      "registrationUrl": "https://www.techspectations.com/attend.html",
       "sourceKind": "official_event_page",
-      "confidence": 0.97
+      "confidence": 0.98
     },
     "reason": "Official page could not be fetched: TypeError: fetch failed",
-    "discoveredAt": "2026-12-09"
+    "discoveredAt": "2026-12-13"
   },
   {
     "candidate": {
@@ -1258,5 +1138,25 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-11"
+  },
+  {
+    "candidate": {
+      "title": "International Conference on Edge Computing, Cloud Security and Data Innovation (ICECCSDI)",
+      "start": "2027-01-23",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "Cochin, Kerala, India — exact venue not stated in the available listing",
+      "city": "Kochi",
+      "organizer": "Asar",
+      "description": "A conference covering edge computing, cloud security, data innovation, AI, big data, IoT, cybersecurity and related technologies.",
+      "categoryHint": "Cloud; security; data; AI",
+      "evidenceUrl": "https://www.worldconferencealerts.com/conference/cochin/edge-computing-cloud-security-and-data-innovation-1431695",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.72
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-13"
   }
 ]

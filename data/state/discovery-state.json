@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-12T04:16:10.794Z",
-  "queryCursor": 5,
+  "lastRunAt": "2026-12-12T19:49:38.393Z",
+  "queryCursor": 0,
   "seenUrls": {
     "https://ethkochi.devfolio.co/": "2026-08-31",
     "https://hackp.kerala.gov.in/schedule": "2026-10-05",
@@ -87,7 +87,7 @@
     "https://arinjo.in/": "2026-11-05",
     "https://gdg.community.dev/gdg-cloud-kochi": "2026-10-29",
     "https://arinjo.in/events/anchorage-26": "2026-10-08",
-    "https://makeaton.in/": "2026-12-07",
+    "https://makeaton.in/": "2026-12-13",
     "https://globalai.community/e/1xf5gxza": "2026-10-09",
     "https://meetup.com/kochijug/events/316578088": "2026-09-25",
     "https://events.devopsmalayalam.io/": "2026-11-02",
@@ -131,7 +131,7 @@
     "https://inmycity.today/": "2026-10-21",
     "https://devinhacks.in/": "2026-10-24",
     "https://huddleglobal.co.in/technology": "2026-10-21",
-    "https://hft.excelmec.org/": "2026-12-11",
+    "https://hft.excelmec.org/": "2026-12-13",
     "https://tinkerhub.org/tinkerspace": "2026-10-23",
     "https://mybzz.com/business-events/fvsko1": "2026-11-05",
     "https://luma.com/uugxqprx": "2026-10-24",
@@ -171,7 +171,7 @@
     "https://aisc.theides.org/2026/index_files/AISC2026.pdf": "2026-11-05",
     "https://luma.com/opt4pve5": "2026-11-24",
     "https://communityday.awsugkochi.in/": "2026-11-21",
-    "https://makerfaire.in/": "2026-12-12",
+    "https://makerfaire.in/": "2026-12-13",
     "https://luma.com/n8n-kochi": "2026-11-22",
     "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26": "2026-12-04",
     "https://kochi2go.in/event/ai-meetup-and-networking-20261212-144c5d": "2026-11-30",
@@ -205,9 +205,9 @@
     "https://in.linkedin.com/in/awsugkochi": "2026-11-30",
     "https://linkedin.com/posts/adarsh-som-269639154_psus-government-industry-activity-7495457155907506176-5tFK": "2026-11-30",
     "https://id.linkedin.com/company/kerala-startup-mission": "2026-11-30",
-    "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html": "2026-12-11",
+    "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html": "2026-12-13",
     "https://sarc.net.in/Conference/50989/ICSEIT": "2026-12-02",
-    "https://techspectations.com/": "2026-12-09",
+    "https://techspectations.com/": "2026-12-13",
     "https://meetup.com/global-ai-kochi/events/317654202": "2026-12-02",
     "https://pr.linkedin.com/company/kerala-startup-mission": "2026-12-03",
     "https://techspectations.com/attend.html": "2026-12-11",
@@ -223,12 +223,14 @@
     "https://shcollege.ac.in/event/communicating-futures-2027-international-media-symposium": "2026-12-11",
     "https://eventnews.in/events/techspectations-2027": "2026-12-11",
     "https://techsnap.in/hackathons/grok-bot-x-grok-build-hackathon-kochi-bc3376f4": "2026-12-11",
-    "https://ventefo.com/e/pilot-kerala-ai-builders-meetup": "2026-12-12"
+    "https://ventefo.com/e/pilot-kerala-ai-builders-meetup": "2026-12-12",
+    "https://meetup.com/ms-ignite-localhost/events/317653644": "2026-12-13",
+    "https://worldconferencealerts.com/conference/cochin/edge-computing-cloud-security-and-data-innovation-1431695": "2026-12-13"
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "searchCalls": 4,
-    "inputTokens": 29023,
-    "outputTokens": 777
+    "searchCalls": 5,
+    "inputTokens": 43518,
+    "outputTokens": 1708
   }
 }
