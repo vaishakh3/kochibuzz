@@ -766,18 +766,18 @@
       "end": "2027-01-07",
       "startTime": null,
       "endTime": null,
-      "venue": "KINFRA International Exhibition Centre, Infopark Express Way",
+      "venue": "KINFRA International Exhibition Centre, Infopark Express Way, Kakkanad",
       "city": "Kakkanad, Ernakulam",
-      "organizer": "Department of Industries & Commerce, Government of Kerala; Ministry of Micro, Small & Medium Enterprises, Government of India",
-      "description": "Machinery and industrial technology exhibition.",
-      "categoryHint": "Industrial technology / exhibition",
+      "organizer": "Department of Industries & Commerce, Government of Kerala",
+      "description": "Technology and manufacturing exhibition covering industrial machinery, robotics and related innovations.",
+      "categoryHint": "technology / manufacturing / startup ecosystem",
       "evidenceUrl": "https://machineryexpokerala.in/",
-      "registrationUrl": null,
+      "registrationUrl": "https://machineryexpokerala.in/",
       "sourceKind": "official_event_page",
-      "confidence": 0.97
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-11-30"
+    "discoveredAt": "2026-12-12"
   },
   {
     "candidate": {
@@ -789,35 +789,15 @@
       "venue": "Grand Hyatt Kochi Bolgatty",
       "city": "Kochi",
       "organizer": "Infoparks Kerala",
-      "description": "A two-day aviation-technology and global capability-centre leadership summit described as invitation-only, bringing together aviation-sector C-suite and global delivery leaders.",
-      "categoryHint": "aviation technology / GCC leadership",
+      "description": "A two-day aviation-technology and global capability-centre leadership summit announced on LinkedIn. The announcement states that it is invitation-only.",
+      "categoryHint": "technology / GCC / aviation tech",
       "evidenceUrl": "https://in.linkedin.com/company/techkeralam",
       "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.88
+      "sourceKind": "social_post",
+      "confidence": 0.93
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-03"
-  },
-  {
-    "candidate": {
-      "title": "Kerala Energy Conclave 2.0",
-      "start": "2026-12-11",
-      "end": null,
-      "startTime": null,
-      "endTime": null,
-      "venue": "Taj Vivanta, Kochi",
-      "city": "Kochi",
-      "organizer": "ISHRAE Kochi Chapter",
-      "description": "Technology and sustainability conclave focused on HVAC&R, energy efficiency and green buildings. The announced date and venue appeared in an ISHRAE Kochi Chapter LinkedIn post.",
-      "categoryHint": "technology / sustainability / energy",
-      "evidenceUrl": "https://ae.linkedin.com/in/moan-abraham-11404934",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.88
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-11-25"
+    "discoveredAt": "2026-12-12"
   },
   {
     "candidate": {
@@ -898,26 +878,6 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-11-28"
-  },
-  {
-    "candidate": {
-      "title": "Kerala Energy Conclave 2.0 – 2026",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "startTime": "16:00",
-      "endTime": "21:00",
-      "venue": "Taj Vivanta",
-      "city": "Kochi, Kerala",
-      "organizer": "ISHRAE Kochi Chapter",
-      "description": "A conclave on energy, technology and sustainability, bringing together industry leaders, engineering professionals, policymakers, consultants, contractors, academicians and sustainability stakeholders.",
-      "categoryHint": "engineering technology / sustainability",
-      "evidenceUrl": "https://in.linkedin.com/in/vishnu-r-40509099",
-      "registrationUrl": null,
-      "sourceKind": "social_post",
-      "confidence": 0.86
-    },
-    "reason": "Official page could not be fetched: Error: HTTP 999",
-    "discoveredAt": "2026-11-30"
   },
   {
     "candidate": {

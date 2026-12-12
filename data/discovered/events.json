@@ -1,40 +1,41 @@
 [
   {
-    "id": "web-make-with-makey-online-build-sprint-ef07a9e7a3",
-    "title": "Make with Makey — online build sprint",
-    "start": "2026-12-21",
-    "end": "2027-01-20",
+    "id": "web-maker-faire-kochi-2027-feffe56107",
+    "title": "Maker Faire Kochi 2027",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "startTime": "09:00",
+    "endTime": "18:00",
     "category": "webdev",
-    "venue": "Online, with build days in Kochi and Calicut",
-    "city": "Kochi area / online",
-    "organizer": "Maker Faire Kochi",
-    "blurb": "Four-week public build sprint leading into Maker Faire Kochi; participants build and document projects openly.",
+    "venue": "The Grounds @ Chakola Mill",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
+    "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
     "tags": [],
-    "url": "https://makerfaire.in/makewithmakey",
+    "url": "https://makerfaire.in/",
     "sourceUrls": [
-      "https://makerfaire.in/makewithmakey"
+      "https://makerfaire.in/"
     ],
     "sourceIds": [
       "openai-web-discovery"
     ]
   },
   {
-    "id": "web-techspectations-2027-41df7bf62f",
-    "title": "Techspectations 2027",
-    "start": "2027-01-29",
-    "end": "2027-01-29",
-    "startTime": "09:00",
-    "endTime": "18:00",
-    "category": "webdev",
-    "venue": "Le Meridien, Kochi, Kerala (Grand Ballroom)",
-    "city": "Kochi, Kerala",
-    "organizer": "Manorama Digital, Malayala Manorama Group",
-    "blurb": "Techspectations 2027 is the flagship technology summit from Manorama Online, and it takes place on 29 January 2027 at Le Meridien in Kochi, Kerala. It is a single-day summit,…",
+    "id": "web-ai-for-builders-kerala-tech-meetup-4615cc5bac",
+    "title": "AI for Builders: Kerala Tech Meetup",
+    "start": "2027-03-27",
+    "end": "2027-03-27",
+    "startTime": "10:00",
+    "endTime": "17:00",
+    "category": "ai",
+    "venue": "Infopark Phase 2 Auditorium",
+    "city": "Kochi",
+    "organizer": "Ventefo",
+    "blurb": "Sat 27 Mar, 10:00 AM · Infopark Phase 2 Auditorium, Kochi · From ₹249. A practical day on building products with AI, for developers, designers and founders in Kerala. Talks from engineers shipping AI features in Kochi and Trivandr…",
     "tags": [],
-    "url": "https://eventnews.in/events/techspectations-2027",
-    "registerUrl": "https://www.techspectations.com/",
+    "url": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
     "sourceUrls": [
-      "https://eventnews.in/events/techspectations-2027"
+      "https://ventefo.com/e/pilot-kerala-ai-builders-meetup"
     ],
     "sourceIds": [
       "openai-web-discovery"

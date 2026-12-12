@@ -463,6 +463,33 @@
       "firstSeenAt": "2026-11-19"
     },
     {
+      "id": "tinkerhub-events-3c24jbbgbf",
+      "title": "Your Name, Your Type: Typography Workshop",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Your Name, Your Type: a fun 2-hour typography workshop where you'll explore and design your name in a script you can't read. Discover unfamiliar letters, experiment with their shapes and forms, and create a personalised typographic bookmark to take home. No design experience need",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Product Design"
+      ],
+      "url": "https://tinkerhub.org/events/3C24JBBGBF/your-name-your-type-typography-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/3C24JBBGBF/your-name-your-type-typography-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-12"
+    },
+    {
       "id": "tinkerhub-events-9ewublg160",
       "title": "What's the Twist?: Pipe Cleaner Craft Workshop",
       "start": "2026-12-19",
@@ -490,6 +517,33 @@
       "firstSeenAt": "2026-12-07"
     },
     {
+      "id": "tinkerhub-events-eefv0ibxq4",
+      "title": "Charmify: Clay Charm Making Workshop",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Charmify: a fun, hands-on creative workshop where you explore air-dry clay and turn your imagination into adorable handmade creations. Each participant gets clay, paints, brushes and modelling tools, plus inspiration pictures and handmade samples. Learn the basics of clay modelli",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Product Design"
+      ],
+      "url": "https://tinkerhub.org/events/EEFV0IBXQ4/charmify-clay-charm-making-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/EEFV0IBXQ4/charmify-clay-charm-making-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-12"
+    },
+    {
       "id": "tinkerhub-events-ge8u7vkzzq",
       "title": "Napkin to Narrative: Script Writing Workshop",
       "start": "2026-12-19",
@@ -515,6 +569,60 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-12-05"
+    },
+    {
+      "id": "tinkerhub-events-gtsuzl5itg",
+      "title": "Strings & Circles: Guitar Workshop",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Strings & Circles: A Guitar & Jam Session. Ever wondered how your favorite songs actually fit together? Join us for a laid-back, interactive acoustic session where we decode the music wheel, break down essential chord progressions, and bring it all together in a live group jam. W",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Music"
+      ],
+      "url": "https://tinkerhub.org/events/GTSUZL5ITG/strings-circles-guitar-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/GTSUZL5ITG/strings-circles-guitar-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-12"
+    },
+    {
+      "id": "tinkerhub-events-k0vuk3grkg",
+      "title": "Brew Curious: Coffee Making Workshop",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Brew Curious: a hands-on pour-over coffee workshop. Curated by Niyas V. Part of Space Carnival at TinkerSpace Kochi.",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Product Design"
+      ],
+      "url": "https://tinkerhub.org/events/K0VUK3GRKG/brew-curious-coffee-making-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/K0VUK3GRKG/brew-curious-coffee-making-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-12"
     },
     {
       "id": "tinkerhub-events-ksdmb5ud3p",
@@ -679,26 +787,6 @@
       "firstSeenAt": "2026-12-07"
     },
     {
-      "id": "web-make-with-makey-online-build-sprint-ef07a9e7a3",
-      "title": "Make with Makey — online build sprint",
-      "start": "2026-12-21",
-      "end": "2027-01-20",
-      "category": "webdev",
-      "venue": "Online, with build days in Kochi and Calicut",
-      "city": "Kochi area / online",
-      "organizer": "Maker Faire Kochi",
-      "blurb": "Four-week public build sprint leading into Maker Faire Kochi; participants build and document projects openly.",
-      "tags": [],
-      "url": "https://makerfaire.in/makewithmakey",
-      "sourceUrls": [
-        "https://makerfaire.in/makewithmakey"
-      ],
-      "sourceIds": [
-        "openai-web-discovery"
-      ],
-      "firstSeenAt": "2026-12-11"
-    },
-    {
       "id": "tinkerhub-events-1rh7babw5b",
       "title": "Kuttymakers Lan Party",
       "start": "2026-12-26",
@@ -755,27 +843,48 @@
       "firstSeenAt": "2026-11-19"
     },
     {
-      "id": "web-techspectations-2027-41df7bf62f",
-      "title": "Techspectations 2027",
-      "start": "2027-01-29",
-      "end": "2027-01-29",
+      "id": "web-maker-faire-kochi-2027-feffe56107",
+      "title": "Maker Faire Kochi 2027",
+      "start": "2027-02-05",
+      "end": "2027-02-06",
       "startTime": "09:00",
       "endTime": "18:00",
       "category": "webdev",
-      "venue": "Le Meridien, Kochi, Kerala (Grand Ballroom)",
-      "city": "Kochi, Kerala",
-      "organizer": "Manorama Digital, Malayala Manorama Group",
-      "blurb": "Techspectations 2027 is the flagship technology summit from Manorama Online, and it takes place on 29 January 2027 at Le Meridien in Kochi, Kerala. It is a single-day summit,…",
+      "venue": "The Grounds @ Chakola Mill",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
+      "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
       "tags": [],
-      "url": "https://eventnews.in/events/techspectations-2027",
-      "registerUrl": "https://www.techspectations.com/",
+      "url": "https://makerfaire.in/",
       "sourceUrls": [
-        "https://eventnews.in/events/techspectations-2027"
+        "https://makerfaire.in/"
       ],
       "sourceIds": [
         "openai-web-discovery"
       ],
-      "firstSeenAt": "2026-12-11"
+      "firstSeenAt": "2026-12-12"
+    },
+    {
+      "id": "web-ai-for-builders-kerala-tech-meetup-4615cc5bac",
+      "title": "AI for Builders: Kerala Tech Meetup",
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "startTime": "10:00",
+      "endTime": "17:00",
+      "category": "ai",
+      "venue": "Infopark Phase 2 Auditorium",
+      "city": "Kochi",
+      "organizer": "Ventefo",
+      "blurb": "Sat 27 Mar, 10:00 AM · Infopark Phase 2 Auditorium, Kochi · From ₹249. A practical day on building products with AI, for developers, designers and founders in Kerala. Talks from engineers shipping AI features in Kochi and Trivandr…",
+      "tags": [],
+      "url": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
+      "sourceUrls": [
+        "https://ventefo.com/e/pilot-kerala-ai-builders-meetup"
+      ],
+      "sourceIds": [
+        "openai-web-discovery"
+      ],
+      "firstSeenAt": "2026-12-12"
     }
   ]
 }
