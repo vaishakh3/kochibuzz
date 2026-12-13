@@ -785,6 +785,27 @@
     "firstSeenAt": "2026-12-07"
   },
   {
+    "id": "web-make-with-makey-ef07a9e7a3",
+    "title": "Make with Makey",
+    "start": "2026-12-21",
+    "end": "2027-01-20",
+    "endTime": "23:59",
+    "category": "webdev",
+    "venue": "Online, with build days in Kochi and Calicut",
+    "city": "Kochi area / online",
+    "organizer": "Maker Faire Kochi / TinkerHub",
+    "blurb": "Free four-week online build sprint with weekly real-world maker challenges; selected builds are shown at Maker Faire Kochi.",
+    "tags": [],
+    "url": "https://makerfaire.in/makewithmakey",
+    "sourceUrls": [
+      "https://makerfaire.in/makewithmakey"
+    ],
+    "sourceIds": [
+      "openai-web-discovery"
+    ],
+    "firstSeenAt": "2026-12-13"
+  },
+  {
     "id": "tinkerhub-events-1rh7babw5b",
     "title": "Kuttymakers Lan Party",
     "start": "2026-12-26",
@@ -841,43 +862,21 @@
     "firstSeenAt": "2026-11-19"
   },
   {
-    "id": "web-techspectations-2027-75b84a8204",
-    "title": "Techspectations 2027",
-    "start": "2027-01-29",
-    "end": "2027-01-29",
+    "id": "web-maker-faire-kochi-2027-feffe56107",
+    "title": "Maker Faire Kochi 2027",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
     "startTime": "09:00",
     "endTime": "18:00",
-    "category": "hackathon",
-    "venue": "Le Meridien Kochi, Grand Ballroom",
-    "city": "Kochi",
-    "organizer": "Manorama Digital, Malayala Manorama Group",
-    "blurb": "A technology summit covering AI, entrepreneurship, venture capital, technology leadership and an associated open hackathon.",
-    "tags": [],
-    "url": "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html",
-    "sourceUrls": [
-      "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html"
-    ],
-    "sourceIds": [
-      "openai-web-discovery"
-    ],
-    "firstSeenAt": "2026-12-13"
-  },
-  {
-    "id": "web-microsoft-ignite-localhost-kochi-e18365fef6",
-    "title": "Microsoft Ignite //localhost: Kochi",
-    "start": "2027-02-13",
-    "end": "2027-02-13",
-    "startTime": "19:00",
-    "endTime": "21:00",
     "category": "webdev",
-    "venue": "Jain University Kochi",
+    "venue": "The Grounds @ Chakola Mill",
     "city": "Kochi",
-    "organizer": "Microsoft Ignite //localhost",
-    "blurb": "Experience Microsoft Ignite in your local community! Join us for Microsoft Ignite //localhost: Kochi, a free, in-person community event bringing the lates",
+    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
+    "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
     "tags": [],
-    "url": "https://www.meetup.com/ms-ignite-localhost/events/317653644/",
+    "url": "https://makerfaire.in/",
     "sourceUrls": [
-      "https://meetup.com/ms-ignite-localhost/events/317653644"
+      "https://makerfaire.in/"
     ],
     "sourceIds": [
       "openai-web-discovery"

@@ -281,20 +281,20 @@
   },
   {
     "candidate": {
-      "title": "Hack For Tomorrow 2026 — Excel MEC Kochi Hackathon",
+      "title": "Hack For Tomorrow 2026",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": null,
+      "startTime": "10:00",
       "endTime": null,
       "venue": "Government Model Engineering College, Thrikkakara, Edappally",
       "city": "Kochi",
-      "organizer": "Excel MEC / Government Model Engineering College",
-      "description": "A 24-hour technology hackathon focused on building technical solutions, with mentorship and an AI-focused theme.",
-      "categoryHint": "AI; hackathon; startup/product building",
+      "organizer": "Excel, Government Model Engineering College Kochi",
+      "description": "24-hour offline hackathon focused on real-world technical problems and AI/cognition.",
+      "categoryHint": "hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-13"
@@ -861,22 +861,22 @@
   },
   {
     "candidate": {
-      "title": "Techspectations 2027 — The Next Move",
+      "title": "Techspectations 2027 – The Next Move",
       "start": "2027-01-29",
       "end": null,
-      "startTime": null,
-      "endTime": null,
-      "venue": "Le Méridien Kochi",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "venue": "Le Méridien Kochi, Grand Ballroom",
       "city": "Kochi, Kerala",
-      "organizer": "Manorama Online",
-      "description": "Technology summit covering technology, business, startups and future-oriented innovation discussions.",
-      "categoryHint": "technology; startup; business summit",
-      "evidenceUrl": "https://www.techspectations.com/",
-      "registrationUrl": "https://www.techspectations.com/attend.html",
+      "organizer": "Manorama Digital, Malayala Manorama Group",
+      "description": "Technology summit covering technology, business, startups, investment, media and innovation.",
+      "categoryHint": "startup/technology summit",
+      "evidenceUrl": "https://techspectations.com/",
+      "registrationUrl": "https://techspectations.com/attend.html",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.78
     },
-    "reason": "Official page could not be fetched: TypeError: fetch failed",
+    "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-13"
   },
   {
@@ -903,21 +903,21 @@
     "candidate": {
       "title": "Techspectations 2027",
       "start": "2027-01-29",
-      "end": "2027-01-29",
+      "end": null,
       "startTime": null,
       "endTime": null,
       "venue": "Le Méridien, Kochi",
       "city": "Kochi",
-      "organizer": "Manorama Digital, Malayala Manorama Group",
-      "description": "One-day technology summit for business leaders, founders, investors, technology and product professionals, researchers and builders. The official attendance page states that tickets are available through QuicKerala.",
-      "categoryHint": "technology conference / startup summit",
+      "organizer": "Malayala Manorama / Manorama Digital",
+      "description": "Technology summit for founders, investors, business leaders, technology professionals and builders. Official page states that registration is through QuicKerala.",
+      "categoryHint": "technology conference; startup",
       "evidenceUrl": "https://www.techspectations.com/attend.html",
       "registrationUrl": "https://www.techspectations.com/attend.html",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
-    "reason": "Official page could not be fetched: TypeError: fetch failed",
-    "discoveredAt": "2026-12-11"
+    "reason": "This is already covered by an existing calendar event.",
+    "discoveredAt": "2026-12-13"
   },
   {
     "candidate": {
@@ -1155,6 +1155,26 @@
       "registrationUrl": null,
       "sourceKind": "news_listing",
       "confidence": 0.72
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "candidate": {
+      "title": "Global AI Nights – Kochi",
+      "start": "2026-12-17",
+      "end": null,
+      "startTime": "18:00",
+      "endTime": null,
+      "venue": "Not stated in the public listing",
+      "city": "Kochi",
+      "organizer": "Global AI Kochi",
+      "description": "Technology meetup listed for Kochi on Meetup.",
+      "categoryHint": "AI / developer meetup",
+      "evidenceUrl": "https://www.meetup.com/find/in--kochi/technology/",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.55
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-13"
