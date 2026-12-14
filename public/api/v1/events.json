@@ -490,6 +490,60 @@
       "firstSeenAt": "2026-12-12"
     },
     {
+      "id": "tinkerhub-events-4khkgcj64f",
+      "title": "Make Your Own Coaster: Resin Art Workshop",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Make Your Own Coaster: a resin art workshop where you design and pour your own coaster. No experience needed, just bring your creativity. Curated by Indulekha (Craft Mellow). Part of Space Carnival at TinkerSpace Kochi.",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Product Design"
+      ],
+      "url": "https://tinkerhub.org/events/4KHKGCJ64F/make-your-own-coaster-resin-art-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/4KHKGCJ64F/make-your-own-coaster-resin-art-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-14"
+    },
+    {
+      "id": "tinkerhub-events-6vy1r33yxi",
+      "title": "Projection Mapping 101: Projection Mapping Workshop",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "21:00",
+      "endTime": "23:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Explore the world of projection mapping using TouchDesigner! Learn to create and manipulate visuals, experiment with mapping them onto virtual surfaces using simulated displays, and discover how ordinary objects can be transformed into immersive visual experiences. No prior exper",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "AR/VR"
+      ],
+      "url": "https://tinkerhub.org/events/6VY1R33YXI/projection-mapping-101-projection-mapping-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/6VY1R33YXI/projection-mapping-101-projection-mapping-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-14"
+    },
+    {
       "id": "tinkerhub-events-9ewublg160",
       "title": "What's the Twist?: Pipe Cleaner Craft Workshop",
       "start": "2026-12-19",
@@ -542,6 +596,33 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-12-12"
+    },
+    {
+      "id": "tinkerhub-events-eufc57myz4",
+      "title": "MUKHA - The Art of Becoming: Mask Making Workshop",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "21:00",
+      "endTime": "23:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "MUKHA - The Art of Becoming is an immersive mask-making workshop that brings together craft, theatre and psychology. Through conversations, theatre-based activities and hands-on mask-making, you'll explore different sides of yourself, discover your alter ego and express emotions ",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Product Design"
+      ],
+      "url": "https://tinkerhub.org/events/EUFC57MYZ4/mukha-the-art-of-becoming-mask-making-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/EUFC57MYZ4/mukha-the-art-of-becoming-mask-making-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-14"
     },
     {
       "id": "tinkerhub-events-ge8u7vkzzq",
@@ -787,27 +868,6 @@
       "firstSeenAt": "2026-12-07"
     },
     {
-      "id": "web-make-with-makey-ef07a9e7a3",
-      "title": "Make with Makey",
-      "start": "2026-12-21",
-      "end": "2027-01-20",
-      "endTime": "23:59",
-      "category": "webdev",
-      "venue": "Online, with build days in Kochi and Calicut",
-      "city": "Kochi area / online",
-      "organizer": "Maker Faire Kochi / TinkerHub",
-      "blurb": "Free four-week online build sprint with weekly real-world maker challenges; selected builds are shown at Maker Faire Kochi.",
-      "tags": [],
-      "url": "https://makerfaire.in/makewithmakey",
-      "sourceUrls": [
-        "https://makerfaire.in/makewithmakey"
-      ],
-      "sourceIds": [
-        "openai-web-discovery"
-      ],
-      "firstSeenAt": "2026-12-13"
-    },
-    {
       "id": "tinkerhub-events-1rh7babw5b",
       "title": "Kuttymakers Lan Party",
       "start": "2026-12-26",
@@ -862,28 +922,6 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-11-19"
-    },
-    {
-      "id": "web-maker-faire-kochi-2027-feffe56107",
-      "title": "Maker Faire Kochi 2027",
-      "start": "2027-02-05",
-      "end": "2027-02-06",
-      "startTime": "09:00",
-      "endTime": "18:00",
-      "category": "webdev",
-      "venue": "The Grounds @ Chakola Mill",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
-      "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
-      "tags": [],
-      "url": "https://makerfaire.in/",
-      "sourceUrls": [
-        "https://makerfaire.in/"
-      ],
-      "sourceIds": [
-        "openai-web-discovery"
-      ],
-      "firstSeenAt": "2026-12-13"
     }
   ]
 }

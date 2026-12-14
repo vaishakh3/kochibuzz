@@ -1,26 +1,6 @@
 [
   {
     "candidate": {
-      "title": "STN Conclave 2026",
-      "start": "2026-12-10",
-      "end": "2026-12-13",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Kochi, Kerala, India",
-      "city": "Kochi",
-      "organizer": "STN South Asia",
-      "description": "A founder-focused conclave with more than 400 founders. The official page does not specify a more precise Kochi-area venue in the available evidence.",
-      "categoryHint": "startup / founder conclave",
-      "evidenceUrl": "https://stnsa.org/conclave",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.9
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-11-01"
-  },
-  {
-    "candidate": {
       "title": "8th International Conference on Data Science & Engineering (ICDSE 2027)",
       "start": "2027-01-06",
       "end": "2027-01-08",
@@ -421,26 +401,6 @@
   },
   {
     "candidate": {
-      "title": "Cognicraft 2026",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Ernakulam, Kerala",
-      "city": "Ernakulam/Kochi area",
-      "organizer": "FOSS United",
-      "description": "Open-source event listed in the FOSS United event timeline. The listing provides the dates and Ernakulam location.",
-      "categoryHint": "open source; technology",
-      "evidenceUrl": "https://fossunited.org/events/timeline",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.78
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-03"
-  },
-  {
-    "candidate": {
       "title": "KOCHI ZONALS 2026",
       "start": "2026-12-16",
       "end": "2026-12-18",
@@ -466,18 +426,18 @@
       "end": "2027-02-06",
       "startTime": "09:00",
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill",
-      "city": "Kochi, Kerala",
+      "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery, Kochi, Kerala 683104",
+      "city": "North Kalamassery, Kochi",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public festival of invention, creativity and hands-on learning featuring makers, inventors, engineers, students, hobbyists and hardware startups.",
-      "categoryHint": "maker; creative technology; hardware startup",
+      "description": "Public maker festival featuring invention, robotics, electronics, 3D printing, hands-on workshops and live demonstrations. Admission is free.",
+      "categoryHint": "maker / hardware / creative technology",
       "evidenceUrl": "https://makerfaire.in/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 1
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-13"
+    "discoveredAt": "2026-12-14"
   },
   {
     "candidate": {
@@ -518,26 +478,6 @@
     },
     "reason": "Official page could not be fetched: Error: HTTP 999",
     "discoveredAt": "2026-12-03"
-  },
-  {
-    "candidate": {
-      "title": "Kochi ZONALS 2026 Techfest",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Ernakulam, Kerala",
-      "city": "Ernakulam/Kochi, Kerala",
-      "organizer": "Techfest, IIT Bombay",
-      "description": "Technology festival featuring spherical robotics, robotic-arm hardware, autonomous maze robotics, prompt-to-app development, civic tech and a national AI challenge.",
-      "categoryHint": "technology; robotics; AI; product innovation",
-      "evidenceUrl": "https://arinjo.in/places/ernakulam",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.79
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-24"
   },
   {
     "candidate": {
@@ -641,26 +581,6 @@
   },
   {
     "candidate": {
-      "title": "Manus Fellow Event — Water Metro Edition",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Kochi Water Metro",
-      "city": "Kochi, Kerala",
-      "organizer": "Manus Fellow — Robin Francis",
-      "description": "Approval-based AI builder event with demonstrations, hands-on challenges, project showcases and networking. Limited to 100 participants.",
-      "categoryHint": "creative technology / AI workshop",
-      "evidenceUrl": "https://luma.com/opt4pve5",
-      "registrationUrl": "https://luma.com/opt4pve5",
-      "sourceKind": "official_event_page",
-      "confidence": 0.9
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-11-24"
-  },
-  {
-    "candidate": {
       "title": "Kochi Regionals",
       "start": "2027-01-08",
       "end": null,
@@ -681,23 +601,23 @@
   },
   {
     "candidate": {
-      "title": "Machinery Expo Keralam 2027",
+      "title": "Machinery Expo Keralam 2027 — Invest in Innovations",
       "start": "2027-01-04",
       "end": "2027-01-07",
       "startTime": null,
       "endTime": null,
-      "venue": "KINFRA International Exhibition Centre, Infopark Express Way, Kakkanad",
-      "city": "Kakkanad, Ernakulam",
-      "organizer": "Department of Industries & Commerce, Government of Kerala",
-      "description": "Technology and manufacturing exhibition covering industrial machinery, robotics and related innovations.",
-      "categoryHint": "technology / manufacturing / startup ecosystem",
+      "venue": "KINFRA International Exhibition Centre, Infopark Express Way, Kakkanad, Ernakulam",
+      "city": "Kakkanad, Ernakulam, Kochi",
+      "organizer": "Machinery Expo Keralam",
+      "description": "Four-day industrial technology and machinery exhibition covering technology sourcing, transfers, robotics, manufacturing and related sectors.",
+      "categoryHint": "technology / industrial innovation / startup ecosystem",
       "evidenceUrl": "https://machineryexpokerala.in/",
       "registrationUrl": "https://machineryexpokerala.in/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-12"
+    "discoveredAt": "2026-12-14"
   },
   {
     "candidate": {
@@ -708,36 +628,16 @@
       "endTime": null,
       "venue": "Grand Hyatt Kochi Bolgatty",
       "city": "Kochi",
-      "organizer": "Infoparks Kerala",
-      "description": "A two-day aviation-technology and global capability-centre leadership summit announced on LinkedIn. The announcement states that it is invitation-only.",
-      "categoryHint": "technology / GCC / aviation tech",
+      "organizer": "Infopark Kerala",
+      "description": "A two-day aviation GCC leadership summit announced for Kochi, focused on aviation technology and global capability centres. The event is described as invitation-only.",
+      "categoryHint": "technology/startup",
       "evidenceUrl": "https://in.linkedin.com/company/techkeralam",
       "registrationUrl": null,
-      "sourceKind": "social_post",
-      "confidence": 0.93
+      "sourceKind": "organizer_page",
+      "confidence": 0.86
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-12"
-  },
-  {
-    "candidate": {
-      "title": "COGNICRAFT 2026",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Rajagiri School of Engineering and Technology on 12 December; Kochi Water Metro on 13 December",
-      "city": "Kochi, Kerala",
-      "organizer": "RSET IEEE Student Branch / IEEE CS SYP TechX CogniCraft",
-      "description": "Two-day innovation event for students and builders working on cognitive assistive technology, including software and physical-device tracks, with open-source and hardware relevance.",
-      "categoryHint": "maker / open source / assistive technology",
-      "evidenceUrl": "https://techxcognicraft.vercel.app/",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.97
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-11-30"
+    "discoveredAt": "2026-12-14"
   },
   {
     "candidate": {
@@ -798,26 +698,6 @@
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-11-28"
-  },
-  {
-    "candidate": {
-      "title": "COGNICRAFT 2026",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "startTime": "10:00",
-      "endTime": null,
-      "venue": "Rajagiri School of Engineering and Technology on December 12; Kochi Water Metro on December 13",
-      "city": "Kochi, Kerala",
-      "organizer": "RSET IEEE Student Branch in collaboration with Rajagiri School of Engineering and Technology",
-      "description": "Innovation event focused on designing cognitive assistive technologies for neurodivergent individuals, with cognitive software and physical cognitive-device tracks.",
-      "categoryHint": "AI; design; assistive technology; creative technology",
-      "evidenceUrl": "https://eventnews.in/tech-events-in-kochi/",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.86
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-08"
   },
   {
     "candidate": {

@@ -126,10 +126,6 @@
     "infopark-148-26828": "2026-11-19",
     "infopark-438-26821": "2026-11-19",
     "infopark-438-26823": "2026-11-19",
-    "infopark-326-26779": "2026-11-19",
-    "infopark-326-26780": "2026-11-19",
-    "infopark-326-26781": "2026-11-19",
-    "infopark-326-26782": "2026-11-19",
     "infopark-266-26761": "2026-11-19",
     "dodge-workable-651a72400f": "2026-11-19",
     "dodge-workable-8d2c213d29": "2026-11-19",
@@ -358,8 +354,9 @@
     "tinkerhub-events-eefv0ibxq4": "2026-12-12",
     "tinkerhub-events-gtsuzl5itg": "2026-12-12",
     "tinkerhub-events-k0vuk3grkg": "2026-12-12",
-    "web-make-with-makey-ef07a9e7a3": "2026-12-13",
-    "web-maker-faire-kochi-2027-feffe56107": "2026-12-13"
+    "tinkerhub-events-4khkgcj64f": "2026-12-14",
+    "tinkerhub-events-6vy1r33yxi": "2026-12-14",
+    "tinkerhub-events-eufc57myz4": "2026-12-14"
   },
   "lastCounts": {
     "infopark-jobs": 371,
@@ -376,6 +373,6 @@
     "paytm-payments-kochi-lever": 9,
     "gdg-cloud-kochi": 4,
     "gdg-cochin": 4,
-    "tinkerhub-events": 15
+    "tinkerhub-events": 18
   }
 }
