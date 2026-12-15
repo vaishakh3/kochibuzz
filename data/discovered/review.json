@@ -268,16 +268,16 @@
       "endTime": null,
       "venue": "Government Model Engineering College, Thrikkakara, Edappally",
       "city": "Kochi, Kerala",
-      "organizer": "Excel 2026, Government Model Engineering College",
-      "description": "24-hour student hackathon with free registration through Devfolio; teams of 2–4. The official page states that registration closes on December 5, 2026.",
-      "categoryHint": "college coding hackathon",
+      "organizer": "Excel MEC / Government Model Engineering College",
+      "description": "A 24-hour technology hackathon focused on collaborative technical problem-solving, innovation and mentorship.",
+      "categoryHint": "startup; maker; technology; hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
-      "registrationUrl": "https://hft.excelmec.org/",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-14"
+    "discoveredAt": "2026-12-15"
   },
   {
     "candidate": {
@@ -426,18 +426,18 @@
       "end": "2027-02-06",
       "startTime": "09:00",
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery, Kochi, Kerala 683104",
-      "city": "North Kalamassery, Kochi",
-      "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public maker festival featuring invention, robotics, electronics, 3D printing, hands-on workshops and live demonstrations. Admission is free.",
-      "categoryHint": "maker / hardware / creative technology",
+      "venue": "The Grounds @ Chakola Mill, North Kalamassery",
+      "city": "Kochi, Kerala",
+      "organizer": "TinkerHub Foundation; MakerGram; Kerala Startup Mission",
+      "description": "Public maker festival featuring invention, creativity, hands-on learning, maker exhibits, workshops and live demonstrations.",
+      "categoryHint": "maker; creative-tech; hardware; startups",
       "evidenceUrl": "https://makerfaire.in/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 1
+      "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-14"
+    "discoveredAt": "2026-12-15"
   },
   {
     "candidate": {
@@ -741,23 +741,23 @@
   },
   {
     "candidate": {
-      "title": "Techspectations 2027 – The Next Move",
+      "title": "Techspectations 2027",
       "start": "2027-01-29",
       "end": null,
       "startTime": "09:00",
       "endTime": "18:00",
-      "venue": "Le Méridien Kochi, Grand Ballroom",
+      "venue": "Le Méridien, Kochi",
       "city": "Kochi, Kerala",
-      "organizer": "Manorama Digital, Malayala Manorama Group",
-      "description": "Technology summit covering technology, business, startups, investment, media and innovation.",
-      "categoryHint": "startup/technology summit",
+      "organizer": "Manorama Digital / Malayala Manorama Group",
+      "description": "Technology summit covering technology, business, startups, investment and innovation, with founder and entrepreneurship-focused programming.",
+      "categoryHint": "startup; founders; technology",
       "evidenceUrl": "https://techspectations.com/",
       "registrationUrl": "https://techspectations.com/attend.html",
       "sourceKind": "official_event_page",
-      "confidence": 0.78
+      "confidence": 0.95
     },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-13"
+    "reason": "Official page could not be fetched: TypeError: fetch failed",
+    "discoveredAt": "2026-12-15"
   },
   {
     "candidate": {
@@ -781,23 +781,23 @@
   },
   {
     "candidate": {
-      "title": "Techspectations 2027 — The Next Move",
+      "title": "Techspectations 2027",
       "start": "2027-01-29",
       "end": null,
       "startTime": null,
       "endTime": null,
       "venue": "Le Méridien, Kochi",
-      "city": "Kochi",
-      "organizer": "Malayala Manorama, led by Manorama Digital",
-      "description": "A one-day technology summit for business leaders, founders, entrepreneurs, investors, technology professionals and aspiring builders.",
-      "categoryHint": "technology summit; startups; entrepreneurship",
+      "city": "Kochi, Kerala",
+      "organizer": "Manorama Digital, Malayala Manorama Group",
+      "description": "One-day technology summit for founders, entrepreneurs, investors, technology leaders and builders. Official attendance and pass booking information is available.",
+      "categoryHint": "technology conference; startups; entrepreneurship",
       "evidenceUrl": "https://www.techspectations.com/attend.html",
       "registrationUrl": "https://www.techspectations.com/attend.html",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "Official page could not be fetched: TypeError: fetch failed",
-    "discoveredAt": "2026-12-14"
+    "discoveredAt": "2026-12-15"
   },
   {
     "candidate": {
@@ -1138,5 +1138,45 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-14"
+  },
+  {
+    "candidate": {
+      "title": "Dhanam Healthcare Summit 2027",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Le Méridien Convention Centre, Maradu",
+      "city": "Kochi, Kerala",
+      "organizer": "Dhanam",
+      "description": "Healthcare business summit connecting entrepreneurs, promoters raising capital, investors and industry leaders.",
+      "categoryHint": "startup; founders; entrepreneurship; technology",
+      "evidenceUrl": "https://dhanamhealthcaresummit.com/",
+      "registrationUrl": null,
+      "sourceKind": "official_event_page",
+      "confidence": 0.94
+    },
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-15"
+  },
+  {
+    "candidate": {
+      "title": "KSUG.AI India #13 meetup @ HPE",
+      "start": "2027-01-16",
+      "end": null,
+      "startTime": "09:00",
+      "endTime": null,
+      "venue": "HPE, Kochi area",
+      "city": "Kochi, Kerala, India",
+      "organizer": "KSUG.AI India",
+      "description": "A developer and technology meetup listed as hybrid, with an in-person Kochi-area venue identified as HPE.",
+      "categoryHint": "developer / AI / technology meetup",
+      "evidenceUrl": "https://www.meetup.com/find/in--kochi/networking/",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.7
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-15"
   }
 ]

@@ -108,8 +108,6 @@
     "infopark-378-25105": "2026-11-03",
     "infopark-79-26606": "2026-11-04",
     "infopark-209-25795": "2026-11-05",
-    "tinkerhub-events-1o5z0006c4": "2026-11-19",
-    "tinkerhub-events-qqzp5ky91o": "2026-11-19",
     "tinkerhub-events-8buni6m2mh": "2026-11-19",
     "infopark-227-26916": "2026-11-19",
     "infopark-266-26914": "2026-11-19",
@@ -168,7 +166,6 @@
     "infopark-250-14090": "2026-11-19",
     "infopark-259-9425": "2026-11-19",
     "infopark-390-26938": "2026-11-20",
-    "infopark-421-26933": "2026-11-20",
     "infopark-79-26935": "2026-11-20",
     "infopark-95-26919": "2026-11-20",
     "infopark-250-18022": "2026-11-20",
@@ -200,7 +197,6 @@
     "infopark-182-27015": "2026-11-25",
     "infopark-378-27017": "2026-11-25",
     "infopark-378-27018": "2026-11-25",
-    "infopark-103-24907": "2026-11-25",
     "infopark-421-27027": "2026-11-26",
     "infopark-421-26695": "2026-11-26",
     "infopark-421-26696": "2026-11-26",
@@ -217,10 +213,8 @@
     "infopark-555-26382": "2026-11-27",
     "infopark-132-27072": "2026-11-28",
     "infopark-568-27073": "2026-11-28",
-    "infopark-103-27092": "2026-11-30",
     "infopark-259-27095": "2026-11-30",
     "infopark-266-27089": "2026-11-30",
-    "infopark-391-27093": "2026-11-30",
     "infopark-419-27094": "2026-11-30",
     "infopark-261-25746": "2026-11-30",
     "dodge-workable-7dd609cf7e": "2026-12-01",
@@ -258,10 +252,6 @@
     "infopark-569-27140": "2026-12-02",
     "infopark-569-27141": "2026-12-02",
     "infopark-85-27145": "2026-12-02",
-    "infopark-251-27060": "2026-12-02",
-    "infopark-251-27061": "2026-12-02",
-    "infopark-251-27062": "2026-12-02",
-    "infopark-251-27063": "2026-12-02",
     "infopark-428-26993": "2026-12-02",
     "infopark-85-26928": "2026-12-02",
     "infopark-85-26774": "2026-12-02",
@@ -355,14 +345,16 @@
     "tinkerhub-events-4khkgcj64f": "2026-12-14",
     "tinkerhub-events-6vy1r33yxi": "2026-12-14",
     "tinkerhub-events-eufc57myz4": "2026-12-14",
-    "web-maker-faire-kochi-2027-feffe56107": "2026-12-14"
+    "tinkerhub-events-f0hc4uwisg": "2026-12-15",
+    "web-make-with-makey-online-build-sprint-ef07a9e7a3": "2026-12-15",
+    "zaintech-workable-91b5fc6925": "2026-12-15"
   },
   "lastCounts": {
     "infopark-jobs": 371,
     "paytm-payments-ernakulam-lever": 5,
     "opalus-workable": 0,
     "dodge-workable": 9,
-    "zaintech-workable": 0,
+    "zaintech-workable": 1,
     "reply-lever": 3,
     "ksum-careers": 0,
     "luma-kochi": 3,
@@ -372,6 +364,6 @@
     "paytm-payments-kochi-lever": 9,
     "gdg-cloud-kochi": 4,
     "gdg-cochin": 4,
-    "tinkerhub-events": 18
+    "tinkerhub-events": 17
   }
 }

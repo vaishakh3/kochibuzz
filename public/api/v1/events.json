@@ -436,33 +436,6 @@
       "firstSeenAt": "2026-08-20"
     },
     {
-      "id": "tinkerhub-events-1o5z0006c4",
-      "title": "Maker Thursday: Prototype Mastery",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Prototyping Mastery is a free, open meetup on how to approach hardware prototyping. Most projects fail from bad choices, not bad code. We'll discuss what to use for what: microcontrollers, displays, batteries and power, breadboard vs perfboard vs custom PCB, and which modules are",
-      "tags": [
-        "TinkerHub",
-        "Meetup",
-        "Community Building"
-      ],
-      "url": "https://tinkerhub.org/events/1O5Z0006C4/maker-thursday-prototype-mastery",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/1O5Z0006C4/maker-thursday-prototype-mastery"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-11-19"
-    },
-    {
       "id": "tinkerhub-events-3c24jbbgbf",
       "title": "Your Name, Your Type: Typography Workshop",
       "start": "2026-12-19",
@@ -623,6 +596,33 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-12-14"
+    },
+    {
+      "id": "tinkerhub-events-f0hc4uwisg",
+      "title": "Sparks Fly: Power Tools Workshop",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "22:00",
+      "endTime": "23:30",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Sparks Fly: Ever wanted to join two pieces of metal or slice clean through steel? In this 1.5-hour hands-on session you'll learn the basics of welding and angle grinding, how to handle power tools safely, and try your first cut and weld yourself. Gloves on, goggles down, no exper",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Product Design"
+      ],
+      "url": "https://tinkerhub.org/events/F0HC4UWISG/sparks-fly-power-tools-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/F0HC4UWISG/sparks-fly-power-tools-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-15"
     },
     {
       "id": "tinkerhub-events-ge8u7vkzzq",
@@ -787,33 +787,6 @@
       "firstSeenAt": "2026-12-07"
     },
     {
-      "id": "tinkerhub-events-qqzp5ky91o",
-      "title": "Space Carnival",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "startTime": "00:30",
-      "endTime": "23:30",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "TInkerspace carnival the annual celebration of tinkerspace kochi",
-      "tags": [
-        "TinkerHub",
-        "Meetup",
-        "Community Building"
-      ],
-      "url": "https://tinkerhub.org/events/QQZP5KY91O/space-carnival",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/QQZP5KY91O/space-carnival"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-11-19"
-    },
-    {
       "id": "tinkerhub-events-rxnxzgi432",
       "title": "#JustWokeUpLikeThis: Makeup Workshop",
       "start": "2026-12-19",
@@ -866,6 +839,27 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-12-07"
+    },
+    {
+      "id": "web-make-with-makey-online-build-sprint-ef07a9e7a3",
+      "title": "Make with Makey — Online Build Sprint",
+      "start": "2026-12-21",
+      "end": "2027-01-20",
+      "endTime": "23:59",
+      "category": "webdev",
+      "venue": "Online; associated Kochi showcase at Maker Faire Kochi, The Grounds @ Chakola Mill",
+      "city": "Kochi, Kerala",
+      "organizer": "Maker Faire Kochi organizing team",
+      "blurb": "Free four-week build sprint with weekly real-world challenges. Selected builds may be showcased at Maker Faire Kochi on 5–6 February 2027.",
+      "tags": [],
+      "url": "https://makerfaire.in/makewithmakey",
+      "sourceUrls": [
+        "https://makerfaire.in/makewithmakey"
+      ],
+      "sourceIds": [
+        "openai-web-discovery"
+      ],
+      "firstSeenAt": "2026-12-15"
     },
     {
       "id": "tinkerhub-events-1rh7babw5b",
@@ -922,28 +916,6 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-11-19"
-    },
-    {
-      "id": "web-maker-faire-kochi-2027-feffe56107",
-      "title": "Maker Faire Kochi 2027",
-      "start": "2027-02-05",
-      "end": "2027-02-06",
-      "startTime": "09:00",
-      "endTime": "18:00",
-      "category": "webdev",
-      "venue": "The Grounds @ Chakola Mill",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
-      "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
-      "tags": [],
-      "url": "https://makerfaire.in/",
-      "sourceUrls": [
-        "https://makerfaire.in/"
-      ],
-      "sourceIds": [
-        "openai-web-discovery"
-      ],
-      "firstSeenAt": "2026-12-14"
     }
   ]
 }

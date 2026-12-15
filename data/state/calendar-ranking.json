@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "decisions": {
     "2026-12-19": {
-      "signature": "d097d85a31c2423ce072bb7b60da095b0ea8f7039d3a9981a964547506b97088",
-      "eventId": "tinkerhub-events-qqzp5ky91o",
-      "reason": "The annual Space Carnival is the broadest public event and brings together multiple workshops and community activities at TinkerSpace.",
+      "signature": "0692ce9ccf01c2bb9c091b1d6ebbac7900c6ae56b8256c0a05baa0ca5292a9c3",
+      "eventId": "tinkerhub-events-6vy1r33yxi",
+      "reason": "A distinctive hands-on technology workshop introducing projection mapping with TouchDesigner at TinkerSpace.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-14T01:01:05.171Z"
+      "rankedAt": "2026-12-15T12:44:10.464Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 2249,
-    "outputTokens": 67
+    "inputTokens": 2301,
+    "outputTokens": 62
   }
 }
