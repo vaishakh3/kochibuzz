@@ -517,33 +517,6 @@
       "firstSeenAt": "2026-12-14"
     },
     {
-      "id": "tinkerhub-events-9ewublg160",
-      "title": "What's the Twist?: Pipe Cleaner Craft Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "10:00",
-      "endTime": "12:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "What's the twist? A fun, hands-on craft workshop where you'll learn to bend, twist and shape colourful pipe cleaners into different creations like flowers, animals, accessories and more. Participants will get to explore basic pipe cleaner crafting techniques, learn how to twist, ",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/9EWUBLG160/what-s-the-twist-pipe-cleaner-craft-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/9EWUBLG160/what-s-the-twist-pipe-cleaner-craft-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-07"
-    },
-    {
       "id": "tinkerhub-events-eefv0ibxq4",
       "title": "Charmify: Clay Charm Making Workshop",
       "start": "2026-12-19",
@@ -841,25 +814,31 @@
       "firstSeenAt": "2026-12-07"
     },
     {
-      "id": "web-make-with-makey-online-build-sprint-ef07a9e7a3",
-      "title": "Make with Makey — Online Build Sprint",
-      "start": "2026-12-21",
-      "end": "2027-01-20",
-      "endTime": "23:59",
+      "id": "tinkerhub-events-8bh8jsqteg",
+      "title": "Letters from the North Pole: Acrylic Painting Workshop",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "14:00",
+      "endTime": "17:00",
       "category": "webdev",
-      "venue": "Online; associated Kochi showcase at Maker Faire Kochi, The Grounds @ Chakola Mill",
-      "city": "Kochi, Kerala",
-      "organizer": "Maker Faire Kochi organizing team",
-      "blurb": "Free four-week build sprint with weekly real-world challenges. Selected builds may be showcased at Maker Faire Kochi on 5–6 February 2027.",
-      "tags": [],
-      "url": "https://makerfaire.in/makewithmakey",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Letters from the North Pole: paint your own Christmas postcard with acrylics and we'll post it to someone you love. No experience needed. Curated by Elizabeth Rachel Yohannan. Part of Space Carnival at TinkerSpace Kochi.",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Product Design"
+      ],
+      "url": "https://tinkerhub.org/events/8BH8JSQTEG/letters-from-the-north-pole-acrylic-painting-workshop",
       "sourceUrls": [
-        "https://makerfaire.in/makewithmakey"
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/8BH8JSQTEG/letters-from-the-north-pole-acrylic-painting-workshop"
       ],
       "sourceIds": [
-        "openai-web-discovery"
+        "tinkerhub-events"
       ],
-      "firstSeenAt": "2026-12-15"
+      "firstSeenAt": "2026-12-16"
     },
     {
       "id": "tinkerhub-events-1rh7babw5b",
@@ -916,6 +895,28 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-11-19"
+    },
+    {
+      "id": "web-maker-faire-kochi-2027-feffe56107",
+      "title": "Maker Faire Kochi 2027",
+      "start": "2027-02-05",
+      "end": "2027-02-06",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "category": "webdev",
+      "venue": "The Grounds @ Chakola Mill",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
+      "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
+      "tags": [],
+      "url": "https://makerfaire.in/",
+      "sourceUrls": [
+        "https://makerfaire.in/"
+      ],
+      "sourceIds": [
+        "openai-web-discovery"
+      ],
+      "firstSeenAt": "2026-12-16"
     }
   ]
 }

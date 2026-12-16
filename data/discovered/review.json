@@ -606,18 +606,18 @@
       "end": "2027-01-07",
       "startTime": null,
       "endTime": null,
-      "venue": "KINFRA International Exhibition Centre, Infopark Express Way, Kakkanad, Ernakulam",
-      "city": "Kakkanad, Ernakulam, Kochi",
-      "organizer": "Machinery Expo Keralam",
-      "description": "Four-day industrial technology and machinery exhibition covering technology sourcing, transfers, robotics, manufacturing and related sectors.",
-      "categoryHint": "technology / industrial innovation / startup ecosystem",
+      "venue": "KINFRA International Exhibition Centre, Infopark Express Way, Kakkanad",
+      "city": "Ernakulam, Kerala",
+      "organizer": "Department of Industries & Commerce, Government of Kerala",
+      "description": "Technology and manufacturing exhibition covering machine tools, automation, CNC machines, systems, advanced processing and packaging machinery, with live demonstrations and MSME-focused technology showcases.",
+      "categoryHint": "technology / manufacturing / startup ecosystem",
       "evidenceUrl": "https://machineryexpokerala.in/",
-      "registrationUrl": "https://machineryexpokerala.in/",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-14"
+    "discoveredAt": "2026-12-16"
   },
   {
     "candidate": {
@@ -627,17 +627,17 @@
       "startTime": null,
       "endTime": null,
       "venue": "Grand Hyatt Kochi Bolgatty",
-      "city": "Kochi",
-      "organizer": "Infopark Kerala",
-      "description": "A two-day aviation GCC leadership summit announced for Kochi, focused on aviation technology and global capability centres. The event is described as invitation-only.",
-      "categoryHint": "technology/startup",
+      "city": "Kochi, Kerala",
+      "organizer": "Infoparks Kerala",
+      "description": "A two-day aviation technology and GCC leadership summit announced by Infopark. The announcement states that the summit is invitation-only and will bring together C-suite leaders, CIOs, CTOs and global delivery heads from global airlines.",
+      "categoryHint": "technology / aviation-tech / GCC leadership",
       "evidenceUrl": "https://in.linkedin.com/company/techkeralam",
       "registrationUrl": null,
       "sourceKind": "organizer_page",
-      "confidence": 0.86
+      "confidence": 0.96
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-14"
+    "discoveredAt": "2026-12-16"
   },
   {
     "candidate": {
@@ -1064,20 +1064,20 @@
       "title": "AI for Builders: Kerala Tech Meetup",
       "start": "2027-03-27",
       "end": null,
-      "startTime": null,
-      "endTime": null,
-      "venue": "Kochi, Kerala",
-      "city": "Kochi",
-      "organizer": "Not stated on the public event page",
-      "description": "A technology meetup for builders focused on AI. The public listing states that it is scheduled for Saturday, 27 March 2027 in Kochi.",
-      "categoryHint": "AI; builders; technology meetup",
+      "startTime": "10:00",
+      "endTime": "17:00",
+      "venue": "Infopark Phase 2 Auditorium",
+      "city": "Kochi, Kerala",
+      "organizer": "Ventefo",
+      "description": "Technology meetup focused on building products with AI, featuring talks, a hands-on build session and a demo hour for local teams.",
+      "categoryHint": "AI / developer / startup",
       "evidenceUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "registrationUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
-      "sourceKind": "official_event_page",
-      "confidence": 0.76
+      "sourceKind": "organizer_page",
+      "confidence": 0.82
     },
     "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-14"
+    "discoveredAt": "2026-12-16"
   },
   {
     "candidate": {
