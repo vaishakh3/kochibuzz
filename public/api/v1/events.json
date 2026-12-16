@@ -436,60 +436,6 @@
       "firstSeenAt": "2026-08-20"
     },
     {
-      "id": "tinkerhub-events-3c24jbbgbf",
-      "title": "Your Name, Your Type: Typography Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Your Name, Your Type: a fun 2-hour typography workshop where you'll explore and design your name in a script you can't read. Discover unfamiliar letters, experiment with their shapes and forms, and create a personalised typographic bookmark to take home. No design experience need",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/3C24JBBGBF/your-name-your-type-typography-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/3C24JBBGBF/your-name-your-type-typography-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-12"
-    },
-    {
-      "id": "tinkerhub-events-4khkgcj64f",
-      "title": "Make Your Own Coaster: Resin Art Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Make Your Own Coaster: a resin art workshop where you design and pour your own coaster. No experience needed, just bring your creativity. Curated by Indulekha (Craft Mellow). Part of Space Carnival at TinkerSpace Kochi.",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/4KHKGCJ64F/make-your-own-coaster-resin-art-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/4KHKGCJ64F/make-your-own-coaster-resin-art-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-14"
-    },
-    {
       "id": "tinkerhub-events-6vy1r33yxi",
       "title": "Projection Mapping 101: Projection Mapping Workshop",
       "start": "2026-12-19",
@@ -510,60 +456,6 @@
       "sourceUrls": [
         "https://app-api.tinkerhub.org/v1/public/event/all",
         "https://tinkerhub.org/events/6VY1R33YXI/projection-mapping-101-projection-mapping-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-14"
-    },
-    {
-      "id": "tinkerhub-events-eefv0ibxq4",
-      "title": "Charmify: Clay Charm Making Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "16:00",
-      "endTime": "18:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Charmify: a fun, hands-on creative workshop where you explore air-dry clay and turn your imagination into adorable handmade creations. Each participant gets clay, paints, brushes and modelling tools, plus inspiration pictures and handmade samples. Learn the basics of clay modelli",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/EEFV0IBXQ4/charmify-clay-charm-making-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/EEFV0IBXQ4/charmify-clay-charm-making-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-12"
-    },
-    {
-      "id": "tinkerhub-events-eufc57myz4",
-      "title": "MUKHA - The Art of Becoming: Mask Making Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "MUKHA - The Art of Becoming is an immersive mask-making workshop that brings together craft, theatre and psychology. Through conversations, theatre-based activities and hands-on mask-making, you'll explore different sides of yourself, discover your alter ego and express emotions ",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/EUFC57MYZ4/mukha-the-art-of-becoming-mask-making-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/EUFC57MYZ4/mukha-the-art-of-becoming-mask-making-workshop"
       ],
       "sourceIds": [
         "tinkerhub-events"
@@ -598,220 +490,58 @@
       "firstSeenAt": "2026-12-15"
     },
     {
-      "id": "tinkerhub-events-ge8u7vkzzq",
-      "title": "Napkin to Narrative: Script Writing Workshop",
+      "id": "tinkerhub-events-ovvajxl1lp",
+      "title": "E-sports Tournament",
       "start": "2026-12-19",
       "end": "2026-12-19",
-      "startTime": "12:00",
-      "endTime": "14:00",
+      "startTime": "21:00",
+      "endTime": "23:00",
       "category": "webdev",
       "venue": "TinkerSpace, Kalamassery",
       "city": "Kochi",
       "organizer": "TinkerHub Foundation",
-      "blurb": "Napkin to Narrative: a 2-hour screenwriting workshop. Every film you love started small: an overheard line, a \"what if,\" a doodle on a napkin. Having the idea is the easy part. Turning it into screenplay is where the magic happens. In this workshop, we'll unpack how a simple idea",
+      "blurb": "Late-night e-sports tournament by Space Bar. Bring your game face, team up and battle it out on the big screens in the MakerSpace and Couch Corner. Part of Space Carnival at TinkerSpace Kochi.",
       "tags": [
         "TinkerHub",
-        "Workshop",
-        "Social Science"
+        "Meetup",
+        "Gaming"
       ],
-      "url": "https://tinkerhub.org/events/GE8U7VKZZQ/napkin-to-narrative-script-writing-workshop",
+      "url": "https://tinkerhub.org/events/OVVAJXL1LP/e-sports-tournament",
       "sourceUrls": [
         "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/GE8U7VKZZQ/napkin-to-narrative-script-writing-workshop"
+        "https://tinkerhub.org/events/OVVAJXL1LP/e-sports-tournament"
       ],
       "sourceIds": [
         "tinkerhub-events"
       ],
-      "firstSeenAt": "2026-12-05"
+      "firstSeenAt": "2026-12-16"
     },
     {
-      "id": "tinkerhub-events-gtsuzl5itg",
-      "title": "Strings & Circles: Guitar Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "17:00",
-      "endTime": "19:00",
+      "id": "tinkerhub-events-021qcdh9yr",
+      "title": "Bachata Dance Workshop",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "08:00",
+      "endTime": "09:00",
       "category": "webdev",
       "venue": "TinkerSpace, Kalamassery",
       "city": "Kochi",
       "organizer": "TinkerHub Foundation",
-      "blurb": "Strings & Circles: A Guitar & Jam Session. Ever wondered how your favorite songs actually fit together? Join us for a laid-back, interactive acoustic session where we decode the music wheel, break down essential chord progressions, and bring it all together in a live group jam. W",
+      "blurb": "An exciting introduction to bachata, the beautiful Latin partner dance. Explore the basic steps, rhythm, connection and musicality with a dance partner. Beginner friendly! Curated by Sen Jansen. Part of Space Carnival at TinkerSpace Kochi.",
       "tags": [
         "TinkerHub",
         "Workshop",
         "Music"
       ],
-      "url": "https://tinkerhub.org/events/GTSUZL5ITG/strings-circles-guitar-workshop",
+      "url": "https://tinkerhub.org/events/021QCDH9YR/bachata-dance-workshop",
       "sourceUrls": [
         "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/GTSUZL5ITG/strings-circles-guitar-workshop"
+        "https://tinkerhub.org/events/021QCDH9YR/bachata-dance-workshop"
       ],
       "sourceIds": [
         "tinkerhub-events"
       ],
-      "firstSeenAt": "2026-12-12"
-    },
-    {
-      "id": "tinkerhub-events-k0vuk3grkg",
-      "title": "Brew Curious: Coffee Making Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Brew Curious: a hands-on pour-over coffee workshop. Curated by Niyas V. Part of Space Carnival at TinkerSpace Kochi.",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/K0VUK3GRKG/brew-curious-coffee-making-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/K0VUK3GRKG/brew-curious-coffee-making-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-12"
-    },
-    {
-      "id": "tinkerhub-events-ksdmb5ud3p",
-      "title": "Absolute Balloonary: Balloon Modelling Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "16:00",
-      "endTime": "18:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Absolute Balloonary: a two-hour workshop on how to manipulate balloons into beings and things, with some activities sprinkled in between.",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/KSDMB5UD3P/absolute-balloonary-balloon-modelling-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/KSDMB5UD3P/absolute-balloonary-balloon-modelling-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-07"
-    },
-    {
-      "id": "tinkerhub-events-lo58bvm5ps",
-      "title": "Craft Your Signature Scent: Perfume Making Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "15:00",
-      "endTime": "17:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Along with theory sessions covering how perfumes are made and how to combine different scents in exact proportions (blending), this class also includes a practical session to create your own perfume. It also helps you understand perfume notes. Curated by Muhammed Mashood OK and M",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/LO58BVM5PS/craft-your-signature-scent-perfume-making-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/LO58BVM5PS/craft-your-signature-scent-perfume-making-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-11"
-    },
-    {
-      "id": "tinkerhub-events-qjfz8iwjpa",
-      "title": "Bottle Got Art: Bottle Art Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "13:00",
-      "endTime": "15:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Bottle Got Art: Unleash your creativity and transform ordinary bottles into beautiful works of art. Whether you're a beginner or an art enthusiast, everyone is welcome! No prior experience is needed, and all materials will be provided. Join us for two hours of colours, creativity",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/QJFZ8IWJPA/bottle-got-art-bottle-art-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/QJFZ8IWJPA/bottle-got-art-bottle-art-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-07"
-    },
-    {
-      "id": "tinkerhub-events-rxnxzgi432",
-      "title": "#JustWokeUpLikeThis: Makeup Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "10:00",
-      "endTime": "12:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "#JustWokeUpLikeThis Here's your beginner friendly intro to (gasps), MAKEUP! Learn the basics, try a simple look on your own face, and kick off Space Carnival with korch glam.",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Branding"
-      ],
-      "url": "https://tinkerhub.org/events/RXNXZGI432/justwokeuplikethis-makeup-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/RXNXZGI432/justwokeuplikethis-makeup-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-03"
-    },
-    {
-      "id": "tinkerhub-events-upijcseapf",
-      "title": "Get Lit: Candle Making Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Get Lit: Design a candle that’s uniquely yours. Mix custom scents, experiment with rich wax colors, and learn the art of hand pouring in a relaxed, beginner friendly session. Also learn how not to burn your hand while doing it (optional).",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/UPIJCSEAPF/get-lit-candle-making-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/UPIJCSEAPF/get-lit-candle-making-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-07"
+      "firstSeenAt": "2026-12-16"
     },
     {
       "id": "tinkerhub-events-8bh8jsqteg",
@@ -834,6 +564,249 @@
       "sourceUrls": [
         "https://app-api.tinkerhub.org/v1/public/event/all",
         "https://tinkerhub.org/events/8BH8JSQTEG/letters-from-the-north-pole-acrylic-painting-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "tinkerhub-events-8w8dktqmig",
+      "title": "Taal Se Taal Mila: Tabla / Chenda Workshop",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Taal Se Taal Mila: Feel the rhythm, discover the beats, and let your hands do the talking! Step into the world of Indian percussion with the tabla and chenda. From your very first beat to creating your own rhythms, this hands-on workshop is all about experiencing music, learning ",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Music"
+      ],
+      "url": "https://tinkerhub.org/events/8W8DKTQMIG/taal-se-taal-mila-tabla-chenda-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/8W8DKTQMIG/taal-se-taal-mila-tabla-chenda-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "tinkerhub-events-dxstu9gr3v",
+      "title": "Birdwatching: Sunrise Bird Walk",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "06:00",
+      "endTime": "07:30",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Survived the night? Swap the screens for the sky. Join Midlaj for a sunrise birdwatching walk at 6 AM: head out to a nearby birding spot, learn to spot and identify the common birds of Kochi by sight and call, and keep a list of everything we see. Binoculars are a bonus, not a mu",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Community Building"
+      ],
+      "url": "https://tinkerhub.org/events/DXSTU9GR3V/birdwatching-sunrise-bird-walk",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/DXSTU9GR3V/birdwatching-sunrise-bird-walk"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "tinkerhub-events-imwnbgkknx",
+      "title": "Your First Flip: Animation Workshop",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Your First Flip: a beginner-friendly, hands-on animation workshop for anyone who has been meaning to start but hasn't yet. Learn to animate frame by frame and get introduced to a few core principles, practising on simple exercises like a bouncing ball. The idea is to be a push fo",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Product Design"
+      ],
+      "url": "https://tinkerhub.org/events/IMWNBGKKNX/your-first-flip-animation-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/IMWNBGKKNX/your-first-flip-animation-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "tinkerhub-events-k2mr6xptbz",
+      "title": "The Maker in You: LEGO Play Session",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "The Maker in You: Whether you code, draw, cook, organise or repair, you're a maker. In this hands-on session you'll use LEGO bricks to build your answers instead of just talking about them: what kind of maker you are, what sparks your curiosity and what gets in the way, swapping ",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Product Design"
+      ],
+      "url": "https://tinkerhub.org/events/K2MR6XPTBZ/the-maker-in-you-lego-play-session",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/K2MR6XPTBZ/the-maker-in-you-lego-play-session"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "tinkerhub-events-mxp798mhqf",
+      "title": "Kathakali Workshop: Bhavabhedam",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "An engaging and informative workshop introducing the history and cultural significance of Kathakali. Explore the basics, like facial expressions (Navarasas) and expressive hand gestures (Mudras), for a new kind of experience. Curated by Adrija K.",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Social Science"
+      ],
+      "url": "https://tinkerhub.org/events/MXP798MHQF/kathakali-workshop-bhavabhedam",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/MXP798MHQF/kathakali-workshop-bhavabhedam"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "tinkerhub-events-n7qfpvqfiy",
+      "title": "Power & Precision: Karate Workshop",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Karate Basics: Power & Precision. Experience the core philosophy and fundamentals of traditional karate in this beginner-friendly, one-hour session, learning essential stances, strikes and defensive blocks to build confidence, focus and practical awareness. Held in the car park. ",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Community Building"
+      ],
+      "url": "https://tinkerhub.org/events/N7QFPVQFIY/power-precision-karate-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/N7QFPVQFIY/power-precision-karate-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "tinkerhub-events-ttuidp6ozc",
+      "title": "Get Sweat Slay: Zumba Workshop",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "07:00",
+      "endTime": "08:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Get Sweat Slay: Don't just move. Sweat it. Slay it. Get ready to groove, move and unleash your energy in a Zumba workshop full of infectious beats, fun dance moves and non-stop energy. No dance experience needed, just bring your vibe, your smile and your energy! Come for the fun,",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Music"
+      ],
+      "url": "https://tinkerhub.org/events/TTUIDP6OZC/get-sweat-slay-zumba-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/TTUIDP6OZC/get-sweat-slay-zumba-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "tinkerhub-events-viex33f9pw",
+      "title": "Morning Workout & Stretching",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "07:00",
+      "endTime": "08:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Up all night at Space Carnival? Shake it off! Join Paulyn for a session of light workout and stretching to wake up your body, loosen those stiff hacker shoulders and start Day 2 fresh. No experience needed, just wear comfy clothes and bring a water bottle. Only 15 spots, so come ",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Community Building"
+      ],
+      "url": "https://tinkerhub.org/events/VIEX33F9PW/morning-workout-stretching",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/VIEX33F9PW/morning-workout-stretching"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "tinkerhub-events-z28o9kx0hh",
+      "title": "Huss Huss Huss: Cooking Workshop",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "08:00",
+      "endTime": "10:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Huss Huss Huss: In this space, everyone is out partying except Suraj. While the rest of Space Carnival dances through the night, Suraj is in the pantry with a frying pan and an induction stove, getting breakfast ready. Survived the night? Come join him: team up and whip up a morn",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Community Building"
+      ],
+      "url": "https://tinkerhub.org/events/Z28O9KX0HH/huss-huss-huss-cooking-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/Z28O9KX0HH/huss-huss-huss-cooking-workshop"
       ],
       "sourceIds": [
         "tinkerhub-events"

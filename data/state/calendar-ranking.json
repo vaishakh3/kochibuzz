@@ -2,16 +2,23 @@
   "schemaVersion": 1,
   "decisions": {
     "2026-12-19": {
-      "signature": "0033d3a8defc674d62bbeff8265a24b6e36ad6545e8544bc901d58938fb431f8",
-      "eventId": "tinkerhub-events-6vy1r33yxi",
-      "reason": "A distinctive hands-on technology workshop introducing projection mapping with TouchDesigner at TinkerSpace.",
+      "signature": "dbf91db2d7b0ad0a2704831518fc6245df42e0343d10d0c5d58a754b7ef198cc",
+      "eventId": "tinkerhub-events-f0hc4uwisg",
+      "reason": "A distinctive hands-on workshop teaching welding, angle-grinding and power-tool safety in Kalamassery.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-16T06:36:59.982Z"
+      "rankedAt": "2026-12-16T18:00:31.743Z"
+    },
+    "2026-12-20": {
+      "signature": "e3011b3c3b8bb3b701486471d503647b3594e39367758dabc7b967679d6b6f04",
+      "eventId": "tinkerhub-events-mxp798mhqf",
+      "reason": "A substantive introduction to Kathakali’s cultural context, expressions and hand gestures.",
+      "model": "gpt-5.6-luna",
+      "rankedAt": "2026-12-16T18:00:31.743Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 2160,
-    "outputTokens": 62
+    "inputTokens": 2256,
+    "outputTokens": 106
   }
 }
