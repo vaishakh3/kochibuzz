@@ -2,23 +2,23 @@
   "schemaVersion": 1,
   "decisions": {
     "2026-12-19": {
-      "signature": "dbf91db2d7b0ad0a2704831518fc6245df42e0343d10d0c5d58a754b7ef198cc",
+      "signature": "b176a9183237c526e937493631dd611714146dcc41d12c10ebac8e4b04a8fbe8",
       "eventId": "tinkerhub-events-f0hc4uwisg",
-      "reason": "A distinctive hands-on workshop teaching welding, angle-grinding and power-tool safety in Kalamassery.",
+      "reason": "A hands-on welding and angle-grinding session offers practical tool skills and safety instruction.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-16T18:00:31.743Z"
+      "rankedAt": "2026-12-17T00:12:04.706Z"
     },
     "2026-12-20": {
-      "signature": "e3011b3c3b8bb3b701486471d503647b3594e39367758dabc7b967679d6b6f04",
-      "eventId": "tinkerhub-events-mxp798mhqf",
-      "reason": "A substantive introduction to Kathakali’s cultural context, expressions and hand gestures.",
+      "signature": "78399485b76683cfe457c434828bc529031bd10211025ba2b0ef06cdf43c65f0",
+      "eventId": "tinkerhub-events-dxstu9gr3v",
+      "reason": "A guided sunrise walk provides a distinctive way to learn about Kochi’s common birds by sight and call.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-16T18:00:31.743Z"
+      "rankedAt": "2026-12-17T00:12:04.706Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 2256,
-    "outputTokens": 106
+    "inputTokens": 2257,
+    "outputTokens": 109
   }
 }

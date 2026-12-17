@@ -261,7 +261,7 @@
   },
   {
     "candidate": {
-      "title": "Hack For Tomorrow 2026",
+      "title": "Hack For Tomorrow 2026 | Excel MEC Kochi Hackathon",
       "start": "2027-01-02",
       "end": "2027-01-03",
       "startTime": null,
@@ -269,15 +269,15 @@
       "venue": "Government Model Engineering College, Thrikkakara, Edappally",
       "city": "Kochi, Kerala",
       "organizer": "Excel MEC / Government Model Engineering College",
-      "description": "A 24-hour technology hackathon focused on collaborative technical problem-solving, innovation and mentorship.",
-      "categoryHint": "startup; maker; technology; hackathon",
+      "description": "A 24-hour hackathon held as part of Excel 2026, the annual techno-managerial fest of Government Model Engineering College.",
+      "categoryHint": "hackathon; student technology",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-15"
+    "discoveredAt": "2026-12-17"
   },
   {
     "candidate": {
@@ -348,16 +348,16 @@
       "endTime": null,
       "venue": "Grand Hyatt Kochi Bolgatty",
       "city": "Kochi, Kerala",
-      "organizer": "Food Safety and Allied Industries (FSAI)",
-      "description": "A technology-focused conclave featuring product launches, technology-evolution discussions, case studies, implementation sessions, standards, market challenges, networking and B2B meetings.",
-      "categoryHint": "Technology; product; smart city; infrastructure",
+      "organizer": "FSAI",
+      "description": "A technology-focused conclave covering smart-city technology, technology evolution, implementation, standards, market challenges and industry growth.",
+      "categoryHint": "technology; smart cities; industry",
       "evidenceUrl": "https://www.pacc.fsai.in/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.95
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-05"
+    "discoveredAt": "2026-12-17"
   },
   {
     "candidate": {
@@ -426,18 +426,18 @@
       "end": "2027-02-06",
       "startTime": "09:00",
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill, North Kalamassery",
-      "city": "Kochi, Kerala",
-      "organizer": "TinkerHub Foundation; MakerGram; Kerala Startup Mission",
-      "description": "Public maker festival featuring invention, creativity, hands-on learning, maker exhibits, workshops and live demonstrations.",
-      "categoryHint": "maker; creative-tech; hardware; startups",
+      "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery",
+      "city": "Kochi, Kerala 683104",
+      "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
+      "description": "Public maker festival with hands-on workshops, live demonstrations, robotics, electronics and project showcases. Admission is free and open to the public.",
+      "categoryHint": "maker / creative technology festival",
       "evidenceUrl": "https://makerfaire.in/",
-      "registrationUrl": null,
+      "registrationUrl": "https://makerfaire.in/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-15"
+    "discoveredAt": "2026-12-17"
   },
   {
     "candidate": {
@@ -1178,5 +1178,45 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-15"
+  },
+  {
+    "candidate": {
+      "title": "Global Game Jam 2027 Kerala",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "startTime": "15:00",
+      "endTime": "18:00",
+      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
+      "city": "Kochi, Kerala",
+      "organizer": "Global Game Jam Kerala site organizers",
+      "description": "A game-development jam running from Friday afternoon through Sunday evening.",
+      "categoryHint": "game development; creative technology",
+      "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
+      "registrationUrl": null,
+      "sourceKind": "official_event_page",
+      "confidence": 0.97
+    },
+    "reason": "Official page could not be fetched: Error: HTTP 403",
+    "discoveredAt": "2026-12-17"
+  },
+  {
+    "candidate": {
+      "title": "TECHNOVA 2027 – All Kerala Coding & Innovation Championship",
+      "start": "2027-01-09",
+      "end": null,
+      "startTime": "09:00",
+      "endTime": "19:00",
+      "venue": "Jain University Kochi",
+      "city": "Kochi, Kerala",
+      "organizer": "UKF College of Engineering & Technology, in knowledge partnership with Tata Consultancy Services",
+      "description": "All Kerala coding and innovation championship with 100 seats; the listing states that participants should bring a laptop, charger and headphones. Public registration details are referenced on the event listing.",
+      "categoryHint": "college coding championship / hackathon",
+      "evidenceUrl": "https://arinjo.in/categories/hackathon",
+      "registrationUrl": null,
+      "sourceKind": "organizer_page",
+      "confidence": 0.82
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-17"
   }
 ]

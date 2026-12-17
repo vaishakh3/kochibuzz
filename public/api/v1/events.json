@@ -436,33 +436,6 @@
       "firstSeenAt": "2026-08-20"
     },
     {
-      "id": "tinkerhub-events-6vy1r33yxi",
-      "title": "Projection Mapping 101: Projection Mapping Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Explore the world of projection mapping using TouchDesigner! Learn to create and manipulate visuals, experiment with mapping them onto virtual surfaces using simulated displays, and discover how ordinary objects can be transformed into immersive visual experiences. No prior exper",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "AR/VR"
-      ],
-      "url": "https://tinkerhub.org/events/6VY1R33YXI/projection-mapping-101-projection-mapping-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/6VY1R33YXI/projection-mapping-101-projection-mapping-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-14"
-    },
-    {
       "id": "tinkerhub-events-f0hc4uwisg",
       "title": "Sparks Fly: Power Tools Workshop",
       "start": "2026-12-19",
@@ -542,6 +515,33 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "tinkerhub-events-2k6bavt0n8",
+      "title": "Yarn it, Make it!: Crochet Workshop",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Yarn it, Make it! Join us for a fun-filled crochet experience and take home a little handmade magic of your own! Beginner-friendly, and the yarn is on us. Curated by Nasni Noushad.",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Product Design"
+      ],
+      "url": "https://tinkerhub.org/events/2K6BAVT0N8/yarn-it-make-it-crochet-workshop",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/2K6BAVT0N8/yarn-it-make-it-crochet-workshop"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-17"
     },
     {
       "id": "tinkerhub-events-8bh8jsqteg",
@@ -870,26 +870,49 @@
       "firstSeenAt": "2026-11-19"
     },
     {
-      "id": "web-maker-faire-kochi-2027-feffe56107",
-      "title": "Maker Faire Kochi 2027",
-      "start": "2027-02-05",
-      "end": "2027-02-06",
+      "id": "web-techspectations-2027-41df7bf62f",
+      "title": "Techspectations 2027",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
       "startTime": "09:00",
       "endTime": "18:00",
       "category": "webdev",
-      "venue": "The Grounds @ Chakola Mill",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
-      "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
+      "venue": "Le Meridien, Kochi, Kerala (Grand Ballroom)",
+      "city": "Kochi, Kerala",
+      "organizer": "Manorama Digital, Malayala Manorama Group",
+      "blurb": "Techspectations 2027 is the flagship technology summit from Manorama Online, and it takes place on 29 January 2027 at Le Meridien in Kochi, Kerala. It is a single-day summit,…",
       "tags": [],
-      "url": "https://makerfaire.in/",
+      "url": "https://eventnews.in/events/techspectations-2027",
+      "registerUrl": "https://www.techspectations.com/",
       "sourceUrls": [
-        "https://makerfaire.in/"
+        "https://eventnews.in/events/techspectations-2027"
       ],
       "sourceIds": [
         "openai-web-discovery"
       ],
-      "firstSeenAt": "2026-12-16"
+      "firstSeenAt": "2026-12-17"
+    },
+    {
+      "id": "web-ai-for-builders-kerala-tech-meetup-4615cc5bac",
+      "title": "AI for Builders: Kerala Tech Meetup",
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "startTime": "10:00",
+      "endTime": "17:00",
+      "category": "ai",
+      "venue": "Infopark Phase 2 Auditorium",
+      "city": "Kochi",
+      "organizer": "Ventefo",
+      "blurb": "Sat 27 Mar, 10:00 AM · Infopark Phase 2 Auditorium, Kochi · From ₹249. A practical day on building products with AI, for developers, designers and founders in Kerala. Talks from engineers shipping AI features in Kochi and Trivandr…",
+      "tags": [],
+      "url": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
+      "sourceUrls": [
+        "https://ventefo.com/e/pilot-kerala-ai-builders-meetup"
+      ],
+      "sourceIds": [
+        "openai-web-discovery"
+      ],
+      "firstSeenAt": "2026-12-17"
     }
   ]
 }
