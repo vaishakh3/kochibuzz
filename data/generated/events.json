@@ -488,6 +488,33 @@
     "firstSeenAt": "2026-12-17"
   },
   {
+    "id": "tinkerhub-events-5vzwk3ca1f",
+    "title": "Fold and Fest: Zine Making Workshop",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "startTime": "12:00",
+    "endTime": "14:00",
+    "category": "webdev",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "Fold and Fest: a hands-on Christmas workshop. Make your own Christmas-themed mini zine with colourful paper, illustrations and doodles, and learn a few simple origami designs along the way. No experience needed. Curated by Isaac Bijo.",
+    "tags": [
+      "TinkerHub",
+      "Workshop",
+      "Product Design"
+    ],
+    "url": "https://tinkerhub.org/events/5VZWK3CA1F/fold-and-fest-zine-making-workshop",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/5VZWK3CA1F/fold-and-fest-zine-making-workshop"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-12-17"
+  },
+  {
     "id": "tinkerhub-events-8bh8jsqteg",
     "title": "Letters from the North Pole: Acrylic Painting Workshop",
     "start": "2026-12-20",
@@ -542,31 +569,31 @@
     "firstSeenAt": "2026-12-16"
   },
   {
-    "id": "tinkerhub-events-dxstu9gr3v",
-    "title": "Birdwatching: Sunrise Bird Walk",
+    "id": "tinkerhub-events-cy7m2zmfg3",
+    "title": "Failing Forward: Perfectionism Workshop",
     "start": "2026-12-20",
     "end": "2026-12-20",
-    "startTime": "06:00",
-    "endTime": "07:30",
+    "startTime": "12:00",
+    "endTime": "13:30",
     "category": "webdev",
     "venue": "TinkerSpace, Kalamassery",
     "city": "Kochi",
     "organizer": "TinkerHub Foundation",
-    "blurb": "Survived the night? Swap the screens for the sky. Join Midlaj for a sunrise birdwatching walk at 6 AM: head out to a nearby birding spot, learn to spot and identify the common birds of Kochi by sight and call, and keep a list of everything we see. Binoculars are a bonus, not a mu",
+    "blurb": "Failing Forward: an interactive workshop on perfectionism, outcome pressure and letting go, where getting things wrong is the whole point. Games, challenges and honest talk with peers, no lectures. No preparation needed. Curated by Dr. Poornima Sunder, Mirna M.R, Hadheel Hakeem, ",
     "tags": [
       "TinkerHub",
       "Workshop",
       "Community Building"
     ],
-    "url": "https://tinkerhub.org/events/DXSTU9GR3V/birdwatching-sunrise-bird-walk",
+    "url": "https://tinkerhub.org/events/CY7M2ZMFG3/failing-forward-perfectionism-workshop",
     "sourceUrls": [
       "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/DXSTU9GR3V/birdwatching-sunrise-bird-walk"
+      "https://tinkerhub.org/events/CY7M2ZMFG3/failing-forward-perfectionism-workshop"
     ],
     "sourceIds": [
       "tinkerhub-events"
     ],
-    "firstSeenAt": "2026-12-16"
+    "firstSeenAt": "2026-12-17"
   },
   {
     "id": "tinkerhub-events-imwnbgkknx",
@@ -623,6 +650,33 @@
     "firstSeenAt": "2026-12-16"
   },
   {
+    "id": "tinkerhub-events-k2tje4qpby",
+    "title": "Nunokadha: Kinusaiga Workshop",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "startTime": "13:30",
+    "endTime": "15:30",
+    "category": "webdev",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "Nunokadha: Story of Fabrics. Discover Kinusaiga, the Japanese textile art of pressing fabric scraps into grooves cut into a foam board. Carve a simple design, tuck in colourful scraps and build a textured, patchwork-style picture to take home. No experience needed. Curated by See",
+    "tags": [
+      "TinkerHub",
+      "Workshop",
+      "Product Design"
+    ],
+    "url": "https://tinkerhub.org/events/K2TJE4QPBY/nunokadha-kinusaiga-workshop",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/K2TJE4QPBY/nunokadha-kinusaiga-workshop"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-12-17"
+  },
+  {
     "id": "tinkerhub-events-mxp798mhqf",
     "title": "Kathakali Workshop: Bhavabhedam",
     "start": "2026-12-20",
@@ -650,112 +704,58 @@
     "firstSeenAt": "2026-12-16"
   },
   {
-    "id": "tinkerhub-events-n7qfpvqfiy",
-    "title": "Power & Precision: Karate Workshop",
+    "id": "tinkerhub-events-wd9o6k7tds",
+    "title": "Charms: Bead Weaving Workshop",
     "start": "2026-12-20",
     "end": "2026-12-20",
-    "startTime": "08:00",
-    "endTime": "09:00",
+    "startTime": "15:00",
+    "endTime": "16:00",
     "category": "webdev",
     "venue": "TinkerSpace, Kalamassery",
     "city": "Kochi",
     "organizer": "TinkerHub Foundation",
-    "blurb": "Karate Basics: Power & Precision. Experience the core philosophy and fundamentals of traditional karate in this beginner-friendly, one-hour session, learning essential stances, strikes and defensive blocks to build confidence, focus and practical awareness. Held in the car park. ",
+    "blurb": "Bead Weaving: Charms. Turn tiny beads into snowflake charms in a relaxed, beginner-friendly session. Learn how simple shapes like pentagons and hexagons connect into sturdy patterns, and take home a custom charm for your keys or bag. All materials provided. Curated by Sayona Saju",
+    "tags": [
+      "TinkerHub",
+      "Workshop",
+      "Product Design"
+    ],
+    "url": "https://tinkerhub.org/events/WD9O6K7TDS/charms-bead-weaving-workshop",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/WD9O6K7TDS/charms-bead-weaving-workshop"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-12-17"
+  },
+  {
+    "id": "tinkerhub-events-xl66rrmxc3",
+    "title": "What's My Future?: Stand-up Comedy",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "startTime": "15:30",
+    "endTime": "16:00",
+    "category": "webdev",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "What's My Future? A stand-up comedy set by Greeshma A. Take a break from making and come laugh for half an hour before the carnival wraps up.",
     "tags": [
       "TinkerHub",
       "Workshop",
       "Community Building"
     ],
-    "url": "https://tinkerhub.org/events/N7QFPVQFIY/power-precision-karate-workshop",
+    "url": "https://tinkerhub.org/events/XL66RRMXC3/what-s-my-future-stand-up-comedy",
     "sourceUrls": [
       "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/N7QFPVQFIY/power-precision-karate-workshop"
+      "https://tinkerhub.org/events/XL66RRMXC3/what-s-my-future-stand-up-comedy"
     ],
     "sourceIds": [
       "tinkerhub-events"
     ],
-    "firstSeenAt": "2026-12-16"
-  },
-  {
-    "id": "tinkerhub-events-ttuidp6ozc",
-    "title": "Get Sweat Slay: Zumba Workshop",
-    "start": "2026-12-20",
-    "end": "2026-12-20",
-    "startTime": "07:00",
-    "endTime": "08:00",
-    "category": "webdev",
-    "venue": "TinkerSpace, Kalamassery",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation",
-    "blurb": "Get Sweat Slay: Don't just move. Sweat it. Slay it. Get ready to groove, move and unleash your energy in a Zumba workshop full of infectious beats, fun dance moves and non-stop energy. No dance experience needed, just bring your vibe, your smile and your energy! Come for the fun,",
-    "tags": [
-      "TinkerHub",
-      "Workshop",
-      "Music"
-    ],
-    "url": "https://tinkerhub.org/events/TTUIDP6OZC/get-sweat-slay-zumba-workshop",
-    "sourceUrls": [
-      "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/TTUIDP6OZC/get-sweat-slay-zumba-workshop"
-    ],
-    "sourceIds": [
-      "tinkerhub-events"
-    ],
-    "firstSeenAt": "2026-12-16"
-  },
-  {
-    "id": "tinkerhub-events-viex33f9pw",
-    "title": "Morning Workout & Stretching",
-    "start": "2026-12-20",
-    "end": "2026-12-20",
-    "startTime": "07:00",
-    "endTime": "08:00",
-    "category": "webdev",
-    "venue": "TinkerSpace, Kalamassery",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation",
-    "blurb": "Up all night at Space Carnival? Shake it off! Join Paulyn for a session of light workout and stretching to wake up your body, loosen those stiff hacker shoulders and start Day 2 fresh. No experience needed, just wear comfy clothes and bring a water bottle. Only 15 spots, so come ",
-    "tags": [
-      "TinkerHub",
-      "Workshop",
-      "Community Building"
-    ],
-    "url": "https://tinkerhub.org/events/VIEX33F9PW/morning-workout-stretching",
-    "sourceUrls": [
-      "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/VIEX33F9PW/morning-workout-stretching"
-    ],
-    "sourceIds": [
-      "tinkerhub-events"
-    ],
-    "firstSeenAt": "2026-12-16"
-  },
-  {
-    "id": "tinkerhub-events-z28o9kx0hh",
-    "title": "Huss Huss Huss: Cooking Workshop",
-    "start": "2026-12-20",
-    "end": "2026-12-20",
-    "startTime": "08:00",
-    "endTime": "10:00",
-    "category": "webdev",
-    "venue": "TinkerSpace, Kalamassery",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation",
-    "blurb": "Huss Huss Huss: In this space, everyone is out partying except Suraj. While the rest of Space Carnival dances through the night, Suraj is in the pantry with a frying pan and an induction stove, getting breakfast ready. Survived the night? Come join him: team up and whip up a morn",
-    "tags": [
-      "TinkerHub",
-      "Workshop",
-      "Community Building"
-    ],
-    "url": "https://tinkerhub.org/events/Z28O9KX0HH/huss-huss-huss-cooking-workshop",
-    "sourceUrls": [
-      "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/Z28O9KX0HH/huss-huss-huss-cooking-workshop"
-    ],
-    "sourceIds": [
-      "tinkerhub-events"
-    ],
-    "firstSeenAt": "2026-12-16"
+    "firstSeenAt": "2026-12-17"
   },
   {
     "id": "tinkerhub-events-1rh7babw5b",
@@ -814,44 +814,21 @@
     "firstSeenAt": "2026-11-19"
   },
   {
-    "id": "web-techspectations-2027-41df7bf62f",
-    "title": "Techspectations 2027",
-    "start": "2027-01-29",
-    "end": "2027-01-29",
+    "id": "web-maker-faire-kochi-2027-feffe56107",
+    "title": "Maker Faire Kochi 2027",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
     "startTime": "09:00",
     "endTime": "18:00",
     "category": "webdev",
-    "venue": "Le Meridien, Kochi, Kerala (Grand Ballroom)",
-    "city": "Kochi, Kerala",
-    "organizer": "Manorama Digital, Malayala Manorama Group",
-    "blurb": "Techspectations 2027 is the flagship technology summit from Manorama Online, and it takes place on 29 January 2027 at Le Meridien in Kochi, Kerala. It is a single-day summit,…",
-    "tags": [],
-    "url": "https://eventnews.in/events/techspectations-2027",
-    "registerUrl": "https://www.techspectations.com/",
-    "sourceUrls": [
-      "https://eventnews.in/events/techspectations-2027"
-    ],
-    "sourceIds": [
-      "openai-web-discovery"
-    ],
-    "firstSeenAt": "2026-12-17"
-  },
-  {
-    "id": "web-ai-for-builders-kerala-tech-meetup-4615cc5bac",
-    "title": "AI for Builders: Kerala Tech Meetup",
-    "start": "2027-03-27",
-    "end": "2027-03-27",
-    "startTime": "10:00",
-    "endTime": "17:00",
-    "category": "ai",
-    "venue": "Infopark Phase 2 Auditorium",
+    "venue": "The Grounds @ Chakola Mill",
     "city": "Kochi",
-    "organizer": "Ventefo",
-    "blurb": "Sat 27 Mar, 10:00 AM · Infopark Phase 2 Auditorium, Kochi · From ₹249. A practical day on building products with AI, for developers, designers and founders in Kerala. Talks from engineers shipping AI features in Kochi and Trivandr…",
+    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
+    "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
     "tags": [],
-    "url": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
+    "url": "https://makerfaire.in/",
     "sourceUrls": [
-      "https://ventefo.com/e/pilot-kerala-ai-builders-meetup"
+      "https://makerfaire.in/"
     ],
     "sourceIds": [
       "openai-web-discovery"

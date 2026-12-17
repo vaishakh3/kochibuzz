@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "decisions": {
     "2026-12-20": {
-      "signature": "78399485b76683cfe457c434828bc529031bd10211025ba2b0ef06cdf43c65f0",
-      "eventId": "tinkerhub-events-dxstu9gr3v",
-      "reason": "A guided sunrise walk provides a distinctive way to learn about Kochi’s common birds by sight and call.",
+      "signature": "a2bdfe2752ddaa9a2f1d8f6ec16aebfbc12ed7d9172794ffd566da2eb98f7f2a",
+      "eventId": "tinkerhub-events-mxp798mhqf",
+      "reason": "A hands-on introduction to Kathakali’s cultural history, facial expressions and hand gestures, offering distinctive local relevance.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-17T00:12:04.706Z"
+      "rankedAt": "2026-12-17T13:15:14.745Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 2257,
-    "outputTokens": 109
+    "inputTokens": 1929,
+    "outputTokens": 66
   }
 }
