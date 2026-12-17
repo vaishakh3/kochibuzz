@@ -436,60 +436,6 @@
       "firstSeenAt": "2026-08-20"
     },
     {
-      "id": "tinkerhub-events-f0hc4uwisg",
-      "title": "Sparks Fly: Power Tools Workshop",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "22:00",
-      "endTime": "23:30",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Sparks Fly: Ever wanted to join two pieces of metal or slice clean through steel? In this 1.5-hour hands-on session you'll learn the basics of welding and angle grinding, how to handle power tools safely, and try your first cut and weld yourself. Gloves on, goggles down, no exper",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/F0HC4UWISG/sparks-fly-power-tools-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/F0HC4UWISG/sparks-fly-power-tools-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-15"
-    },
-    {
-      "id": "tinkerhub-events-ovvajxl1lp",
-      "title": "E-sports Tournament",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "21:00",
-      "endTime": "23:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Late-night e-sports tournament by Space Bar. Bring your game face, team up and battle it out on the big screens in the MakerSpace and Couch Corner. Part of Space Carnival at TinkerSpace Kochi.",
-      "tags": [
-        "TinkerHub",
-        "Meetup",
-        "Gaming"
-      ],
-      "url": "https://tinkerhub.org/events/OVVAJXL1LP/e-sports-tournament",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/OVVAJXL1LP/e-sports-tournament"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-16"
-    },
-    {
       "id": "tinkerhub-events-021qcdh9yr",
       "title": "Bachata Dance Workshop",
       "start": "2026-12-20",

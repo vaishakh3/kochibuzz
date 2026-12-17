@@ -1,13 +1,6 @@
 {
   "schemaVersion": 1,
   "decisions": {
-    "2026-12-19": {
-      "signature": "b176a9183237c526e937493631dd611714146dcc41d12c10ebac8e4b04a8fbe8",
-      "eventId": "tinkerhub-events-f0hc4uwisg",
-      "reason": "A hands-on welding and angle-grinding session offers practical tool skills and safety instruction.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-17T00:12:04.706Z"
-    },
     "2026-12-20": {
       "signature": "78399485b76683cfe457c434828bc529031bd10211025ba2b0ef06cdf43c65f0",
       "eventId": "tinkerhub-events-dxstu9gr3v",
