@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "decisions": {
     "2026-12-20": {
-      "signature": "a2bdfe2752ddaa9a2f1d8f6ec16aebfbc12ed7d9172794ffd566da2eb98f7f2a",
+      "signature": "9c4be5f461a5b3b22af3b7afbfcf0b505ae7560c4309bbdecc732dbf90609834",
       "eventId": "tinkerhub-events-mxp798mhqf",
-      "reason": "A hands-on introduction to Kathakali’s cultural history, facial expressions and hand gestures, offering distinctive local relevance.",
+      "reason": "A hands-on introduction to Kathakali’s history, expressions and mudras offers distinctive cultural value for a broad Kochi audience.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-17T13:15:14.745Z"
+      "rankedAt": "2026-12-17T18:30:13.368Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 1929,
-    "outputTokens": 66
+    "inputTokens": 1935,
+    "outputTokens": 69
   }
 }

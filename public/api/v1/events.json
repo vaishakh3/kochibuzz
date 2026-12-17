@@ -436,33 +436,6 @@
       "firstSeenAt": "2026-08-20"
     },
     {
-      "id": "tinkerhub-events-021qcdh9yr",
-      "title": "Bachata Dance Workshop",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "startTime": "08:00",
-      "endTime": "09:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "An exciting introduction to bachata, the beautiful Latin partner dance. Explore the basic steps, rhythm, connection and musicality with a dance partner. Beginner friendly! Curated by Sen Jansen. Part of Space Carnival at TinkerSpace Kochi.",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Music"
-      ],
-      "url": "https://tinkerhub.org/events/021QCDH9YR/bachata-dance-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/021QCDH9YR/bachata-dance-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-16"
-    },
-    {
       "id": "tinkerhub-events-2k6bavt0n8",
       "title": "Yarn it, Make it!: Crochet Workshop",
       "start": "2026-12-20",
@@ -677,6 +650,33 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-12-17"
+    },
+    {
+      "id": "tinkerhub-events-lpk07jt8rs",
+      "title": "Systems of Repeat: The Art of Tessellation",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Systems of Repeat: a one-hour hands-on workshop on tessellation and modular geometry, showing how single shapes lock together into continuous, gap-free surfaces. Prototype an interlocking tile module from scratch, cut out your pieces and assemble them into a repeating geometric s",
+      "tags": [
+        "TinkerHub",
+        "Workshop",
+        "Product Design"
+      ],
+      "url": "https://tinkerhub.org/events/LPK07JT8RS/systems-of-repeat-the-art-of-tessellation",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/LPK07JT8RS/systems-of-repeat-the-art-of-tessellation"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-18"
     },
     {
       "id": "tinkerhub-events-mxp798mhqf",
