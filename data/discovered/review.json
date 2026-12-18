@@ -61,26 +61,6 @@
   },
   {
     "candidate": {
-      "title": "Kochi Design Week Design Fair",
-      "start": "2026-12-16",
-      "end": "2026-12-17",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Bolgatty Palace, Kochi",
-      "city": "Kochi",
-      "organizer": "Kochi Design Week",
-      "description": "Design, innovation and creative showcase inviting technology innovators, artists, crafters and creators. The official page gives the exact dates and Kochi venue.",
-      "categoryHint": "creative technology; design; maker",
-      "evidenceUrl": "https://kochidesignweek.org/design-fair/",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.92
-    },
-    "reason": "Official page could not be fetched: Error: HTTP 404",
-    "discoveredAt": "2026-10-20"
-  },
-  {
-    "candidate": {
       "title": "iRAD 2027 — 9th Conference on India Radar Meteorology",
       "start": "2027-01-05",
       "end": "2027-01-08",
@@ -118,26 +98,6 @@
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-09-15"
-  },
-  {
-    "candidate": {
-      "title": "Space Carnival",
-      "start": "2026-12-17",
-      "end": null,
-      "startTime": null,
-      "endTime": null,
-      "venue": "TinkerSpace, 21/258, CUSAT P.O., Punnekkattumoola, Seaport–Airport Road, Vidya Nagar Colony, Thrikkakara, Kalamassery, Kochi, Kerala 682022",
-      "city": "Kalamassery, Kochi",
-      "organizer": "TinkerSpace Kochi / TinkerHub",
-      "description": "A public technology-focused community event where members present tech projects and share their creative journeys.",
-      "categoryHint": "maker / creative technology",
-      "evidenceUrl": "https://tinkerhub.frappe.cloud/tinkerspace/spacecarnival",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.88
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-09-16"
   },
   {
     "candidate": {
@@ -427,17 +387,17 @@
       "startTime": "09:00",
       "endTime": null,
       "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery",
-      "city": "Kochi, Kerala 683104",
+      "city": "Kochi, Kerala",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public maker festival with hands-on workshops, live demonstrations, robotics, electronics and project showcases. Admission is free and open to the public.",
-      "categoryHint": "maker / creative technology festival",
+      "description": "Public maker festival featuring invention, technology, robotics, electronics, craft, hands-on workshops and live demonstrations.",
+      "categoryHint": "maker / technology / creative tech",
       "evidenceUrl": "https://makerfaire.in/",
-      "registrationUrl": "https://makerfaire.in/",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-17"
+    "discoveredAt": "2026-12-18"
   },
   {
     "candidate": {
@@ -458,46 +418,6 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-11-21"
-  },
-  {
-    "candidate": {
-      "title": "ELECTRAVERSE Ideathon 2026 — Demo Day",
-      "start": "2026-12-17",
-      "end": null,
-      "startTime": null,
-      "endTime": null,
-      "venue": "Maker Hub, Kochi",
-      "city": "Kochi",
-      "organizer": "Indian Electrical & Electronics Manufacturers’ Association (IEEMA)",
-      "description": "Demo Day for market-ready startups addressing power-sector challenges, with selected solutions eligible for showcase opportunities at ELECRAMA 2027.",
-      "categoryHint": "startup / power technology",
-      "evidenceUrl": "https://in.linkedin.com/in/seetharaman-kalia-murthy-171661a",
-      "registrationUrl": "https://lnkd.in/gpHSHiBi",
-      "sourceKind": "organizer_page",
-      "confidence": 0.9
-    },
-    "reason": "Official page could not be fetched: Error: HTTP 999",
-    "discoveredAt": "2026-12-03"
-  },
-  {
-    "candidate": {
-      "title": "Maker Thursday: Prototype Mastery",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "startTime": null,
-      "endTime": null,
-      "venue": "TinkerSpace",
-      "city": "Kochi, Kerala",
-      "organizer": "TinkerHub",
-      "description": "Public maker event focused on prototyping.",
-      "categoryHint": "maker; product; creative technology",
-      "evidenceUrl": "https://tinkerhub.org/events/1O5Z0006C4/maker-thursday-prototype-mastery",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.98
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-11-24"
   },
   {
     "candidate": {
@@ -601,15 +521,15 @@
   },
   {
     "candidate": {
-      "title": "Machinery Expo Keralam 2027 — Invest in Innovations",
+      "title": "Machinery Expo Keralam 2027",
       "start": "2027-01-04",
       "end": "2027-01-07",
       "startTime": null,
       "endTime": null,
       "venue": "KINFRA International Exhibition Centre, Infopark Express Way, Kakkanad",
       "city": "Ernakulam, Kerala",
-      "organizer": "Department of Industries & Commerce, Government of Kerala",
-      "description": "Technology and manufacturing exhibition covering machine tools, automation, CNC machines, systems, advanced processing and packaging machinery, with live demonstrations and MSME-focused technology showcases.",
+      "organizer": "Department of Industries & Commerce, Government of Kerala; supported by the Ministry of Micro, Small & Medium Enterprises, Government of India",
+      "description": "Technology-focused machinery exhibition covering automation, CNC machines, systems, specialised machinery and live machinery demonstrations for MSMEs.",
       "categoryHint": "technology / manufacturing / startup ecosystem",
       "evidenceUrl": "https://machineryexpokerala.in/",
       "registrationUrl": null,
@@ -617,7 +537,7 @@
       "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-16"
+    "discoveredAt": "2026-12-18"
   },
   {
     "candidate": {
@@ -678,26 +598,6 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-17"
-  },
-  {
-    "candidate": {
-      "title": "ELECRAMA 2027 Ideathon Demo Day",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Maker Hub, Kochi",
-      "city": "Kochi, Kerala",
-      "organizer": "Indian Electrical & Electronics Manufacturers’ Association (IEEMA)",
-      "description": "Demo Day for market-ready startups addressing power-sector challenges, with an opportunity to showcase at ELECRAMA 2027.",
-      "categoryHint": "startup / innovation / maker",
-      "evidenceUrl": "https://www.linkedin.com/in/seetharaman-kalia-murthy-171661a",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.87
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-11-28"
   },
   {
     "candidate": {
@@ -1041,26 +941,6 @@
   },
   {
     "candidate": {
-      "title": "Global AI Nights – Kochi",
-      "start": "2026-12-17",
-      "end": null,
-      "startTime": "18:00",
-      "endTime": null,
-      "venue": "Not stated in the public listing",
-      "city": "Kochi",
-      "organizer": "Global AI Kochi",
-      "description": "Technology meetup listed for Kochi on Meetup.",
-      "categoryHint": "AI / developer meetup",
-      "evidenceUrl": "https://www.meetup.com/find/in--kochi/technology/",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.55
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-13"
-  },
-  {
-    "candidate": {
       "title": "AI for Builders: Kerala Tech Meetup",
       "start": "2027-03-27",
       "end": null,
@@ -1097,26 +977,6 @@
       "confidence": 0.98
     },
     "reason": "Official page could not be fetched: TypeError: fetch failed",
-    "discoveredAt": "2026-12-14"
-  },
-  {
-    "candidate": {
-      "title": "Global AI Nights – Kochi",
-      "start": "2026-12-17",
-      "end": null,
-      "startTime": "18:00",
-      "endTime": "20:00",
-      "venue": "Jain University, Knowledge Park, Nirmal Infopark, Kakkanad",
-      "city": "Kochi, Kerala",
-      "organizer": "Global AI Community; OneShopAI",
-      "description": "AI community session covering building plugins for Copilot Chat and Cowork using the GitHub Copilot agent, followed by discussion and networking.",
-      "categoryHint": "AI; product; cloud; developer technology",
-      "evidenceUrl": "https://community.oneshopai.com/home",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.86
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-14"
   },
   {
@@ -1169,15 +1029,15 @@
       "venue": "HPE, Kochi area",
       "city": "Kochi, Kerala, India",
       "organizer": "KSUG.AI India",
-      "description": "A developer and technology meetup listed as hybrid, with an in-person Kochi-area venue identified as HPE.",
-      "categoryHint": "developer / AI / technology meetup",
+      "description": "A hybrid technology meetup listed on Meetup for Saturday, January 16, 2027, at 9:00 AM IST. The available listing identifies HPE as the Kochi-area venue.",
+      "categoryHint": "developer / technology meetup",
       "evidenceUrl": "https://www.meetup.com/find/in--kochi/networking/",
       "registrationUrl": null,
       "sourceKind": "news_listing",
-      "confidence": 0.7
+      "confidence": 0.72
     },
     "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-15"
+    "discoveredAt": "2026-12-18"
   },
   {
     "candidate": {
@@ -1186,18 +1046,18 @@
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
-      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery, Kochi",
-      "city": "Kochi",
+      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
+      "city": "Kochi, Kerala",
       "organizer": "Global Game Jam Kerala, in association with SAIK and Kerala Startup Mission",
-      "description": "A continuous 48-hour game-creation jam for developers, artists, designers, storytellers and musicians.",
-      "categoryHint": "creative-tech; game development; maker",
+      "description": "A 48-hour game-development jam for developers, artists, designers, storytellers and musicians.",
+      "categoryHint": "creative technology / game development / maker",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-12-17"
+    "discoveredAt": "2026-12-18"
   },
   {
     "candidate": {
