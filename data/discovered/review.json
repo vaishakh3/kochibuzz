@@ -226,18 +226,18 @@
       "end": "2027-01-03",
       "startTime": null,
       "endTime": null,
-      "venue": "Government Model Engineering College, Kochi",
+      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
       "city": "Kochi, Kerala",
-      "organizer": "Excel MEC",
-      "description": "A 24-hour hackathon held as part of Excel 2026, the annual techno-managerial fest of Government Model Engineering College, Kochi.",
-      "categoryHint": "hackathon / technology",
+      "organizer": "Excel 2026, Government Model Engineering College",
+      "description": "Public student hackathon with team registration through Devfolio. Teams consist of 2–4 members; registration is free, but participation requires shortlisting.",
+      "categoryHint": "college coding hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
-      "registrationUrl": null,
+      "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.92
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-18"
+    "discoveredAt": "2026-12-19"
   },
   {
     "candidate": {
@@ -361,43 +361,23 @@
   },
   {
     "candidate": {
-      "title": "KOCHI ZONALS 2026",
-      "start": "2026-12-16",
-      "end": "2026-12-18",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Cochin University of Science and Technology (CUSAT)",
-      "city": "Kochi, Kerala",
-      "organizer": "Techfest, IIT Bombay",
-      "description": "Technology competitions including robotics, autonomous maze bots, prompt-to-app development, civic-tech case competition and an AI challenge.",
-      "categoryHint": "Robotics / AI / creative technology / competition",
-      "evidenceUrl": "https://arinjo.in/events?tag=Coding",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.75
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-04"
-  },
-  {
-    "candidate": {
       "title": "Maker Faire Kochi 2027",
       "start": "2027-02-05",
       "end": "2027-02-06",
-      "startTime": "09:00",
+      "startTime": null,
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery",
-      "city": "Kochi, Kerala",
+      "venue": "The Grounds @ Chakola Mill, North Kalamassery",
+      "city": "Kochi",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public maker festival featuring invention, technology, robotics, electronics, craft, hands-on workshops and live demonstrations.",
-      "categoryHint": "maker / technology / creative tech",
+      "description": "A public maker festival featuring invention, creativity, hands-on learning, robotics, AI, electronics, craft and live demonstrations.",
+      "categoryHint": "Maker; creative technology; robotics; AI; design",
       "evidenceUrl": "https://makerfaire.in/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-18"
+    "discoveredAt": "2026-12-19"
   },
   {
     "candidate": {
@@ -418,26 +398,6 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-11-21"
-  },
-  {
-    "candidate": {
-      "title": "Space Carnival",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "startTime": null,
-      "endTime": null,
-      "venue": "TinkerSpace",
-      "city": "Kochi, Kerala",
-      "organizer": "TinkerHub",
-      "description": "Public technology and space-themed event listed by the organizer.",
-      "categoryHint": "technology; maker; science",
-      "evidenceUrl": "https://tinkerhub.org/events/QQZP5KY91O/space-carnival",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.97
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-11-24"
   },
   {
     "candidate": {
@@ -1041,23 +1001,23 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam 2027 — Kerala",
+      "title": "Global Game Jam Kochi 2027",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
-      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kerala Technology Innovation Zone, Kinfra Hi-Tech Park Main Road, North Kalamassery",
-      "city": "Kalamassery, Kochi, Kerala",
-      "organizer": "GGJ27 Kerala, in association with SAIK and Kerala Startup Mission",
-      "description": "A 48-hour in-person game-creation jam for developers, artists, designers, storytellers and musicians.",
-      "categoryHint": "game development / maker",
+      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
+      "city": "Kochi, Kerala",
+      "organizer": "Global Game Jam Kerala / Kerala Startup Mission",
+      "description": "Public 48-hour game-development jam for developers, artists, designers, storytellers and musicians. Entry is free and applications are required.",
+      "categoryHint": "creative-tech developer jam",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "registrationUrl": "https://luma.com/rwlm3zi5",
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.98
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-12-18"
+    "discoveredAt": "2026-12-19"
   },
   {
     "candidate": {
@@ -1158,5 +1118,45 @@
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-18"
+  },
+  {
+    "candidate": {
+      "title": "BeachHack Season 8",
+      "start": "2027-02-05",
+      "end": "2027-02-07",
+      "startTime": null,
+      "endTime": null,
+      "venue": "CODe, Christ College of Engineering, Irinjalakuda",
+      "city": "Chavakkad, Kerala",
+      "organizer": "CODe, Christ College of Engineering, Irinjalakuda",
+      "description": "Public 36-hour student hackathon; free entry, teams of four, with registration through Unstop. Chavakkad is outside greater Kochi, so this is included only as a nearby Kerala college hackathon lead rather than a Kochi-city event.",
+      "categoryHint": "college coding hackathon",
+      "evidenceUrl": "https://www.beachhack.in/",
+      "registrationUrl": "https://www.beachhack.in/",
+      "sourceKind": "official_event_page",
+      "confidence": 0.98
+    },
+    "reason": "The venue is not verifiably in greater Kochi.",
+    "discoveredAt": "2026-12-19"
+  },
+  {
+    "candidate": {
+      "title": "bi0s Meetup",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "startTime": null,
+      "endTime": null,
+      "venue": "TinkerSpace, Kochi",
+      "city": "Kochi",
+      "organizer": "TinkerHub",
+      "description": "A dated technology meetup listed on TinkerHub's public events calendar. The available listing does not provide further event-topic details.",
+      "categoryHint": "Technology; cybersecurity lead",
+      "evidenceUrl": "https://tinkerhub.org/events",
+      "registrationUrl": null,
+      "sourceKind": "organizer_page",
+      "confidence": 0.74
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-19"
   }
 ]

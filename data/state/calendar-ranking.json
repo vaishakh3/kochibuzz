@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "decisions": {
     "2026-12-20": {
-      "signature": "9c4be5f461a5b3b22af3b7afbfcf0b505ae7560c4309bbdecc732dbf90609834",
-      "eventId": "tinkerhub-events-mxp798mhqf",
-      "reason": "A hands-on introduction to Kathakali’s history, expressions and mudras offers distinctive cultural value for a broad Kochi audience.",
+      "signature": "d62a621d1048c4d8839583e20e81d1f8f57157b984164c70e90f839857e4569f",
+      "eventId": "tinkerhub-events-imwnbgkknx",
+      "reason": "A beginner-friendly, hands-on animation workshop offers practical creative learning for a broad audience.",
       "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-17T18:30:13.368Z"
+      "rankedAt": "2026-12-19T06:19:42.318Z"
     }
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
-    "inputTokens": 1935,
-    "outputTokens": 69
+    "inputTokens": 1639,
+    "outputTokens": 60
   }
 }
