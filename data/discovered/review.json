@@ -221,23 +221,23 @@
   },
   {
     "candidate": {
-      "title": "Hack For Tomorrow 2026 — Excel MEC Kochi Hackathon",
+      "title": "Hack For Tomorrow 2026",
       "start": "2027-01-02",
       "end": "2027-01-03",
       "startTime": null,
       "endTime": null,
       "venue": "Government Model Engineering College, Thrikkakara, Edappally",
       "city": "Kochi, Kerala",
-      "organizer": "Excel 2026, Government Model Engineering College",
-      "description": "Public student hackathon with team registration through Devfolio. Teams consist of 2–4 members; registration is free, but participation requires shortlisting.",
-      "categoryHint": "college coding hackathon",
+      "organizer": "Government Model Engineering College / Excel MEC",
+      "description": "24-hour technology hackathon focused on collaborative problem-solving, innovation and technical projects.",
+      "categoryHint": "startup / technology / hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-19"
+    "discoveredAt": "2026-12-20"
   },
   {
     "candidate": {
@@ -581,26 +581,6 @@
   },
   {
     "candidate": {
-      "title": "AWS Community Connect Kochi 2026",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "17:00",
-      "endTime": "21:00",
-      "venue": "Venue announcement pending",
-      "city": "Kochi, Kerala",
-      "organizer": "AWS User Group Kochi",
-      "description": "An evening technology community gathering with a keynote, technology talks, panel discussion, networking and community dinner. The public announcement gives Kochi as the city but does not yet specify the venue.",
-      "categoryHint": "cloud technology / developer community",
-      "evidenceUrl": "https://in.linkedin.com/in/awsugkochi",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.91
-    },
-    "reason": "Official page could not be fetched: Error: HTTP 999",
-    "discoveredAt": "2026-11-30"
-  },
-  {
-    "candidate": {
       "title": "Techspectations 2027",
       "start": "2027-01-29",
       "end": null,
@@ -718,26 +698,6 @@
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-09"
-  },
-  {
-    "candidate": {
-      "title": "Odoo x Make-A-Ton 9.0 Kochi Hackathon 2026",
-      "start": "2026-12-19",
-      "end": null,
-      "startTime": "07:00",
-      "endTime": null,
-      "venue": "Cochin University of Science and Technology",
-      "city": "Kochi, Kerala",
-      "organizer": "Odoo and Make-A-Ton",
-      "description": "Kochi hackathon listed for December 19, 2026.",
-      "categoryHint": "product; software; technology",
-      "evidenceUrl": "https://techsnap.in/hackathons/city/kochi",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.72
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-08"
   },
   {
     "candidate": {
@@ -903,21 +863,21 @@
     "candidate": {
       "title": "AI for Builders: Kerala Tech Meetup",
       "start": "2027-03-27",
-      "end": null,
+      "end": "2027-03-27",
       "startTime": "10:00",
       "endTime": "17:00",
       "venue": "Infopark Phase 2 Auditorium",
       "city": "Kochi, Kerala",
       "organizer": "Ventefo",
-      "description": "A practical event on building AI products, with talks, a hands-on build session and a demo hour for local teams.",
-      "categoryHint": "AI / startup / technology",
+      "description": "Technology meetup with talks on AI product development, a hands-on build session and a demo hour. Paid registration is available.",
+      "categoryHint": "technology meetup",
       "evidenceUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
-      "registrationUrl": null,
+      "registrationUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "sourceKind": "organizer_page",
-      "confidence": 0.96
+      "confidence": 0.98
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-18"
+    "discoveredAt": "2026-12-20"
   },
   {
     "candidate": {
@@ -937,26 +897,6 @@
       "confidence": 0.98
     },
     "reason": "Official page could not be fetched: TypeError: fetch failed",
-    "discoveredAt": "2026-12-14"
-  },
-  {
-    "candidate": {
-      "title": "AWS Community Day Connect 2026",
-      "start": "2026-12-19",
-      "end": null,
-      "startTime": "17:00",
-      "endTime": null,
-      "venue": "To be announced",
-      "city": "Kochi, Kerala",
-      "organizer": "AWS Community",
-      "description": "AWS community technology event listed for Kochi.",
-      "categoryHint": "cloud; developer technology",
-      "evidenceUrl": "https://mybzz.com/business-events/in/india/kochi",
-      "registrationUrl": null,
-      "sourceKind": "news_listing",
-      "confidence": 0.62
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-14"
   },
   {
@@ -1001,23 +941,23 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam Kochi 2027",
+      "title": "Global Game Jam 2027 Kerala",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
-      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
-      "city": "Kochi, Kerala",
-      "organizer": "Global Game Jam Kerala / Kerala Startup Mission",
-      "description": "Public 48-hour game-development jam for developers, artists, designers, storytellers and musicians. Entry is free and applications are required.",
-      "categoryHint": "creative-tech developer jam",
+      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kerala Technology Innovation Zone, North Kalamassery",
+      "city": "Kalamassery, Kochi, Kerala",
+      "organizer": "Global Game Jam site organizers, in association with SAIK and Kerala Startup Mission",
+      "description": "48-hour in-person game-creation jam for developers, artists, designers, storytellers and musicians.",
+      "categoryHint": "creative-tech / open collaboration / game development",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "registrationUrl": "https://luma.com/rwlm3zi5",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-12-19"
+    "discoveredAt": "2026-12-20"
   },
   {
     "candidate": {
@@ -1063,21 +1003,21 @@
     "candidate": {
       "title": "Techspectations 2027",
       "start": "2027-01-29",
-      "end": "2027-01-29",
-      "startTime": "09:00",
-      "endTime": "18:00",
-      "venue": "Le Méridien, Kochi — Grand Ballroom",
-      "city": "Kochi",
-      "organizer": "Manorama Digital, Malayala Manorama Group",
-      "description": "Technology summit covering AI, business growth, investment priorities, entrepreneurship and new market opportunities.",
-      "categoryHint": "AI; startups; technology; product",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "Le Meridien, Kochi",
+      "city": "Kochi, Kerala",
+      "organizer": "Manorama Online",
+      "description": "Technology summit covering artificial intelligence, business growth, investment priorities and new market opportunities, with startup founders, investors and technology leaders.",
+      "categoryHint": "startup / technology / founders",
       "evidenceUrl": "https://www.onmanorama.com/news/business/2026/12/16/techspectations-2027-tech-summit-kochi-leaders-investors.html",
-      "registrationUrl": null,
+      "registrationUrl": "https://techspectations.com/attend.html",
       "sourceKind": "news_listing",
-      "confidence": 0.95
+      "confidence": 0.9
     },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-17"
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-20"
   },
   {
     "candidate": {
