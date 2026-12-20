@@ -1,14 +1,6 @@
 {
   "schemaVersion": 1,
-  "decisions": {
-    "2026-12-20": {
-      "signature": "d62a621d1048c4d8839583e20e81d1f8f57157b984164c70e90f839857e4569f",
-      "eventId": "tinkerhub-events-imwnbgkknx",
-      "reason": "A beginner-friendly, hands-on animation workshop offers practical creative learning for a broad audience.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-19T06:19:42.318Z"
-    }
-  },
+  "decisions": {},
   "lastUsage": {
     "model": "gpt-5.6-luna",
     "inputTokens": 1639,

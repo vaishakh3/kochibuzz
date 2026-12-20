@@ -436,274 +436,58 @@
       "firstSeenAt": "2026-08-20"
     },
     {
-      "id": "tinkerhub-events-2k6bavt0n8",
-      "title": "Yarn it, Make it!: Crochet Workshop",
-      "start": "2026-12-20",
+      "id": "tinkerhub-events-8pxxr7q042",
+      "title": "Build your Maker Poocha badge",
+      "start": "2026-12-19",
       "end": "2026-12-20",
-      "startTime": "13:00",
-      "endTime": "15:00",
+      "startTime": "10:00",
+      "endTime": "21:00",
       "category": "webdev",
       "venue": "TinkerSpace, Kalamassery",
       "city": "Kochi",
       "organizer": "TinkerHub Foundation",
-      "blurb": "Yarn it, Make it! Join us for a fun-filled crochet experience and take home a little handmade magic of your own! Beginner-friendly, and the yarn is on us. Curated by Nasni Noushad.",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/2K6BAVT0N8/yarn-it-make-it-crochet-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/2K6BAVT0N8/yarn-it-make-it-crochet-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-17"
-    },
-    {
-      "id": "tinkerhub-events-5vzwk3ca1f",
-      "title": "Fold and Fest: Zine Making Workshop",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "startTime": "12:00",
-      "endTime": "14:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Fold and Fest: a hands-on Christmas workshop. Make your own Christmas-themed mini zine with colourful paper, illustrations and doodles, and learn a few simple origami designs along the way. No experience needed. Curated by Isaac Bijo.",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/5VZWK3CA1F/fold-and-fest-zine-making-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/5VZWK3CA1F/fold-and-fest-zine-making-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-17"
-    },
-    {
-      "id": "tinkerhub-events-8bh8jsqteg",
-      "title": "Letters from the North Pole: Acrylic Painting Workshop",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "startTime": "14:00",
-      "endTime": "17:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Letters from the North Pole: paint your own Christmas postcard with acrylics and we'll post it to someone you love. No experience needed. Curated by Elizabeth Rachel Yohannan. Part of Space Carnival at TinkerSpace Kochi.",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/8BH8JSQTEG/letters-from-the-north-pole-acrylic-painting-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/8BH8JSQTEG/letters-from-the-north-pole-acrylic-painting-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-16"
-    },
-    {
-      "id": "tinkerhub-events-cy7m2zmfg3",
-      "title": "Failing Forward: Perfectionism Workshop",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "startTime": "12:00",
-      "endTime": "13:30",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Failing Forward: an interactive workshop on perfectionism, outcome pressure and letting go, where getting things wrong is the whole point. Games, challenges and honest talk with peers, no lectures. No preparation needed. Curated by Dr. Poornima Sunder, Mirna M.R, Hadheel Hakeem, ",
+      "blurb": "Build your Maker Poocha (മേക്കർ പൂച്ച) Meet Maker Poocha, a cat-shaped PCB badge with blinking LED eyes. Come to the TinkerSpace Space Carnival in Kochi, pick up a soldering iron, and build one to take home. There's no microcontroller and no code. Two transistors, a few resistors",
       "tags": [
         "TinkerHub",
         "Workshop",
         "Community Building"
       ],
-      "url": "https://tinkerhub.org/events/CY7M2ZMFG3/failing-forward-perfectionism-workshop",
+      "url": "https://tinkerhub.org/events/8PXXR7Q042/build-your-maker-poocha-badge",
       "sourceUrls": [
         "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/CY7M2ZMFG3/failing-forward-perfectionism-workshop"
+        "https://tinkerhub.org/events/8PXXR7Q042/build-your-maker-poocha-badge"
       ],
       "sourceIds": [
         "tinkerhub-events"
       ],
-      "firstSeenAt": "2026-12-17"
+      "firstSeenAt": "2026-12-20"
     },
     {
-      "id": "tinkerhub-events-imwnbgkknx",
-      "title": "Your First Flip: Animation Workshop",
-      "start": "2026-12-20",
+      "id": "tinkerhub-events-qqzp5ky91o",
+      "title": "Space Carnival",
+      "start": "2026-12-19",
       "end": "2026-12-20",
-      "startTime": "15:00",
-      "endTime": "17:00",
+      "startTime": "00:30",
+      "endTime": "23:30",
       "category": "webdev",
       "venue": "TinkerSpace, Kalamassery",
       "city": "Kochi",
       "organizer": "TinkerHub Foundation",
-      "blurb": "Your First Flip: a beginner-friendly, hands-on animation workshop for anyone who has been meaning to start but hasn't yet. Learn to animate frame by frame and get introduced to a few core principles, practising on simple exercises like a bouncing ball. The idea is to be a push fo",
+      "blurb": "TInkerspace carnival the annual celebration of tinkerspace kochi",
       "tags": [
         "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/IMWNBGKKNX/your-first-flip-animation-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/IMWNBGKKNX/your-first-flip-animation-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-16"
-    },
-    {
-      "id": "tinkerhub-events-k2mr6xptbz",
-      "title": "The Maker in You: LEGO Play Session",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "The Maker in You: Whether you code, draw, cook, organise or repair, you're a maker. In this hands-on session you'll use LEGO bricks to build your answers instead of just talking about them: what kind of maker you are, what sparks your curiosity and what gets in the way, swapping ",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/K2MR6XPTBZ/the-maker-in-you-lego-play-session",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/K2MR6XPTBZ/the-maker-in-you-lego-play-session"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-16"
-    },
-    {
-      "id": "tinkerhub-events-k2tje4qpby",
-      "title": "Nunokadha: Kinusaiga Workshop",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "startTime": "13:30",
-      "endTime": "15:30",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Nunokadha: Story of Fabrics. Discover Kinusaiga, the Japanese textile art of pressing fabric scraps into grooves cut into a foam board. Carve a simple design, tuck in colourful scraps and build a textured, patchwork-style picture to take home. No experience needed. Curated by See",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/K2TJE4QPBY/nunokadha-kinusaiga-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/K2TJE4QPBY/nunokadha-kinusaiga-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-17"
-    },
-    {
-      "id": "tinkerhub-events-lpk07jt8rs",
-      "title": "Systems of Repeat: The Art of Tessellation",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "startTime": "14:00",
-      "endTime": "15:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Systems of Repeat: a one-hour hands-on workshop on tessellation and modular geometry, showing how single shapes lock together into continuous, gap-free surfaces. Prototype an interlocking tile module from scratch, cut out your pieces and assemble them into a repeating geometric s",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/LPK07JT8RS/systems-of-repeat-the-art-of-tessellation",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/LPK07JT8RS/systems-of-repeat-the-art-of-tessellation"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-18"
-    },
-    {
-      "id": "tinkerhub-events-wd9o6k7tds",
-      "title": "Charms: Bead Weaving Workshop",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "startTime": "15:00",
-      "endTime": "16:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Bead Weaving: Charms. Turn tiny beads into snowflake charms in a relaxed, beginner-friendly session. Learn how simple shapes like pentagons and hexagons connect into sturdy patterns, and take home a custom charm for your keys or bag. All materials provided. Curated by Sayona Saju",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
-        "Product Design"
-      ],
-      "url": "https://tinkerhub.org/events/WD9O6K7TDS/charms-bead-weaving-workshop",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/WD9O6K7TDS/charms-bead-weaving-workshop"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-17"
-    },
-    {
-      "id": "tinkerhub-events-xl66rrmxc3",
-      "title": "What's My Future?: Stand-up Comedy",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "startTime": "15:30",
-      "endTime": "16:00",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "What's My Future? A stand-up comedy set by Greeshma A. Take a break from making and come laugh for half an hour before the carnival wraps up.",
-      "tags": [
-        "TinkerHub",
-        "Workshop",
+        "Meetup",
         "Community Building"
       ],
-      "url": "https://tinkerhub.org/events/XL66RRMXC3/what-s-my-future-stand-up-comedy",
+      "url": "https://tinkerhub.org/events/QQZP5KY91O/space-carnival",
       "sourceUrls": [
         "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/XL66RRMXC3/what-s-my-future-stand-up-comedy"
+        "https://tinkerhub.org/events/QQZP5KY91O/space-carnival"
       ],
       "sourceIds": [
         "tinkerhub-events"
       ],
-      "firstSeenAt": "2026-12-17"
+      "firstSeenAt": "2026-12-20"
     },
     {
       "id": "tinkerhub-events-1rh7babw5b",
@@ -762,21 +546,21 @@
       "firstSeenAt": "2026-11-19"
     },
     {
-      "id": "web-maker-faire-kochi-2027-feffe56107",
-      "title": "Maker Faire Kochi 2027",
-      "start": "2027-02-05",
-      "end": "2027-02-06",
-      "startTime": "09:00",
-      "endTime": "18:00",
-      "category": "webdev",
-      "venue": "The Grounds @ Chakola Mill",
+      "id": "web-ai-for-builders-kerala-tech-meetup-4615cc5bac",
+      "title": "AI for Builders: Kerala Tech Meetup",
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "startTime": "10:00",
+      "endTime": "17:00",
+      "category": "ai",
+      "venue": "Infopark Phase 2 Auditorium",
       "city": "Kochi",
-      "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
-      "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
+      "organizer": "Ventefo",
+      "blurb": "Sat 27 Mar, 10:00 AM · Infopark Phase 2 Auditorium, Kochi · From ₹249. A practical day on building products with AI, for developers, designers and founders in Kerala. Talks from engineers shipping AI features in Kochi and Trivandr…",
       "tags": [],
-      "url": "https://makerfaire.in/",
+      "url": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "sourceUrls": [
-        "https://makerfaire.in/"
+        "https://ventefo.com/e/pilot-kerala-ai-builders-meetup"
       ],
       "sourceIds": [
         "openai-web-discovery"

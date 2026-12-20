@@ -364,20 +364,20 @@
       "title": "Maker Faire Kochi 2027",
       "start": "2027-02-05",
       "end": "2027-02-06",
-      "startTime": null,
+      "startTime": "09:00",
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill, North Kalamassery",
-      "city": "Kochi",
+      "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery",
+      "city": "Kochi, Kerala",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "A public maker festival featuring invention, creativity, hands-on learning, robotics, AI, electronics, craft and live demonstrations.",
-      "categoryHint": "Maker; creative technology; robotics; AI; design",
+      "description": "Public maker festival featuring invention, technology, hands-on workshops, live demonstrations, robotics, electronics and craft. Free entry.",
+      "categoryHint": "maker / creative technology",
       "evidenceUrl": "https://makerfaire.in/",
-      "registrationUrl": null,
+      "registrationUrl": "https://makerfaire.in/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-19"
+    "discoveredAt": "2026-12-20"
   },
   {
     "candidate": {
@@ -726,18 +726,18 @@
       "end": "2027-03-06",
       "startTime": null,
       "endTime": null,
-      "venue": "In-person/Online, Kakkanad, Kochi",
-      "city": "Kochi",
+      "venue": "In-person/online, Kakkanad",
+      "city": "Kakkanad, Kochi, Kerala",
       "organizer": "IIC RSET",
-      "description": "Entrepreneurship programme with sessions, workshops and pitch events for student ideas, founders, investors and domain experts.",
+      "description": "Entrepreneurship programme with founder, investor and domain-expert sessions, workshops and pitch events. The programme extends into the requested date range through 2027-03-06.",
       "categoryHint": "startup / entrepreneurship",
       "evidenceUrl": "https://kochi2go.in/event/start-it-up-edition-iii-20261212-298082",
       "registrationUrl": null,
       "sourceKind": "news_listing",
-      "confidence": 0.78
+      "confidence": 0.76
     },
     "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-09"
+    "discoveredAt": "2026-12-20"
   },
   {
     "candidate": {
