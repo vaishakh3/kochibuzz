@@ -434,60 +434,6 @@
     "firstSeenAt": "2026-08-20"
   },
   {
-    "id": "tinkerhub-events-8pxxr7q042",
-    "title": "Build your Maker Poocha badge",
-    "start": "2026-12-19",
-    "end": "2026-12-20",
-    "startTime": "10:00",
-    "endTime": "21:00",
-    "category": "webdev",
-    "venue": "TinkerSpace, Kalamassery",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation",
-    "blurb": "Build your Maker Poocha (മേക്കർ പൂച്ച) Meet Maker Poocha, a cat-shaped PCB badge with blinking LED eyes. Come to the TinkerSpace Space Carnival in Kochi, pick up a soldering iron, and build one to take home. There's no microcontroller and no code. Two transistors, a few resistors",
-    "tags": [
-      "TinkerHub",
-      "Workshop",
-      "Community Building"
-    ],
-    "url": "https://tinkerhub.org/events/8PXXR7Q042/build-your-maker-poocha-badge",
-    "sourceUrls": [
-      "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/8PXXR7Q042/build-your-maker-poocha-badge"
-    ],
-    "sourceIds": [
-      "tinkerhub-events"
-    ],
-    "firstSeenAt": "2026-12-20"
-  },
-  {
-    "id": "tinkerhub-events-qqzp5ky91o",
-    "title": "Space Carnival",
-    "start": "2026-12-19",
-    "end": "2026-12-20",
-    "startTime": "00:30",
-    "endTime": "23:30",
-    "category": "webdev",
-    "venue": "TinkerSpace, Kalamassery",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation",
-    "blurb": "TInkerspace carnival the annual celebration of tinkerspace kochi",
-    "tags": [
-      "TinkerHub",
-      "Meetup",
-      "Community Building"
-    ],
-    "url": "https://tinkerhub.org/events/QQZP5KY91O/space-carnival",
-    "sourceUrls": [
-      "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/QQZP5KY91O/space-carnival"
-    ],
-    "sourceIds": [
-      "tinkerhub-events"
-    ],
-    "firstSeenAt": "2026-12-20"
-  },
-  {
     "id": "tinkerhub-events-1rh7babw5b",
     "title": "Kuttymakers Lan Party",
     "start": "2026-12-26",
