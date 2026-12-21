@@ -101,46 +101,6 @@
   },
   {
     "candidate": {
-      "title": "Odoo × Make-A-Ton 9.0 Kochi Hackathon 2026",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Cochin University of Science and Technology (CUSAT), Kalamassery",
-      "city": "Kochi, Kerala",
-      "organizer": "CITTIC, CUSAT, in collaboration with Odoo",
-      "description": "Public 24-hour coding and hiring hackathon for students, freshers and coding enthusiasts.",
-      "categoryHint": "hackathon",
-      "evidenceUrl": "https://hackathon.odoo.com/event/odoo-x-make-a-ton-9-0-kochi-hackathon-2026-40/register",
-      "registrationUrl": "https://hackathon.odoo.com/event/odoo-x-make-a-ton-9-0-kochi-hackathon-2026-40/register",
-      "sourceKind": "official_event_page",
-      "confidence": 0.98
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-11-05"
-  },
-  {
-    "candidate": {
-      "title": "Make-A-Ton 9.0 — Odoo × CUSAT Hiring Hackathon",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Cochin University of Science and Technology (CUSAT), Kalamassery",
-      "city": "Kochi, Kerala",
-      "organizer": "CITTIC, CUSAT, in collaboration with Odoo",
-      "description": "Public hiring hackathon for participants aged 18 or older with basic coding knowledge. The event page lists a 24-hour final and public registration.",
-      "categoryHint": "college coding hackathon",
-      "evidenceUrl": "https://www.makeaton.in/",
-      "registrationUrl": "https://www.makeaton.in/",
-      "sourceKind": "official_event_page",
-      "confidence": 0.99
-    },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-13"
-  },
-  {
-    "candidate": {
       "title": "Maker Faire Kochi",
       "start": "2027-01-23",
       "end": "2027-01-24",
@@ -201,43 +161,23 @@
   },
   {
     "candidate": {
-      "title": "Make-A-Ton 9.0 — Odoo × CUSAT Hiring Hackathon",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Cochin University of Science and Technology (CUSAT), Kalamassery, Kochi, Kerala",
-      "city": "Kochi",
-      "organizer": "Centre for Innovation, Technology Transfer and Industrial Collaboration (CITTIC), CUSAT, in association with Odoo",
-      "description": "24-hour hiring hackathon. The cited page states the dates and CUSAT venue and describes registration through the official registration portal. This URL was listed by the user as already known and is therefore omitted from the evidence URL field.",
-      "categoryHint": "hackathon",
-      "evidenceUrl": "https://makeaton9-0xodoo.vercel.app/",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.97
-    },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-10-21"
-  },
-  {
-    "candidate": {
-      "title": "Hack For Tomorrow 2026",
+      "title": "Hack For Tomorrow 2026 — Excel MEC Kochi Hackathon",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": null,
-      "endTime": null,
+      "startTime": "10:00",
+      "endTime": "10:00",
       "venue": "Government Model Engineering College, Thrikkakara, Edappally",
       "city": "Kochi, Kerala",
-      "organizer": "Government Model Engineering College / Excel MEC",
-      "description": "24-hour technology hackathon focused on collaborative problem-solving, innovation and technical projects.",
-      "categoryHint": "startup / technology / hackathon",
+      "organizer": "Excel, Government Model Engineering College",
+      "description": "24-hour student hackathon with team registration, idea submission, shortlisting and on-campus building. Public registration is described on the official event page.",
+      "categoryHint": "college coding hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-20"
+    "discoveredAt": "2026-12-21"
   },
   {
     "candidate": {
@@ -446,18 +386,18 @@
       "end": "2027-01-03",
       "startTime": null,
       "endTime": null,
-      "venue": "Kochi, Kerala",
-      "city": "Kochi, Kerala",
+      "venue": "Yuvarani Residency, Kochi, Kerala, India",
+      "city": "Kochi",
       "organizer": "The National Engineering and Technology Forum (NETF)",
-      "description": "Conference covering cybersecurity, intelligent networks, digital infrastructure, embedded systems, AI and digital transformation.",
-      "categoryHint": "security; networks; AI; digital infrastructure",
+      "description": "Conference covering cyber-physical security, intelligent networks and digital infrastructure.",
+      "categoryHint": "security; cloud; networks; digital infrastructure",
       "evidenceUrl": "https://www.allconferencealert.com/conference/cyber-physical-security-intelligent-networks-and-digital-infrastructure-kochi-india-jan-2027-3214900",
       "registrationUrl": null,
       "sourceKind": "news_listing",
-      "confidence": 0.78
+      "confidence": 0.86
     },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-11-24"
+    "reason": "Official page could not be fetched: Error: HTTP 403",
+    "discoveredAt": "2026-12-21"
   },
   {
     "candidate": {
@@ -761,23 +701,23 @@
   },
   {
     "candidate": {
-      "title": "Media, Education, Technology, Creativity and Society — conference",
+      "title": "Communicating Futures – 2027 International Media Symposium",
       "start": "2027-01-28",
       "end": "2027-01-29",
       "startTime": null,
       "endTime": null,
-      "venue": "Sacred Heart College, Kochi",
-      "city": "Kochi, Kerala",
-      "organizer": "Sacred Heart College (Autonomous)",
-      "description": "A conference covering media, education, technology, creativity and society, including technology, convergence and creative practice.",
-      "categoryHint": "technology / creative technology",
+      "venue": "SH School of Communication, Sacred Heart College, Thevara, Kochi, Kerala, India",
+      "city": "Kochi",
+      "organizer": "SH School of Communication, Sacred Heart College (Autonomous), with associated Kerala cultural and higher-education institutions",
+      "description": "Symposium on media, education, technology, creativity and society, including AI, emerging technologies, digital platforms, animation, design and gaming.",
+      "categoryHint": "design; creative technology; AI; media; gaming",
       "evidenceUrl": "https://www.shcollege.ac.in/wp-content/uploads/call-for-papers-IMS.pdf",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.78
+      "confidence": 0.98
     },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-10"
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-21"
   },
   {
     "candidate": {
@@ -869,15 +809,15 @@
       "venue": "Infopark Phase 2 Auditorium",
       "city": "Kochi, Kerala",
       "organizer": "Ventefo",
-      "description": "Technology meetup with talks on AI product development, a hands-on build session and a demo hour. Paid registration is available.",
-      "categoryHint": "technology meetup",
+      "description": "Public developer and startup event featuring talks on data, evaluation and product development, a hands-on AI build session, and a demo hour. Public ticket registration is listed.",
+      "categoryHint": "developer workshop / startup technology meetup",
       "evidenceUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "registrationUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "sourceKind": "organizer_page",
-      "confidence": 0.98
+      "confidence": 0.96
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-20"
+    "discoveredAt": "2026-12-21"
   },
   {
     "candidate": {
@@ -1001,23 +941,23 @@
   },
   {
     "candidate": {
-      "title": "Techspectations 2027",
+      "title": "Techspectations 2027 – The Next Move",
       "start": "2027-01-29",
       "end": null,
       "startTime": null,
       "endTime": null,
-      "venue": "Le Meridien, Kochi",
+      "venue": "Le Méridien Kochi",
       "city": "Kochi, Kerala",
-      "organizer": "Manorama Online",
-      "description": "Technology summit covering artificial intelligence, business growth, investment priorities and new market opportunities, with startup founders, investors and technology leaders.",
-      "categoryHint": "startup / technology / founders",
+      "organizer": "Manorama Online / Malayala Manorama",
+      "description": "A technology summit covering artificial intelligence, business growth, investment priorities and new market opportunities, with technology leaders, investors and startup founders.",
+      "categoryHint": "technology/startup summit",
       "evidenceUrl": "https://www.onmanorama.com/news/business/2026/12/16/techspectations-2027-tech-summit-kochi-leaders-investors.html",
-      "registrationUrl": "https://techspectations.com/attend.html",
+      "registrationUrl": null,
       "sourceKind": "news_listing",
-      "confidence": 0.9
+      "confidence": 0.97
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-20"
+    "discoveredAt": "2026-12-21"
   },
   {
     "candidate": {
@@ -1098,5 +1038,45 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-19"
+  },
+  {
+    "candidate": {
+      "title": "International Conference on Artificial Intelligence, Data Science & Quantum Computing (ICAIDSQC)",
+      "start": "2027-01-06",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "Cochin, Kerala, India",
+      "city": "Kochi",
+      "organizer": "WRFER",
+      "description": "Conference covering artificial intelligence, data science, machine learning, cloud computing, deep learning, generative AI and related technologies.",
+      "categoryHint": "AI; data; cloud; quantum computing",
+      "evidenceUrl": "https://www.worldconferencealerts.com/conference/cochin/artificial-intelligence-data-science-quantum-computing-1432475",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.67
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-21"
+  },
+  {
+    "candidate": {
+      "title": "World Conference on Integrated Solutions for Deep Learning, Neural Networks, Cybersecurity and Digital Forensics (WCISDLNNCDF)",
+      "start": "2027-04-16",
+      "end": "2027-04-17",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Kochi, Kerala, India",
+      "city": "Kochi",
+      "organizer": "The National Engineering and Technology Forum (NETF)",
+      "description": "Conference focused on deep learning, neural networks, cybersecurity and digital forensics.",
+      "categoryHint": "AI; cybersecurity; data; digital forensics",
+      "evidenceUrl": "https://www.allconferencealert.com/conference/integrated-solutions-for-deep-learning-neural-networks-cybersecurity-and-digital-forensics-kochi-india-apr-2027-3216453",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.72
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-21"
   }
 ]
