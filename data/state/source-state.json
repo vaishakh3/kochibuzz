@@ -88,7 +88,6 @@
     "infopark-266-23893": "2026-10-13",
     "infopark-352-26133": "2026-10-14",
     "infopark-95-24925": "2026-10-14",
-    "infopark-95-24629": "2026-10-14",
     "infopark-148-20870": "2026-10-14",
     "dodge-workable-66ecf705c9": "2026-10-22",
     "infopark-132-24660": "2026-10-22",
@@ -100,7 +99,6 @@
     "infopark-132-26558": "2026-11-03",
     "infopark-61-26556": "2026-11-03",
     "infopark-36-26142": "2026-11-03",
-    "infopark-36-25162": "2026-11-03",
     "infopark-79-26606": "2026-11-04",
     "tinkerhub-events-8buni6m2mh": "2026-11-19",
     "infopark-266-26914": "2026-11-19",
@@ -155,8 +153,6 @@
     "infopark-79-26935": "2026-11-20",
     "infopark-250-18022": "2026-11-20",
     "infopark-439-26941": "2026-11-21",
-    "infopark-95-26950": "2026-11-21",
-    "infopark-95-26952": "2026-11-21",
     "infopark-95-20226": "2026-11-21",
     "infopark-103-26966": "2026-11-23",
     "infopark-148-26975": "2026-11-23",
@@ -172,7 +168,6 @@
     "infopark-137-26995": "2026-11-24",
     "infopark-495-26996": "2026-11-24",
     "infopark-352-21139": "2026-11-24",
-    "infopark-103-27013": "2026-11-25",
     "infopark-148-27011": "2026-11-25",
     "infopark-182-27015": "2026-11-25",
     "infopark-378-27017": "2026-11-25",
@@ -234,9 +229,6 @@
     "infopark-49-25229": "2026-12-02",
     "infopark-266-27173": "2026-12-03",
     "infopark-36-27170": "2026-12-03",
-    "infopark-39-27165": "2026-12-03",
-    "infopark-39-27166": "2026-12-03",
-    "infopark-39-27167": "2026-12-03",
     "infopark-95-27172": "2026-12-03",
     "infopark-95-27174": "2026-12-03",
     "infopark-107-27191": "2026-12-04",
@@ -273,9 +265,9 @@
     "infopark-481-25339": "2026-12-06",
     "zaintech-workable-91b5fc6925": "2026-12-15",
     "ksum-tenders-ksum-rfp-pr-dma-19-12-2026-01": "2026-12-19",
-    "web-techspectations-2027-75b84a8204": "2026-12-21",
-    "web-maker-faire-kochi-2027-feffe56107": "2026-12-21",
-    "web-future-talks-2027-26a9f08ae8": "2026-12-21"
+    "tinkerhub-events-1zbuu1kos4": "2026-12-22",
+    "tinkerhub-events-4fkn91eubz": "2026-12-22",
+    "web-ai-for-builders-kerala-tech-meetup-4615cc5bac": "2026-12-22"
   },
   "lastCounts": {
     "infopark-jobs": 371,
@@ -286,12 +278,12 @@
     "reply-lever": 3,
     "ksum-careers": 0,
     "luma-kochi": 3,
-    "codex-community-luma": 259,
+    "codex-community-luma": 260,
     "ksum-events": 0,
     "ksum-tenders": 1,
     "paytm-payments-kochi-lever": 8,
     "gdg-cloud-kochi": 4,
     "gdg-cochin": 4,
-    "tinkerhub-events": 2
+    "tinkerhub-events": 4
   }
 }

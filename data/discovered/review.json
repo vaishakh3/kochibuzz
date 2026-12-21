@@ -161,23 +161,23 @@
   },
   {
     "candidate": {
-      "title": "Hack For Tomorrow 2026 — Excel MEC Kochi Hackathon",
+      "title": "Hack For Tomorrow 2026",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": "10:00",
-      "endTime": "10:00",
-      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Government Model Engineering College, Thrikkakara",
       "city": "Kochi, Kerala",
-      "organizer": "Excel, Government Model Engineering College",
-      "description": "24-hour student hackathon with team registration, idea submission, shortlisting and on-campus building. Public registration is described on the official event page.",
-      "categoryHint": "college coding hackathon",
+      "organizer": "Excel MEC / Government Model Engineering College",
+      "description": "24-hour hackathon for participants from across India, focused on solving real-world problems. Official registration is provided through Devfolio.",
+      "categoryHint": "hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-21"
+    "discoveredAt": "2026-12-22"
   },
   {
     "candidate": {
@@ -307,17 +307,17 @@
       "startTime": "09:00",
       "endTime": null,
       "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery",
-      "city": "Kochi, Kerala",
+      "city": "Kochi",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public maker festival featuring invention, technology, hands-on workshops, live demonstrations, robotics, electronics and craft. Free entry.",
-      "categoryHint": "maker / creative technology",
+      "description": "Public maker festival featuring invention, engineering, robotics, electronics, 3D printing, crafts, hands-on workshops and demonstrations. Entry is free.",
+      "categoryHint": "maker / creative-tech / hardware startups",
       "evidenceUrl": "https://makerfaire.in/",
       "registrationUrl": "https://makerfaire.in/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-20"
+    "discoveredAt": "2026-12-22"
   },
   {
     "candidate": {
@@ -563,21 +563,21 @@
     "candidate": {
       "title": "Techspectations 2027",
       "start": "2027-01-29",
-      "end": "2027-01-29",
+      "end": null,
       "startTime": null,
       "endTime": null,
-      "venue": "Le Méridien, Kochi",
+      "venue": "Le Méridien",
       "city": "Kochi, Kerala",
       "organizer": "Malayala Manorama, led by Manorama Digital",
-      "description": "One-day technology summit for founders, investors, technology leaders, business leaders and builders.",
-      "categoryHint": "technology conference",
+      "description": "One-day technology summit for business leaders, founders, investors, technology and product leaders, researchers and builders. The official attendance page states that ticket booking is through QuicKerala.",
+      "categoryHint": "technology conference / startup",
       "evidenceUrl": "https://www.techspectations.com/attend.html",
       "registrationUrl": "https://www.techspectations.com/attend.html",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-17"
+    "discoveredAt": "2026-12-22"
   },
   {
     "candidate": {
@@ -881,23 +881,23 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam 2027 Kerala",
+      "title": "Global Game Jam 2027 — Kerala",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
-      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kerala Technology Innovation Zone, North Kalamassery",
-      "city": "Kalamassery, Kochi, Kerala",
-      "organizer": "Global Game Jam site organizers, in association with SAIK and Kerala Startup Mission",
-      "description": "48-hour in-person game-creation jam for developers, artists, designers, storytellers and musicians.",
-      "categoryHint": "creative-tech / open collaboration / game development",
+      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
+      "city": "Kochi",
+      "organizer": "Global Game Jam Kerala, in association with SAIK and Kerala Startup Mission",
+      "description": "A continuous 48-hour in-person game-making jam for developers, artists, designers, storytellers and musicians. Entry is listed as free and open to participants aged 18 and above, subject to selection.",
+      "categoryHint": "creative-tech / game development / maker",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "registrationUrl": "https://luma.com/rwlm3zi5",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-12-20"
+    "discoveredAt": "2026-12-22"
   },
   {
     "candidate": {
@@ -1078,5 +1078,45 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-21"
+  },
+  {
+    "candidate": {
+      "title": "Blue Tech Hackathon 2027",
+      "start": "2027-01-11",
+      "end": "2027-01-12",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies (KUFOS), Panangad",
+      "city": "Kochi",
+      "organizer": "AIC-KUFOS",
+      "description": "Two-day robotics and underwater-systems hackathon for builders and makers. The page lists Maker Village, TinkerHub Foundation, Kerala Startup Mission, Atal Innovation Mission and NITI Aayog as partners.",
+      "categoryHint": "maker / hackathon / robotics",
+      "evidenceUrl": "https://aickufos.com/hackathon",
+      "registrationUrl": "https://aickufos.com/hackathon",
+      "sourceKind": "official_event_page",
+      "confidence": 0.98
+    },
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-22"
+  },
+  {
+    "candidate": {
+      "title": "Future Talks 2027 — Youth Entrepreneurship Summit",
+      "start": "2027-04-10",
+      "end": "2027-04-11",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Kochi, Kerala",
+      "city": "Kochi",
+      "organizer": "Hash Future School",
+      "description": "Two-day entrepreneurship summit for founders aged 7–17, with founder talks, startup pitches, masterclasses, a demo day, panel debates and founder awards.",
+      "categoryHint": "startup / founders / entrepreneurship",
+      "evidenceUrl": "https://www.hashfuture.school/future-talks",
+      "registrationUrl": "https://www.hashfuture.school/future-talks",
+      "sourceKind": "official_event_page",
+      "confidence": 0.93
+    },
+    "reason": "This is already covered by an existing calendar event.",
+    "discoveredAt": "2026-12-22"
   }
 ]
