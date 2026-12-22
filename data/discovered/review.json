@@ -306,18 +306,18 @@
       "end": "2027-02-06",
       "startTime": "09:00",
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery",
+      "venue": "The Grounds @ Chakola Mill, North Kalamassery",
       "city": "Kochi",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public maker festival featuring invention, engineering, robotics, electronics, 3D printing, crafts, hands-on workshops and demonstrations. Entry is free.",
-      "categoryHint": "maker / creative-tech / hardware startups",
+      "description": "Public maker festival with invention exhibits, hands-on workshops and demonstrations in robotics, electronics, 3D printing and related fields.",
+      "categoryHint": "maker / creative technology",
       "evidenceUrl": "https://makerfaire.in/",
-      "registrationUrl": "https://makerfaire.in/",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-22"
+    "discoveredAt": "2026-12-23"
   },
   {
     "candidate": {
@@ -881,23 +881,23 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam 2027 – Kerala",
+      "title": "Global Game Jam 2027 Kerala",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
-      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kerala Technology Innovation Zone, Kinfra Hi-Tech Park Main Road, HMT Colony, North Kalamassery",
-      "city": "Kalamassery, Kochi",
-      "organizer": "GGJ27 Kerala, in association with SAIK (Society of AVGC-XR Institutions in Kerala) and Kerala Startup Mission",
-      "description": "In-person 48-hour game-development jam for developers, artists, designers, storytellers, and musicians. The event page states free entry, 18+ eligibility, and application-based admission.",
-      "categoryHint": "game development / creative technology / hackathon",
+      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
+      "city": "Kochi",
+      "organizer": "Global Game Jam Kerala organizers",
+      "description": "A 48-hour game-development jam for developers, artists, designers, storytellers and musicians.",
+      "categoryHint": "creative technology / game development",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "registrationUrl": "https://luma.com/rwlm3zi5",
       "sourceKind": "official_event_page",
       "confidence": 0.98
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-12-22"
+    "discoveredAt": "2026-12-23"
   },
   {
     "candidate": {
@@ -941,23 +941,23 @@
   },
   {
     "candidate": {
-      "title": "Techspectations 2027 – The Next Move",
+      "title": "Techspectations 2027",
       "start": "2027-01-29",
       "end": null,
       "startTime": null,
       "endTime": null,
-      "venue": "Le Méridien Kochi",
-      "city": "Kochi, Kerala",
-      "organizer": "Manorama Online / Malayala Manorama",
-      "description": "A technology summit covering artificial intelligence, business growth, investment priorities and new market opportunities, with technology leaders, investors and startup founders.",
-      "categoryHint": "technology/startup summit",
+      "venue": "Le Méridien, Kochi",
+      "city": "Kochi",
+      "organizer": "Manorama Online / Malayala Manorama Group",
+      "description": "Technology summit covering artificial intelligence, business growth, investment and startup opportunities.",
+      "categoryHint": "technology / startups",
       "evidenceUrl": "https://www.onmanorama.com/news/business/2026/12/16/techspectations-2027-tech-summit-kochi-leaders-investors.html",
       "registrationUrl": null,
       "sourceKind": "news_listing",
       "confidence": 0.97
     },
-    "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-21"
+    "reason": "This is already covered by an existing calendar event.",
+    "discoveredAt": "2026-12-23"
   },
   {
     "candidate": {
@@ -1089,35 +1089,35 @@
       "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies (KUFOS), Panangad",
       "city": "Kochi",
       "organizer": "AIC-KUFOS",
-      "description": "Two-day robotics and underwater-systems hackathon for builders and makers. The page lists Maker Village, TinkerHub Foundation, Kerala Startup Mission, Atal Innovation Mission and NITI Aayog as partners.",
-      "categoryHint": "maker / hackathon / robotics",
+      "description": "Two-day robotics and underwater-systems hackathon for builders and makers.",
+      "categoryHint": "technology / maker / hackathon",
       "evidenceUrl": "https://aickufos.com/hackathon",
-      "registrationUrl": "https://aickufos.com/hackathon",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-22"
+    "discoveredAt": "2026-12-23"
   },
   {
     "candidate": {
-      "title": "Future Talks 2027 — Youth Entrepreneurship Summit",
+      "title": "Future Talks 2027",
       "start": "2027-04-10",
       "end": "2027-04-11",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Kochi, Kerala",
+      "startTime": "09:00",
+      "endTime": "19:00",
+      "venue": "Kochi venue; specific venue not publicly stated on the cited page",
       "city": "Kochi",
       "organizer": "Hash Future School",
-      "description": "Two-day entrepreneurship summit for founders aged 7–17, with founder talks, startup pitches, masterclasses, a demo day, panel debates and founder awards.",
-      "categoryHint": "startup / founders / entrepreneurship",
+      "description": "Youth entrepreneurship summit featuring founder talks, startup pitches, a pitch arena and awards.",
+      "categoryHint": "startups / entrepreneurship",
       "evidenceUrl": "https://www.hashfuture.school/future-talks",
-      "registrationUrl": "https://www.hashfuture.school/future-talks",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.93
+      "confidence": 0.92
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-22"
+    "discoveredAt": "2026-12-23"
   },
   {
     "candidate": {
@@ -1138,5 +1138,45 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-22"
+  },
+  {
+    "candidate": {
+      "title": "Blue Tech Hackathon 2027 – Robotics & Underwater Systems",
+      "start": "2027-01-11",
+      "end": "2027-01-12",
+      "startTime": null,
+      "endTime": null,
+      "venue": "KUFOS, Panangad",
+      "city": "Kochi, Kerala",
+      "organizer": "Atal Incubation Centre – KUFOS, in partnership with Kerala Startup Mission",
+      "description": "Hackathon focused on underwater robotics, artificial intelligence, marine sensors and autonomous systems; announced with a ₹1,00,000 prize pool and incubation support.",
+      "categoryHint": "hackathon; robotics; AI; deep tech; maker",
+      "evidenceUrl": "https://in.linkedin.com/in/vineethkaniyotkolarath",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.91
+    },
+    "reason": "Official page could not be fetched: Error: HTTP 999",
+    "discoveredAt": "2026-12-23"
+  },
+  {
+    "candidate": {
+      "title": "ScaleUp Conclave 2027",
+      "start": "2027-04-17",
+      "end": "2027-04-18",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Not stated in the available announcement",
+      "city": "Kochi area, Kerala",
+      "organizer": "ScaleUp Village",
+      "description": "Startup-focused conclave announced for 17–18 April 2027. The available announcement confirms the dates and organizer but does not state a Kochi-area venue.",
+      "categoryHint": "startup; entrepreneurship; conclave",
+      "evidenceUrl": "https://in.linkedin.com/in/rahul-pr-17777a193",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.43
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-23"
   }
 ]
