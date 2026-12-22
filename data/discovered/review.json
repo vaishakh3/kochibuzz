@@ -161,20 +161,20 @@
   },
   {
     "candidate": {
-      "title": "Hack For Tomorrow 2026",
+      "title": "Hack For Tomorrow 2026 — Excel MEC Kochi Hackathon",
       "start": "2027-01-02",
       "end": "2027-01-03",
       "startTime": null,
       "endTime": null,
-      "venue": "Government Model Engineering College, Thrikkakara",
-      "city": "Kochi, Kerala",
+      "venue": "Government Model Engineering College, Thrikkakara, Edappally, Kochi, Kerala",
+      "city": "Kochi",
       "organizer": "Excel MEC / Government Model Engineering College",
-      "description": "24-hour hackathon for participants from across India, focused on solving real-world problems. Official registration is provided through Devfolio.",
-      "categoryHint": "hackathon",
+      "description": "24-hour technology hackathon focused on building solutions to real-world problems, with mentorship and participation from colleges across India.",
+      "categoryHint": "developer; hackathon; startup/innovation",
       "evidenceUrl": "https://hft.excelmec.org/",
-      "registrationUrl": "https://hft.excelmec.org/",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-22"
@@ -426,18 +426,18 @@
       "end": "2027-01-07",
       "startTime": null,
       "endTime": null,
-      "venue": "KINFRA International Exhibition Centre, Infopark Express Way, Kakkanad",
-      "city": "Ernakulam, Kerala",
-      "organizer": "Department of Industries & Commerce, Government of Kerala; supported by the Ministry of Micro, Small & Medium Enterprises, Government of India",
-      "description": "Technology-focused machinery exhibition covering automation, CNC machines, systems, specialised machinery and live machinery demonstrations for MSMEs.",
-      "categoryHint": "technology / manufacturing / startup ecosystem",
+      "venue": "KINFRA International Exhibition Centre, Infopark Express Way, Kakkanad, Ernakulam",
+      "city": "Kakkanad, Ernakulam",
+      "organizer": "Machinery Expo Keralam; supported under the Ministry of Micro, Small & Medium Enterprises Procurement and Marketing Support scheme",
+      "description": "Technology and manufacturing exhibition featuring machine tools, automation, CNC machines, systems, special-purpose machinery, and advanced processing and packaging machinery, including live demonstrations.",
+      "categoryHint": "industrial technology / automation / manufacturing",
       "evidenceUrl": "https://machineryexpokerala.in/",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-18"
+    "discoveredAt": "2026-12-22"
   },
   {
     "candidate": {
@@ -803,21 +803,21 @@
     "candidate": {
       "title": "AI for Builders: Kerala Tech Meetup",
       "start": "2027-03-27",
-      "end": "2027-03-27",
+      "end": null,
       "startTime": "10:00",
       "endTime": "17:00",
-      "venue": "Infopark Phase 2 Auditorium",
-      "city": "Kochi, Kerala",
+      "venue": "Infopark Phase 2 Auditorium, Kochi, Kerala",
+      "city": "Kochi",
       "organizer": "Ventefo",
-      "description": "Public developer and startup event featuring talks on data, evaluation and product development, a hands-on AI build session, and a demo hour. Public ticket registration is listed.",
-      "categoryHint": "developer workshop / startup technology meetup",
+      "description": "Practical meetup for developers, designers and founders covering AI product building, data, evaluation, product development, a hands-on build session and local demos.",
+      "categoryHint": "developer; AI; startup",
       "evidenceUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "registrationUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "sourceKind": "organizer_page",
-      "confidence": 0.96
+      "confidence": 0.97
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-21"
+    "discoveredAt": "2026-12-22"
   },
   {
     "candidate": {
@@ -881,20 +881,20 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam 2027 — Kerala",
+      "title": "Global Game Jam 2027 – Kerala",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
-      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
-      "city": "Kochi",
-      "organizer": "Global Game Jam Kerala, in association with SAIK and Kerala Startup Mission",
-      "description": "A continuous 48-hour in-person game-making jam for developers, artists, designers, storytellers and musicians. Entry is listed as free and open to participants aged 18 and above, subject to selection.",
-      "categoryHint": "creative-tech / game development / maker",
+      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kerala Technology Innovation Zone, Kinfra Hi-Tech Park Main Road, HMT Colony, North Kalamassery",
+      "city": "Kalamassery, Kochi",
+      "organizer": "GGJ27 Kerala, in association with SAIK (Society of AVGC-XR Institutions in Kerala) and Kerala Startup Mission",
+      "description": "In-person 48-hour game-development jam for developers, artists, designers, storytellers, and musicians. The event page states free entry, 18+ eligibility, and application-based admission.",
+      "categoryHint": "game development / creative technology / hackathon",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "registrationUrl": "https://luma.com/rwlm3zi5",
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.98
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
     "discoveredAt": "2026-12-22"
@@ -1117,6 +1117,26 @@
       "confidence": 0.93
     },
     "reason": "This is already covered by an existing calendar event.",
+    "discoveredAt": "2026-12-22"
+  },
+  {
+    "candidate": {
+      "title": "AI for Builders: Kerala Tech Meetup — AI & Agents",
+      "start": "2027-03-27",
+      "end": null,
+      "startTime": "10:00",
+      "endTime": "17:00",
+      "venue": "Infopark Phase 2 Auditorium",
+      "city": "Kochi",
+      "organizer": "Not stated on the available evidence page",
+      "description": "Technology meetup focused on AI and agents. The available listing identifies the date, time, and Infopark Phase 2 venue.",
+      "categoryHint": "artificial intelligence / developer technology",
+      "evidenceUrl": "https://www.kochi.buzz/events",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.72
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-22"
   }
 ]

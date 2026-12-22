@@ -48,6 +48,31 @@
       "firstSeenAt": "2026-08-23"
     },
     {
+      "id": "ksum-tenders-ksum-it-q-bm-26-27-01",
+      "title": "Supply of BenQ 27 inch GW2790TC Monitor",
+      "type": "other",
+      "organization": "Kerala Startup Mission",
+      "summary": "Supply of BenQ 27 inch GW2790TC Monitor BenQ GW2790TC 27\" (68.58cm) IPS 144Hz FHD Eye-Care Monitor |99% sRGB|1500:1 CR|USB-C(20W)| 2Wx2 Speakers|Height, Tilt, Pivott,Swivel| Ultrathin Bezel| HDMI |DP| AMD FreeSync|TÜV 4-Star(White)",
+      "deadlineAt": "2026-12-28",
+      "locationScope": "kerala",
+      "benefit": "Quotation",
+      "applicationUrl": "https://startupmission.kerala.gov.in/storage/tenders/qjyF0ZYRlF4mBU0ZbQLOnxKA1Zu6ehtuZXOfTGkG.pdf",
+      "url": "https://startupmission.kerala.gov.in/storage/tenders/qjyF0ZYRlF4mBU0ZbQLOnxKA1Zu6ehtuZXOfTGkG.pdf",
+      "sourceUrls": [
+        "https://startupmission.kerala.gov.in/api/public/tenders",
+        "https://startupmission.kerala.gov.in/storage/tenders/qjyF0ZYRlF4mBU0ZbQLOnxKA1Zu6ehtuZXOfTGkG.pdf"
+      ],
+      "sourceIds": [
+        "ksum-tenders"
+      ],
+      "tags": [
+        "KSUM",
+        "RFP",
+        "tender"
+      ],
+      "firstSeenAt": "2026-12-22"
+    },
+    {
       "id": "ksum-tenders-ksum-rfp-pr-dma-19-12-2026-01",
       "title": "Request for Proposal (RFP): Selection of Public Relations Agency",
       "type": "other",
