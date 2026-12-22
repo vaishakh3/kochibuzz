@@ -436,60 +436,6 @@
       "firstSeenAt": "2026-08-20"
     },
     {
-      "id": "tinkerhub-events-1zbuu1kos4",
-      "title": "SECURITY TUESDAY",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "startTime": "19:30",
-      "endTime": "21:00",
-      "category": "security",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Credential Attack Resilience: Brute-Force Risk and Practical Defense This session examines online brute-force attacks through a controlled Hydra demonstration, showing how weak credentials are exploited across SSH, FTP, and web authentication endpoints. The focus then shifts to p",
-      "tags": [
-        "TinkerHub",
-        "Talk Session",
-        "Web Development"
-      ],
-      "url": "https://tinkerhub.org/events/1ZBUU1KOS4/security-tuesday",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/1ZBUU1KOS4/security-tuesday"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-22"
-    },
-    {
-      "id": "tinkerhub-events-bsd4ilgzmr",
-      "title": "Media Team Meeting",
-      "start": "2026-12-22",
-      "end": "2026-12-22",
-      "startTime": "20:00",
-      "endTime": "21:30",
-      "category": "webdev",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "Maker Faire Kochi – Media Team Meetup A gathering of the creative minds behind the lens! Join us for the Maker Faire Kochi Media Team meetup — an opportunity to connect with fellow creators, photographers, videographers, designers, and storytellers. We'll get to know each other, ",
-      "tags": [
-        "TinkerHub",
-        "Meetup",
-        "Community Building"
-      ],
-      "url": "https://tinkerhub.org/events/BSD4ILGZMR/media-team-meeting",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/BSD4ILGZMR/media-team-meeting"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-22"
-    },
-    {
       "id": "tinkerhub-events-1rh7babw5b",
       "title": "Kuttymakers Lan Party",
       "start": "2026-12-26",

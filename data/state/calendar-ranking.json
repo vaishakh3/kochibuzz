@@ -1,14 +1,6 @@
 {
   "schemaVersion": 1,
-  "decisions": {
-    "2026-12-22": {
-      "signature": "717d4a2aba572f5d92de51d66fff3b68a18470607109d81a02af5d99472d28f3",
-      "eventId": "tinkerhub-events-1zbuu1kos4",
-      "reason": "A substantive public technology session on credential security, with a practical demonstration and clear relevance to developers and organisations.",
-      "model": "gpt-5.6-luna",
-      "rankedAt": "2026-12-22T09:00:34.481Z"
-    }
-  },
+  "decisions": {},
   "lastUsage": {
     "model": "gpt-5.6-luna",
     "inputTokens": 479,
