@@ -164,20 +164,20 @@
       "title": "Hack For Tomorrow 2026",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": "09:00",
+      "startTime": "10:00",
       "endTime": "10:00",
-      "venue": "Government Model Engineering College, Thrikkakara, Edappally, Kochi, Kerala",
-      "city": "Kochi",
-      "organizer": "Excel MEC / Government Model Engineering College",
-      "description": "24-hour student hackathon with team registration through Devfolio; teams of 2–4 members. Only shortlisted teams attend the on-campus round.",
-      "categoryHint": "college coding hackathon",
+      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
+      "city": "Kochi, Kerala",
+      "organizer": "Excel, Government Model Engineering College Kochi",
+      "description": "24-hour offline hackathon focused on AI and cognition; team registration is available through the organiser’s page.",
+      "categoryHint": "hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-23"
+    "discoveredAt": "2026-12-24"
   },
   {
     "candidate": {
@@ -306,18 +306,18 @@
       "end": "2027-02-06",
       "startTime": "09:00",
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill, North Kalamassery",
+      "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery, Kochi, Kerala 683104",
       "city": "Kochi",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public maker festival with invention exhibits, hands-on workshops and demonstrations in robotics, electronics, 3D printing and related fields.",
-      "categoryHint": "maker / creative technology",
+      "description": "A public maker festival with invention showcases, hands-on workshops and demonstrations involving robotics, electronics, 3D printing, craft and other making disciplines.",
+      "categoryHint": "maker/creative-tech",
       "evidenceUrl": "https://makerfaire.in/",
-      "registrationUrl": null,
+      "registrationUrl": "https://makerfaire.in/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-23"
+    "discoveredAt": "2026-12-24"
   },
   {
     "candidate": {
@@ -566,18 +566,18 @@
       "end": null,
       "startTime": null,
       "endTime": null,
-      "venue": "Le Méridien",
+      "venue": "Le Méridien, Kochi",
       "city": "Kochi, Kerala",
       "organizer": "Malayala Manorama, led by Manorama Digital",
-      "description": "One-day technology summit for business leaders, founders, investors, technology and product leaders, researchers and builders. The official attendance page states that ticket booking is through QuicKerala.",
-      "categoryHint": "technology conference / startup",
+      "description": "One-day technology summit for business leaders, founders, investors, technology and product leaders, researchers and builders. The official attendance page describes pass registration.",
+      "categoryHint": "conference",
       "evidenceUrl": "https://www.techspectations.com/attend.html",
       "registrationUrl": "https://www.techspectations.com/attend.html",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-22"
+    "reason": "Official page could not be fetched: TypeError: fetch failed",
+    "discoveredAt": "2026-12-24"
   },
   {
     "candidate": {
@@ -881,23 +881,23 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam 2027 Kerala",
+      "title": "Global Game Jam 2027 — Kerala",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
       "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
-      "city": "Kochi",
-      "organizer": "Global Game Jam Kerala organizers",
-      "description": "A 48-hour game-development jam for developers, artists, designers, storytellers and musicians.",
-      "categoryHint": "creative technology / game development",
+      "city": "Kochi, Kerala",
+      "organizer": "GGJ27 Kerala site organisers, in association with SAIK and Kerala Startup Mission",
+      "description": "In-person 48-hour game-development jam for developers, artists, designers, storytellers and musicians; public applications are described on the event page.",
+      "categoryHint": "creative-tech",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
-      "registrationUrl": "https://luma.com/rwlm3zi5",
+      "registrationUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.97
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-12-23"
+    "discoveredAt": "2026-12-24"
   },
   {
     "candidate": {
@@ -941,23 +941,23 @@
   },
   {
     "candidate": {
-      "title": "Techspectations 2027",
+      "title": "Techspectations 2027 — The Next Move",
       "start": "2027-01-29",
       "end": null,
       "startTime": null,
       "endTime": null,
       "venue": "Le Méridien, Kochi",
       "city": "Kochi",
-      "organizer": "Manorama Online / Malayala Manorama Group",
-      "description": "Technology summit covering artificial intelligence, business growth, investment and startup opportunities.",
-      "categoryHint": "technology / startups",
+      "organizer": "Manorama Online",
+      "description": "A technology summit covering artificial intelligence, business growth, investment and startup opportunities.",
+      "categoryHint": "technology/startup",
       "evidenceUrl": "https://www.onmanorama.com/news/business/2026/12/16/techspectations-2027-tech-summit-kochi-leaders-investors.html",
       "registrationUrl": null,
       "sourceKind": "news_listing",
-      "confidence": 0.97
+      "confidence": 0.82
     },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-23"
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-24"
   },
   {
     "candidate": {
@@ -966,18 +966,18 @@
       "end": null,
       "startTime": "09:00",
       "endTime": "18:00",
-      "venue": "Not stated on the available event page",
-      "city": "Kochi, Kerala",
+      "venue": "Kochi, Kerala",
+      "city": "Kochi",
       "organizer": "Tribe Events",
-      "description": "A fintech and digital-finance event covering artificial intelligence, blockchain, digital assets, tokenisation and related technologies.",
-      "categoryHint": "fintech / startup",
+      "description": "A technology and finance event for founders, investors, traders, developers, students and financial innovators.",
+      "categoryHint": "startup/technology",
       "evidenceUrl": "https://makemypass.com/event/cc26-finternet?utmsource=x",
-      "registrationUrl": null,
-      "sourceKind": "organizer_page",
-      "confidence": 0.8
+      "registrationUrl": "https://makemypass.com/event/cc26-finternet?utmsource=x",
+      "sourceKind": "official_event_page",
+      "confidence": 0.88
     },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-18"
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-24"
   },
   {
     "candidate": {
@@ -1086,18 +1086,18 @@
       "end": "2027-01-12",
       "startTime": null,
       "endTime": null,
-      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies (KUFOS), Panangad, Kochi",
-      "city": "Kochi",
-      "organizer": "Atal Incubation Centre – KUFOS, with KSUM and partners",
-      "description": "Two-day robotics and underwater-systems hackathon for builders and makers. Applications are stated to be open through 3 January 2027 on the official event page.",
-      "categoryHint": "maker/technology hackathon",
+      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies, Panangad",
+      "city": "Kochi, Kerala",
+      "organizer": "Atal Incubation Centre, KUFOS",
+      "description": "Two-day on-site hackathon on robotics and underwater systems for students, researchers and early-stage founders.",
+      "categoryHint": "hackathon",
       "evidenceUrl": "https://aickufos.com/hackathon",
       "registrationUrl": "https://aickufos.com/hackathon",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-23"
+    "discoveredAt": "2026-12-24"
   },
   {
     "candidate": {
