@@ -161,23 +161,23 @@
   },
   {
     "candidate": {
-      "title": "Hack For Tomorrow 2026 — Excel MEC Kochi Hackathon",
+      "title": "Hack For Tomorrow 2026",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": null,
-      "endTime": null,
+      "startTime": "09:00",
+      "endTime": "10:00",
       "venue": "Government Model Engineering College, Thrikkakara, Edappally, Kochi, Kerala",
       "city": "Kochi",
       "organizer": "Excel MEC / Government Model Engineering College",
-      "description": "24-hour technology hackathon focused on building solutions to real-world problems, with mentorship and participation from colleges across India.",
-      "categoryHint": "developer; hackathon; startup/innovation",
+      "description": "24-hour student hackathon with team registration through Devfolio; teams of 2–4 members. Only shortlisted teams attend the on-campus round.",
+      "categoryHint": "college coding hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
-      "registrationUrl": null,
+      "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-22"
+    "discoveredAt": "2026-12-23"
   },
   {
     "candidate": {
@@ -803,21 +803,21 @@
     "candidate": {
       "title": "AI for Builders: Kerala Tech Meetup",
       "start": "2027-03-27",
-      "end": null,
+      "end": "2027-03-27",
       "startTime": "10:00",
       "endTime": "17:00",
       "venue": "Infopark Phase 2 Auditorium, Kochi, Kerala",
       "city": "Kochi",
       "organizer": "Ventefo",
-      "description": "Practical meetup for developers, designers and founders covering AI product building, data, evaluation, product development, a hands-on build session and local demos.",
-      "categoryHint": "developer; AI; startup",
+      "description": "Public developer-focused meetup with talks on AI product building, a hands-on build session and a demo hour. Ticket booking is available; student and builder passes are listed.",
+      "categoryHint": "developer workshop/technology meetup",
       "evidenceUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "registrationUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "sourceKind": "organizer_page",
-      "confidence": 0.97
+      "confidence": 0.98
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-22"
+    "discoveredAt": "2026-12-23"
   },
   {
     "candidate": {
@@ -1086,15 +1086,15 @@
       "end": "2027-01-12",
       "startTime": null,
       "endTime": null,
-      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies (KUFOS), Panangad",
+      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies (KUFOS), Panangad, Kochi",
       "city": "Kochi",
-      "organizer": "AIC-KUFOS",
-      "description": "Two-day robotics and underwater-systems hackathon for builders and makers.",
-      "categoryHint": "technology / maker / hackathon",
+      "organizer": "Atal Incubation Centre – KUFOS, with KSUM and partners",
+      "description": "Two-day robotics and underwater-systems hackathon for builders and makers. Applications are stated to be open through 3 January 2027 on the official event page.",
+      "categoryHint": "maker/technology hackathon",
       "evidenceUrl": "https://aickufos.com/hackathon",
-      "registrationUrl": null,
+      "registrationUrl": "https://aickufos.com/hackathon",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-23"
@@ -1175,6 +1175,26 @@
       "registrationUrl": null,
       "sourceKind": "social_post",
       "confidence": 0.43
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-23"
+  },
+  {
+    "candidate": {
+      "title": "AI Wednesday",
+      "start": "2027-03-26",
+      "end": null,
+      "startTime": "12:30",
+      "endTime": null,
+      "venue": "TinkerSpace, 21/258, Cusat P.O., Punnekkattumoola, Seaport–Airport Road, Vidya Nagar Colony, Thrikkakara, Kalamassery",
+      "city": "Kochi, Kerala",
+      "organizer": "TinkerHub",
+      "description": "Scheduled AI community session at TinkerSpace.",
+      "categoryHint": "AI",
+      "evidenceUrl": "https://tinkerhub.org/study-jam/8QXHUREDX7/ai-wednesday",
+      "registrationUrl": null,
+      "sourceKind": "official_event_page",
+      "confidence": 0.83
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-23"
