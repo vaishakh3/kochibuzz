@@ -548,21 +548,21 @@
     "firstSeenAt": "2026-11-19"
   },
   {
-    "id": "web-ai-for-builders-kerala-tech-meetup-4615cc5bac",
-    "title": "AI for Builders: Kerala Tech Meetup",
-    "start": "2027-03-27",
-    "end": "2027-03-27",
-    "startTime": "10:00",
-    "endTime": "17:00",
-    "category": "ai",
-    "venue": "Infopark Phase 2 Auditorium",
+    "id": "web-maker-faire-kochi-2027-feffe56107",
+    "title": "Maker Faire Kochi 2027",
+    "start": "2027-02-05",
+    "end": "2027-02-06",
+    "startTime": "09:00",
+    "endTime": "18:00",
+    "category": "webdev",
+    "venue": "The Grounds @ Chakola Mill",
     "city": "Kochi",
-    "organizer": "Ventefo",
-    "blurb": "Sat 27 Mar, 10:00 AM · Infopark Phase 2 Auditorium, Kochi · From ₹249. A practical day on building products with AI, for developers, designers and founders in Kerala. Talks from engineers shipping AI features in Kochi and Trivandr…",
+    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
+    "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
     "tags": [],
-    "url": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
+    "url": "https://makerfaire.in/",
     "sourceUrls": [
-      "https://ventefo.com/e/pilot-kerala-ai-builders-meetup"
+      "https://makerfaire.in/"
     ],
     "sourceIds": [
       "openai-web-discovery"

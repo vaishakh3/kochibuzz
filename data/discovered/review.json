@@ -421,23 +421,23 @@
   },
   {
     "candidate": {
-      "title": "Machinery Expo Keralam 2027",
+      "title": "Machinery Expo Keralam 2027 — Invest in Innovations",
       "start": "2027-01-04",
       "end": "2027-01-07",
       "startTime": null,
       "endTime": null,
-      "venue": "KINFRA International Exhibition Centre, Infopark Express Way, Kakkanad, Ernakulam",
-      "city": "Kakkanad, Ernakulam",
-      "organizer": "Machinery Expo Keralam; supported under the Ministry of Micro, Small & Medium Enterprises Procurement and Marketing Support scheme",
-      "description": "Technology and manufacturing exhibition featuring machine tools, automation, CNC machines, systems, special-purpose machinery, and advanced processing and packaging machinery, including live demonstrations.",
-      "categoryHint": "industrial technology / automation / manufacturing",
+      "venue": "KINFRA International Exhibition Centre, Infopark Express Way, Kakkanad",
+      "city": "Ernakulam, Kerala",
+      "organizer": "Department of Industries & Commerce, Government of Kerala; supported by Ministry of Micro, Small & Medium Enterprises, Government of India",
+      "description": "Technology and manufacturing exhibition featuring machine tools, automation technologies, CNC machines, systems, advanced processing and packaging machinery, robotics and live machinery demonstrations.",
+      "categoryHint": "technology / manufacturing / robotics / startup-business",
       "evidenceUrl": "https://machineryexpokerala.in/",
-      "registrationUrl": null,
+      "registrationUrl": "https://machineryexpokerala.in/",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-22"
+    "discoveredAt": "2026-12-24"
   },
   {
     "candidate": {
@@ -563,14 +563,14 @@
     "candidate": {
       "title": "Techspectations 2027",
       "start": "2027-01-29",
-      "end": null,
+      "end": "2027-01-29",
       "startTime": null,
       "endTime": null,
-      "venue": "Le Méridien, Kochi",
+      "venue": "Le Méridien",
       "city": "Kochi, Kerala",
       "organizer": "Malayala Manorama, led by Manorama Digital",
-      "description": "One-day technology summit for business leaders, founders, investors, technology and product leaders, researchers and builders. The official attendance page describes pass registration.",
-      "categoryHint": "conference",
+      "description": "One-day technology and business summit for founders, investors, technology leaders, professionals and builders.",
+      "categoryHint": "technology / startup",
       "evidenceUrl": "https://www.techspectations.com/attend.html",
       "registrationUrl": "https://www.techspectations.com/attend.html",
       "sourceKind": "official_event_page",
@@ -806,18 +806,18 @@
       "end": "2027-03-27",
       "startTime": "10:00",
       "endTime": "17:00",
-      "venue": "Infopark Phase 2 Auditorium, Kochi, Kerala",
-      "city": "Kochi",
+      "venue": "Infopark Phase 2 Auditorium",
+      "city": "Kochi, Kerala",
       "organizer": "Ventefo",
-      "description": "Public developer-focused meetup with talks on AI product building, a hands-on build session and a demo hour. Ticket booking is available; student and builder passes are listed.",
-      "categoryHint": "developer workshop/technology meetup",
+      "description": "Practical technology meetup focused on building products with AI, including talks, a hands-on build session and demos by local teams.",
+      "categoryHint": "artificial intelligence / startup / developer meetup",
       "evidenceUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "registrationUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "sourceKind": "organizer_page",
-      "confidence": 0.98
+      "confidence": 0.93
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-23"
+    "discoveredAt": "2026-12-24"
   },
   {
     "candidate": {
@@ -881,20 +881,20 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam 2027 — Kerala",
+      "title": "Global Game Jam 2027 Kerala",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
-      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
-      "city": "Kochi, Kerala",
-      "organizer": "GGJ27 Kerala site organisers, in association with SAIK and Kerala Startup Mission",
-      "description": "In-person 48-hour game-development jam for developers, artists, designers, storytellers and musicians; public applications are described on the event page.",
-      "categoryHint": "creative-tech",
+      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kerala Technology Innovation Zone, Kinfra Hi-Tech Park Main Road, North Kalamassery",
+      "city": "Kalamassery, Kochi, Kerala",
+      "organizer": "Global Game Jam 2027 Kerala site organizers; in association with SAIK and Kerala Startup Mission",
+      "description": "Public, in-person 48-hour game-development jam for developers, artists, designers, storytellers and musicians.",
+      "categoryHint": "creative technology / game development / hackathon",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "registrationUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "sourceKind": "official_event_page",
-      "confidence": 0.97
+      "confidence": 0.98
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
     "discoveredAt": "2026-12-24"
@@ -1198,5 +1198,25 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-23"
+  },
+  {
+    "candidate": {
+      "title": "Blue Tech Hackathon 2027 – Robotics & Underwater Systems",
+      "start": "2027-01-11",
+      "end": "2027-01-12",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies (KUFOS), Panangad",
+      "city": "Kochi, Kerala",
+      "organizer": "Atal Incubation Centre, KUFOS (AIC KUFOS)",
+      "description": "Two-day, on-site build hackathon focused on marine robotics and underwater systems, including ocean sensing and marine AI.",
+      "categoryHint": "maker / startup / hackathon",
+      "evidenceUrl": "https://aickufos.com/hackathon/faq",
+      "registrationUrl": "https://aickufos.com/hackathon",
+      "sourceKind": "official_event_page",
+      "confidence": 0.98
+    },
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-24"
   }
 ]
