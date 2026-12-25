@@ -306,18 +306,18 @@
       "end": "2027-02-06",
       "startTime": "09:00",
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery, Kochi, Kerala 683104",
+      "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery",
       "city": "Kochi",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "A public maker festival with invention showcases, hands-on workshops and demonstrations involving robotics, electronics, 3D printing, craft and other making disciplines.",
+      "description": "Public maker festival featuring robotics, electronics, 3D printing, craft, workshops, exhibits and live demonstrations.",
       "categoryHint": "maker/creative-tech",
       "evidenceUrl": "https://makerfaire.in/",
-      "registrationUrl": "https://makerfaire.in/",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-24"
+    "discoveredAt": "2026-12-25"
   },
   {
     "candidate": {
@@ -881,23 +881,23 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam 2027 Kerala",
+      "title": "Global Game Jam 2027 – Kerala",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
-      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kerala Technology Innovation Zone, Kinfra Hi-Tech Park Main Road, North Kalamassery",
-      "city": "Kalamassery, Kochi, Kerala",
-      "organizer": "Global Game Jam 2027 Kerala site organizers; in association with SAIK and Kerala Startup Mission",
-      "description": "Public, in-person 48-hour game-development jam for developers, artists, designers, storytellers and musicians.",
-      "categoryHint": "creative technology / game development / hackathon",
+      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
+      "city": "Kochi",
+      "organizer": "Global Game Jam Kerala, in association with SAIK and Kerala Startup Mission",
+      "description": "A 48-hour game-development jam for developers, artists, designers, storytellers and musicians.",
+      "categoryHint": "creative-tech/game development",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
-      "registrationUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-12-24"
+    "discoveredAt": "2026-12-25"
   },
   {
     "candidate": {
@@ -941,23 +941,23 @@
   },
   {
     "candidate": {
-      "title": "Techspectations 2027 — The Next Move",
+      "title": "Techspectations 2027 – The Next Move",
       "start": "2027-01-29",
       "end": null,
       "startTime": null,
       "endTime": null,
       "venue": "Le Méridien, Kochi",
       "city": "Kochi",
-      "organizer": "Manorama Online",
-      "description": "A technology summit covering artificial intelligence, business growth, investment and startup opportunities.",
-      "categoryHint": "technology/startup",
+      "organizer": "Manorama Online / Malayala Manorama",
+      "description": "Technology summit focused on artificial intelligence, entrepreneurship, investment and the digital economy, with technology leaders, investors and startup founders.",
+      "categoryHint": "technology/startups",
       "evidenceUrl": "https://www.onmanorama.com/news/business/2026/12/16/techspectations-2027-tech-summit-kochi-leaders-investors.html",
       "registrationUrl": null,
       "sourceKind": "news_listing",
-      "confidence": 0.82
+      "confidence": 0.99
     },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-24"
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-25"
   },
   {
     "candidate": {
@@ -1218,5 +1218,105 @@
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-24"
+  },
+  {
+    "candidate": {
+      "title": "Blue Tech Hackathon 2027 – Robotics & Underwater Systems",
+      "start": "2027-01-11",
+      "end": "2027-01-12",
+      "startTime": null,
+      "endTime": null,
+      "venue": "KUFOS, Panangad",
+      "city": "Kochi, Kerala",
+      "organizer": "Atal Incubation Centre – KUFOS, in partnership with Kerala Startup Mission",
+      "description": "Hackathon covering underwater robotics, artificial intelligence, marine sensors and autonomous systems. The announcement states a ₹1,00,000 cash-prize pool and incubation support.",
+      "categoryHint": "hackathon; robotics; AI; marine technology; deep tech",
+      "evidenceUrl": "https://in.linkedin.com/in/krishnasree-r-s-sree22",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.93
+    },
+    "reason": "Official page could not be fetched: Error: HTTP 999",
+    "discoveredAt": "2026-12-25"
+  },
+  {
+    "candidate": {
+      "title": "CC26: The Finternet Edition",
+      "start": "2027-01-18",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "Venue not specified in the public announcement",
+      "city": "Kochi, Kerala",
+      "organizer": "Tribe Events and Tribe Academy",
+      "description": "Technology and finance event covering fintech, AI, blockchain, trading and the future of money.",
+      "categoryHint": "fintech; AI; blockchain; startup ecosystem",
+      "evidenceUrl": "https://in.linkedin.com/in/mirzadmakhdoom",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.82
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-25"
+  },
+  {
+    "candidate": {
+      "title": "PACC 2027 – Project Heads, Architects & Consultants Conclave",
+      "start": "2027-02-25",
+      "end": "2027-02-28",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Grand Hyatt Kochi Bolgatty",
+      "city": "Kochi, Kerala",
+      "organizer": "Fire and Security Association of India (FSAI)",
+      "description": "Conclave focused on fire safety, life safety, building infrastructure, innovation, regulations and sustainability.",
+      "categoryHint": "building technology; infrastructure; safety technology",
+      "evidenceUrl": "https://www.linkedin.com/posts/fsai_pacc2027-fsai-firesafetyindia-activity-7461634119240699905-9agR",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.95
+    },
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-25"
+  },
+  {
+    "candidate": {
+      "title": "WMAIIC FEST 2027",
+      "start": "2027-01-07",
+      "end": "2027-01-08",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Christ College of Engineering",
+      "city": "Irinjalakuda",
+      "organizer": "White Matrix AI Innovation Centre (WMAIIC), an initiative of White Matrix Software Solutions",
+      "description": "Two-day technology and innovation festival covering artificial intelligence, gaming, entrepreneurship and innovation. Irinjalakuda is outside greater Kochi, so this is excluded from the Kochi-area results.",
+      "categoryHint": "technology/innovation",
+      "evidenceUrl": "https://awheccgtpcell.blogspot.com/2026/12/wmaiic-fest-2027-invitation-for-student.html",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.99
+    },
+    "reason": "The venue is not verifiably in greater Kochi.",
+    "discoveredAt": "2026-12-25"
+  },
+  {
+    "candidate": {
+      "title": "Dhanam Healthcare Summit, Expo & Award Nite 2027",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Le Méridien, Kochi",
+      "city": "Kochi",
+      "organizer": "Dhanam Business Media, in association with IMA Cochin",
+      "description": "Healthcare business summit covering emerging technologies, healthcare entrepreneurship, investment and innovation. Included because the announcement explicitly identifies technology innovators and AI startups as participants.",
+      "categoryHint": "health-tech/startups",
+      "evidenceUrl": "https://english.dhanamonline.com/business-kerala/from-hospital-chains-to-ai-startups-dhanam-healthcare-summit-in-kochi-on-jan-30-31-9004303",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.98
+    },
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-25"
   }
 ]
