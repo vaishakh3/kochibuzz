@@ -161,23 +161,23 @@
   },
   {
     "candidate": {
-      "title": "Hack For Tomorrow 2026",
+      "title": "Hack For Tomorrow 2026 — Excel MEC Kochi Hackathon",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": "10:00",
-      "endTime": "10:00",
+      "startTime": null,
+      "endTime": null,
       "venue": "Government Model Engineering College, Thrikkakara, Edappally",
       "city": "Kochi, Kerala",
-      "organizer": "Excel, Government Model Engineering College Kochi",
-      "description": "24-hour offline hackathon focused on AI and cognition; team registration is available through the organiser’s page.",
-      "categoryHint": "hackathon",
+      "organizer": "Government Model Engineering College, Kochi — Excel 2026",
+      "description": "Public 24-hour student hackathon involving coding, technical problem-solving, mentorship and project demos. The event page states that teams of 2–4 can register through Devfolio.",
+      "categoryHint": "college coding hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-24"
+    "discoveredAt": "2026-12-26"
   },
   {
     "candidate": {
@@ -881,23 +881,23 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam 2027 – Kerala",
+      "title": "Global Game Jam Kochi 2027",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
       "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
-      "city": "Kochi",
-      "organizer": "Global Game Jam Kerala, in association with SAIK and Kerala Startup Mission",
-      "description": "A 48-hour game-development jam for developers, artists, designers, storytellers and musicians.",
-      "categoryHint": "creative-tech/game development",
+      "city": "Kochi, Kerala",
+      "organizer": "Global Game Jam Kerala organizers",
+      "description": "Public 48-hour game-development jam for developers, artists, designers, storytellers, musicians and producers. The official page states that applications are submitted through the linked registration listing.",
+      "categoryHint": "creative-tech developer jam",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
-      "registrationUrl": null,
+      "registrationUrl": "https://luma.com/rwlm3zi5",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-12-25"
+    "discoveredAt": "2026-12-26"
   },
   {
     "candidate": {
@@ -1086,18 +1086,18 @@
       "end": "2027-01-12",
       "startTime": null,
       "endTime": null,
-      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies, Panangad",
-      "city": "Kochi, Kerala",
-      "organizer": "Atal Incubation Centre, KUFOS",
-      "description": "Two-day on-site hackathon on robotics and underwater systems for students, researchers and early-stage founders.",
-      "categoryHint": "hackathon",
+      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies (KUFOS), Panangad",
+      "city": "Kochi",
+      "organizer": "Atal Incubation Centre, KUFOS (AIC-KUFOS)",
+      "description": "On-site build hackathon focused on marine robotics, underwater systems, ocean sensing, marine AI, autonomous boats and embedded systems.",
+      "categoryHint": "AI; maker; robotics; startup; product",
       "evidenceUrl": "https://aickufos.com/hackathon",
-      "registrationUrl": "https://aickufos.com/hackathon",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-24"
+    "discoveredAt": "2026-12-26"
   },
   {
     "candidate": {
@@ -1201,23 +1201,23 @@
   },
   {
     "candidate": {
-      "title": "Blue Tech Hackathon 2027 – Robotics & Underwater Systems",
+      "title": "Blue Tech Hackathon 2027",
       "start": "2027-01-11",
       "end": "2027-01-12",
       "startTime": null,
       "endTime": null,
-      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies (KUFOS), Panangad",
+      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies, Panangad",
       "city": "Kochi, Kerala",
-      "organizer": "Atal Incubation Centre, KUFOS (AIC KUFOS)",
-      "description": "Two-day, on-site build hackathon focused on marine robotics and underwater systems, including ocean sensing and marine AI.",
-      "categoryHint": "maker / startup / hackathon",
+      "organizer": "Atal Incubation Centre, KUFOS",
+      "description": "Two-day, on-site hackathon for students, researchers and early-stage founders working on marine robotics, ocean sensing and marine AI. The official FAQ identifies the organizer, dates, venue and eligibility.",
+      "categoryHint": "college/student technology hackathon",
       "evidenceUrl": "https://aickufos.com/hackathon/faq",
       "registrationUrl": "https://aickufos.com/hackathon",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-24"
+    "discoveredAt": "2026-12-26"
   },
   {
     "candidate": {
@@ -1318,5 +1318,25 @@
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-25"
+  },
+  {
+    "candidate": {
+      "title": "Grok Bot x Cursor Hackathon Kochi",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "startTime": "11:00",
+      "endTime": "15:00",
+      "venue": "Muthoot Institute of Technology & Science, Varikoli, Kochi",
+      "city": "Kochi, Kerala",
+      "organizer": "SpaceXSI for Kochi, India",
+      "description": "Public, in-person AI builder hackathon with a same-day build-and-demo format. Registration is described as available through the event listing.",
+      "categoryHint": "developer hackathon",
+      "evidenceUrl": "https://www.joinastartup.online/blog/grok-bot-x-cursor-hackathon-kochi-date-venue-agenda-and-how-to-register",
+      "registrationUrl": "https://luma.com/spacexsi-kochi1",
+      "sourceKind": "news_listing",
+      "confidence": 0.78
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-26"
   }
 ]

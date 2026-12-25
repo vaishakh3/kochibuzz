@@ -193,32 +193,6 @@
     "firstSeenAt": "2026-12-03"
   },
   {
-    "id": "infopark-95-27172",
-    "title": "Senior Android Developer",
-    "company": "Aabasoft Technologies India Private Limited",
-    "postedAt": "2026-12-03",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "engineering",
-    "detailUrl": "https://infopark.in/company-jobs/details/95/27172",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-03"
-  },
-  {
-    "id": "infopark-95-27174",
-    "title": "Accounts Assistant",
-    "company": "Aabasoft Technologies India Private Limited",
-    "postedAt": "2026-12-03",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/95/27174",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-03"
-  },
-  {
     "id": "infopark-160-27142",
     "title": "Admin And Sales Coordinator",
     "company": "Technowave ID Systems PVT.LTD",
@@ -240,19 +214,6 @@
     "location": "Infopark, Kochi",
     "category": "design",
     "detailUrl": "https://infopark.in/company-jobs/details/423/27143",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-02"
-  },
-  {
-    "id": "infopark-49-27119",
-    "title": "Senior Test Engineer (Test Automation & AI-Enabled Testing) - 4+ Years",
-    "company": "Thinkpalm Technologies Pvt.Ltd",
-    "postedAt": "2026-12-02",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "ai-data",
-    "detailUrl": "https://infopark.in/company-jobs/details/49/27119",
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-12-02"
@@ -687,32 +648,6 @@
     "firstSeenAt": "2026-11-25"
   },
   {
-    "id": "infopark-378-27017",
-    "title": "SAP Solution Manager (SolMan) & Onapsis Technical Lead",
-    "company": "Simelabs - An Astek Company",
-    "postedAt": "2026-11-25",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/378/27017",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-25"
-  },
-  {
-    "id": "infopark-378-27018",
-    "title": "Senior SAP Cloud ALM",
-    "company": "Simelabs - An Astek Company",
-    "postedAt": "2026-11-25",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "devops-cloud",
-    "detailUrl": "https://infopark.in/company-jobs/details/378/27018",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-25"
-  },
-  {
     "id": "dodge-workable-da72cd9e2d",
     "title": "Senior QA Engineer",
     "company": "Dodge Construction Network",
@@ -777,58 +712,6 @@
     "firstSeenAt": "2026-11-23"
   },
   {
-    "id": "infopark-492-26962",
-    "title": "Payroll Associate - HCM",
-    "company": "Vistas Global Intellect Private Limited",
-    "postedAt": "2026-11-23",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/492/26962",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-23"
-  },
-  {
-    "id": "infopark-492-26963",
-    "title": "Technical Consultant - Adrenaline HCM Implementation",
-    "company": "Vistas Global Intellect Private Limited",
-    "postedAt": "2026-11-23",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/492/26963",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-23"
-  },
-  {
-    "id": "infopark-492-26964",
-    "title": "Integration Consultant - Adrenaline HCM Implementation",
-    "company": "Vistas Global Intellect Private Limited",
-    "postedAt": "2026-11-23",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/492/26964",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-23"
-  },
-  {
-    "id": "infopark-492-26965",
-    "title": "HR Associate - Operations",
-    "company": "Vistas Global Intellect Private Limited",
-    "postedAt": "2026-11-23",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/492/26965",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-23"
-  },
-  {
     "id": "infopark-390-26938",
     "title": "Business Development Executive ( Domestic IT sales)",
     "company": "Orestes Technologies Pvt Ltd",
@@ -853,19 +736,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-11-21"
-  },
-  {
-    "id": "infopark-79-26935",
-    "title": "UI/UX Artist",
-    "company": "RUBY SEVEN STUDIOS",
-    "postedAt": "2026-11-20",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "design",
-    "detailUrl": "https://infopark.in/company-jobs/details/79/26935",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-20"
   },
   {
     "id": "infopark-266-26914",
@@ -1239,19 +1109,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-11-19"
-  },
-  {
-    "id": "infopark-79-26606",
-    "title": "Technical Artist",
-    "company": "RUBY SEVEN STUDIOS",
-    "postedAt": "2026-11-04",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/79/26606",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-04"
   },
   {
     "id": "infopark-132-26558",
@@ -1833,19 +1690,6 @@
     "firstSeenAt": "2026-09-01"
   },
   {
-    "id": "infopark-49-25229",
-    "title": "Presales Lead - 6+ Years",
-    "company": "Thinkpalm Technologies Pvt.Ltd",
-    "postedAt": "2026-08-31",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/49/25229",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-02"
-  },
-  {
     "id": "paytm-payments-ernakulam-lever-7b145064-ab54-46ae-aac9-3dcf9f5c28ee",
     "title": "KAM - Associate - QR - Ernakulam",
     "company": "Paytm Payments",
@@ -1892,19 +1736,6 @@
     "sourceUrl": "https://apply.workable.com/dodge-construction-network/jobs.md",
     "sourceId": "dodge-workable",
     "firstSeenAt": "2026-08-23"
-  },
-  {
-    "id": "infopark-95-25017",
-    "title": "Business Analyst",
-    "company": "Aabasoft Technologies India Private Limited",
-    "postedAt": "2026-08-07",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "product",
-    "detailUrl": "https://infopark.in/company-jobs/details/95/25017",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-02"
   },
   {
     "id": "infopark-95-24925",
@@ -2911,19 +2742,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-10-08"
-  },
-  {
-    "id": "infopark-95-16677",
-    "title": "Lead Generation-Inside Sales",
-    "company": "Aabasoft Technologies India Private Limited",
-    "postedAt": "2024-08-29",
-    "deadlineAt": "2026-12-25",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/95/16677",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-02"
   },
   {
     "id": "infopark-194-16433",
