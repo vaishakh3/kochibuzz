@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-25T19:54:50.863Z",
-  "queryCursor": 0,
+  "lastRunAt": "2026-12-26T13:15:51.353Z",
+  "queryCursor": 2,
   "seenUrls": {
     "https://ethkochi.devfolio.co/": "2026-08-31",
     "https://hackp.kerala.gov.in/schedule": "2026-10-05",
@@ -210,7 +210,7 @@
     "https://techspectations.com/": "2026-12-17",
     "https://meetup.com/global-ai-kochi/events/317654202": "2026-12-02",
     "https://pr.linkedin.com/company/kerala-startup-mission": "2026-12-03",
-    "https://techspectations.com/attend.html": "2026-12-24",
+    "https://techspectations.com/attend.html": "2026-12-26",
     "https://techsnap.in/events/start-it-up-edition-iil-4c5049f1": "2026-12-06",
     "https://meetup.com/kmug-meetup/events/317654502": "2026-12-06",
     "https://luma.com/dz50bvgp": "2026-12-06",
@@ -253,12 +253,14 @@
     "https://linkedin.com/posts/fsai_pacc2027-fsai-firesafetyindia-activity-7461634119240699905-9agR": "2026-12-25",
     "https://awheccgtpcell.blogspot.com/2026/12/wmaiic-fest-2027-invitation-for-student.html": "2026-12-25",
     "https://english.dhanamonline.com/business-kerala/from-hospital-chains-to-ai-startups-dhanam-healthcare-summit-in-kochi-on-jan-30-31-9004303": "2026-12-25",
-    "https://joinastartup.online/blog/grok-bot-x-cursor-hackathon-kochi-date-venue-agenda-and-how-to-register": "2026-12-26"
+    "https://joinastartup.online/blog/grok-bot-x-cursor-hackathon-kochi-date-venue-agenda-and-how-to-register": "2026-12-26",
+    "https://indiahackathons.com/events/grok-bot-x-grok-build-hackathon-kochi": "2026-12-26",
+    "https://techspectations.com/index.html": "2026-12-26"
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
     "searchCalls": 4,
-    "inputTokens": 28961,
-    "outputTokens": 1692
+    "inputTokens": 28874,
+    "outputTokens": 2033
   }
 }
