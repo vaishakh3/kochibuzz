@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-26T13:15:51.353Z",
-  "queryCursor": 2,
+  "lastRunAt": "2026-12-27T01:35:49.704Z",
+  "queryCursor": 4,
   "seenUrls": {
     "https://ethkochi.devfolio.co/": "2026-08-31",
     "https://hackp.kerala.gov.in/schedule": "2026-10-05",
@@ -171,7 +171,7 @@
     "https://aisc.theides.org/2026/index_files/AISC2026.pdf": "2026-11-05",
     "https://luma.com/opt4pve5": "2026-11-24",
     "https://communityday.awsugkochi.in/": "2026-11-21",
-    "https://makerfaire.in/": "2026-12-26",
+    "https://makerfaire.in/": "2026-12-27",
     "https://luma.com/n8n-kochi": "2026-11-22",
     "https://gdg.community.dev/events/details/google-gdg-cochin-presents-devfest-kochi-26": "2026-12-04",
     "https://kochi2go.in/event/ai-meetup-and-networking-20261212-144c5d": "2026-11-30",
@@ -189,7 +189,7 @@
     "https://communityday.awsugkochi.in/faq": "2026-11-29",
     "https://codeavour.org/event/kochi-regionals-2": "2026-12-18",
     "https://techxcognicraft.vercel.app/": "2026-12-07",
-    "https://machineryexpokerala.in/": "2026-12-24",
+    "https://machineryexpokerala.in/": "2026-12-27",
     "https://in.linkedin.com/company/techkeralam": "2026-12-16",
     "https://ae.linkedin.com/in/moan-abraham-11404934": "2026-11-25",
     "https://devfestkochi.in/": "2026-11-30",
@@ -210,7 +210,7 @@
     "https://techspectations.com/": "2026-12-17",
     "https://meetup.com/global-ai-kochi/events/317654202": "2026-12-02",
     "https://pr.linkedin.com/company/kerala-startup-mission": "2026-12-03",
-    "https://techspectations.com/attend.html": "2026-12-26",
+    "https://techspectations.com/attend.html": "2026-12-27",
     "https://techsnap.in/events/start-it-up-edition-iil-4c5049f1": "2026-12-06",
     "https://meetup.com/kmug-meetup/events/317654502": "2026-12-06",
     "https://luma.com/dz50bvgp": "2026-12-06",
@@ -223,7 +223,7 @@
     "https://shcollege.ac.in/event/communicating-futures-2027-international-media-symposium": "2026-12-11",
     "https://eventnews.in/events/techspectations-2027": "2026-12-17",
     "https://techsnap.in/hackathons/grok-bot-x-grok-build-hackathon-kochi-bc3376f4": "2026-12-11",
-    "https://ventefo.com/e/pilot-kerala-ai-builders-meetup": "2026-12-26",
+    "https://ventefo.com/e/pilot-kerala-ai-builders-meetup": "2026-12-27",
     "https://meetup.com/ms-ignite-localhost/events/317653644": "2026-12-13",
     "https://worldconferencealerts.com/conference/cochin/edge-computing-cloud-security-and-data-innovation-1431695": "2026-12-13",
     "https://meetup.com/find/in--kochi/technology": "2026-12-13",
@@ -232,7 +232,7 @@
     "https://mybzz.com/business-events/in/india/kochi": "2026-12-14",
     "https://dhanamhealthcaresummit.com/": "2026-12-15",
     "https://meetup.com/find/in--kochi/networking": "2026-12-18",
-    "https://globalgamejam.org/jam-sites/2027/ggj27-kerala": "2026-12-26",
+    "https://globalgamejam.org/jam-sites/2027/ggj27-kerala": "2026-12-27",
     "https://arinjo.in/categories/hackathon": "2026-12-17",
     "https://findevents.here/events/grok-bot-x-grok-build-hackathon-kochi-2027": "2026-12-17",
     "https://onmanorama.com/news/business/2026/12/16/techspectations-2027-tech-summit-kochi-leaders-investors.html": "2026-12-25",
@@ -242,7 +242,7 @@
     "https://beachhack.in/": "2026-12-19",
     "https://worldconferencealerts.com/conference/cochin/artificial-intelligence-data-science-quantum-computing-1432475": "2026-12-21",
     "https://allconferencealert.com/conference/integrated-solutions-for-deep-learning-neural-networks-cybersecurity-and-digital-forensics-kochi-india-apr-2027-3216453": "2026-12-21",
-    "https://aickufos.com/hackathon": "2026-12-26",
+    "https://aickufos.com/hackathon": "2026-12-27",
     "https://kochi.buzz/events": "2026-12-22",
     "https://in.linkedin.com/in/vineethkaniyotkolarath": "2026-12-23",
     "https://in.linkedin.com/in/rahul-pr-17777a193": "2026-12-23",
@@ -260,7 +260,7 @@
   "lastUsage": {
     "model": "gpt-5.6-luna",
     "searchCalls": 4,
-    "inputTokens": 28874,
-    "outputTokens": 2033
+    "inputTokens": 28996,
+    "outputTokens": 1814
   }
 }
