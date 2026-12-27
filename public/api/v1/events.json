@@ -436,33 +436,6 @@
       "firstSeenAt": "2026-08-20"
     },
     {
-      "id": "tinkerhub-events-1rh7babw5b",
-      "title": "Kuttymakers Lan Party",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "startTime": "10:00",
-      "endTime": "14:00",
-      "category": "ai",
-      "venue": "TinkerSpace, Kalamassery",
-      "city": "Kochi",
-      "organizer": "TinkerHub Foundation",
-      "blurb": "A meetup for the kuttymakers community where everyone learns a technical topic in depth like machine learning, cryptography etc. Filled with workshops and fun games, everyone leaves with new knowledge and a fun time.",
-      "tags": [
-        "TinkerHub",
-        "Learning Program",
-        "AI/ML"
-      ],
-      "url": "https://tinkerhub.org/events/1RH7BABW5B/kuttymakers-lan-party",
-      "sourceUrls": [
-        "https://app-api.tinkerhub.org/v1/public/event/all",
-        "https://tinkerhub.org/events/1RH7BABW5B/kuttymakers-lan-party"
-      ],
-      "sourceIds": [
-        "tinkerhub-events"
-      ],
-      "firstSeenAt": "2026-12-05"
-    },
-    {
       "id": "tinkerhub-events-4fkn91eubz",
       "title": "Women-centric hackathon KlWiC 2026",
       "start": "2026-12-29",
