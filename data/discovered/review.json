@@ -164,20 +164,20 @@
       "title": "Hack For Tomorrow 2026",
       "start": "2027-01-02",
       "end": "2027-01-03",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Government Model Engineering College, Thrikkakara, Edappally",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "venue": "Government Model Engineering College, Thrikkakara",
       "city": "Kochi, Kerala",
-      "organizer": "Government Model Engineering College / Excel MEC",
-      "description": "24-hour student hackathon conducted as part of Excel 2026, with team registration through Devfolio.",
-      "categoryHint": "hackathon",
+      "organizer": "Excel, Government Model Engineering College",
+      "description": "Public 24-hour student hackathon. Teams of 2–4 build technical solutions with mentorship; registration is through Devfolio, subject to shortlisting.",
+      "categoryHint": "college coding hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
-      "registrationUrl": null,
+      "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.97
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-26"
+    "discoveredAt": "2026-12-27"
   },
   {
     "candidate": {
@@ -309,15 +309,15 @@
       "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery",
       "city": "Kochi, Kerala",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public maker festival with exhibits, hands-on workshops and live demonstrations covering robotics, electronics, 3D printing, craft and other making disciplines. Free and open to the public.",
-      "categoryHint": "maker; hardware; robotics; creative-tech",
+      "description": "Public maker event featuring hands-on workshops, live demonstrations, robotics, electronics, craft and maker exhibits. Admission is free; visitor registration is available.",
+      "categoryHint": "maker / creative-tech event",
       "evidenceUrl": "https://makerfaire.in/",
-      "registrationUrl": null,
+      "registrationUrl": "https://makerfaire.in/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-26"
+    "discoveredAt": "2026-12-27"
   },
   {
     "candidate": {
@@ -526,18 +526,18 @@
       "end": null,
       "startTime": null,
       "endTime": null,
-      "venue": "Le Méridien, Kochi, Kerala",
-      "city": "Kochi",
-      "organizer": "Manorama Digital / Malayala Manorama",
-      "description": "A technology summit focused on technology, business and society, including an open hackathon and discussions on India’s technology future.",
-      "categoryHint": "technology; startup; founder",
+      "venue": "Le Méridien, Kochi",
+      "city": "Kochi, Kerala",
+      "organizer": "Manorama Online / Malayala Manorama Online",
+      "description": "Technology summit focused on technology, business, entrepreneurship, investment and innovation, under the theme “The Next Move.”",
+      "categoryHint": "technology summit; startup; business; AI",
       "evidenceUrl": "https://www.techspectations.com/",
-      "registrationUrl": null,
+      "registrationUrl": "https://www.techspectations.com/attend.html",
       "sourceKind": "official_event_page",
-      "confidence": 0.97
+      "confidence": 0.99
     },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-17"
+    "reason": "Official page could not be fetched: TypeError: fetch failed",
+    "discoveredAt": "2026-12-27"
   },
   {
     "candidate": {
@@ -803,21 +803,21 @@
     "candidate": {
       "title": "AI for Builders: Kerala Tech Meetup",
       "start": "2027-03-27",
-      "end": "2027-03-27",
+      "end": null,
       "startTime": "10:00",
       "endTime": "17:00",
       "venue": "Infopark Phase 2 Auditorium",
       "city": "Kochi, Kerala",
       "organizer": "Ventefo",
-      "description": "Practical technology meetup for developers, designers and founders, including talks, a hands-on AI build session and a demo hour for local teams.",
-      "categoryHint": "startup; founders; AI; technology",
+      "description": "Technology meetup for developers, designers and founders, including talks, a hands-on AI build session and a local-team demo hour.",
+      "categoryHint": "AI; startup; technology meetup; builders",
       "evidenceUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.93
+      "registrationUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
+      "sourceKind": "organizer_page",
+      "confidence": 0.94
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-26"
+    "discoveredAt": "2026-12-27"
   },
   {
     "candidate": {
@@ -881,20 +881,20 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam 2027 — Kerala",
+      "title": "Global Game Jam 2027 Kerala",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
-      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kerala Technology Innovation Zone, Kinfra Hi-Tech Park Main Road, North Kalamassery",
-      "city": "Kalamassery, Kochi, Kerala",
-      "organizer": "SAIK, in association with Kerala Startup Mission",
-      "description": "In-person 48-hour game-development jam for developers, artists, designers, storytellers and musicians.",
-      "categoryHint": "creative technology/game development",
+      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery",
+      "city": "Kochi, Kerala",
+      "organizer": "Global Game Jam Kerala, in association with SAIK and Kerala Startup Mission",
+      "description": "In-person game-development jam involving game design, programming, art, music and collaborative creative technology.",
+      "categoryHint": "creative technology; game development; maker",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "registrationUrl": "https://luma.com/rwlm3zi5",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
     "discoveredAt": "2026-12-27"
@@ -1166,18 +1166,18 @@
       "end": "2027-04-18",
       "startTime": null,
       "endTime": null,
-      "venue": "Not stated in the available announcement",
-      "city": "Kochi area, Kerala",
+      "venue": "Kochi area; venue not specified in the cited announcement",
+      "city": "Kochi",
       "organizer": "ScaleUp Village",
-      "description": "Startup-focused conclave announced for 17–18 April 2027. The available announcement confirms the dates and organizer but does not state a Kochi-area venue.",
-      "categoryHint": "startup; entrepreneurship; conclave",
+      "description": "Startup and leadership conclave announced for 17–18 April 2027. The cited announcement does not state the venue, so the event is included with the venue marked as unspecified.",
+      "categoryHint": "startup / entrepreneurship",
       "evidenceUrl": "https://in.linkedin.com/in/rahul-pr-17777a193",
       "registrationUrl": null,
       "sourceKind": "social_post",
-      "confidence": 0.43
+      "confidence": 0.7
     },
     "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-23"
+    "discoveredAt": "2026-12-27"
   },
   {
     "candidate": {
@@ -1206,18 +1206,18 @@
       "end": "2027-01-12",
       "startTime": null,
       "endTime": null,
-      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies (KUFOS), Panangad",
+      "venue": "Amphitheatre, KUFOS, Panangad",
       "city": "Kochi, Kerala",
-      "organizer": "Atal Incubation Centre, KUFOS (AIC KUFOS)",
-      "description": "Two-day on-site build hackathon focused on marine robotics, ocean sensing and marine AI; open to students, researchers and early-stage founders.",
-      "categoryHint": "startup; maker; hackathon; AI/robotics",
+      "organizer": "AIC-KUFOS, with Kerala Startup Mission, KUFOS, Maker Village, TinkerHub Foundation, ACIC Sahyadri, Atal Innovation Mission and NITI Aayog",
+      "description": "Hackathon focused on marine robotics, ocean sensing and marine AI, aimed at students, researchers and early-stage founders.",
+      "categoryHint": "startup; hackathon; marine technology; AI",
       "evidenceUrl": "https://aickufos.com/hackathon/faq",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-26"
+    "discoveredAt": "2026-12-27"
   },
   {
     "candidate": {
@@ -1227,37 +1227,37 @@
       "startTime": null,
       "endTime": null,
       "venue": "KUFOS, Panangad",
-      "city": "Kochi, Kerala",
+      "city": "Kochi",
       "organizer": "Atal Incubation Centre – KUFOS, in partnership with Kerala Startup Mission",
-      "description": "Hackathon covering underwater robotics, artificial intelligence, marine sensors and autonomous systems. The announcement states a ₹1,00,000 cash-prize pool and incubation support.",
-      "categoryHint": "hackathon; robotics; AI; marine technology; deep tech",
+      "description": "Hackathon covering underwater robotics, artificial intelligence, marine sensors and autonomous systems; announced with incubation support and a cash-prize pool.",
+      "categoryHint": "hackathon / robotics / AI / deep tech",
       "evidenceUrl": "https://in.linkedin.com/in/krishnasree-r-s-sree22",
       "registrationUrl": null,
       "sourceKind": "social_post",
       "confidence": 0.93
     },
     "reason": "Official page could not be fetched: Error: HTTP 999",
-    "discoveredAt": "2026-12-25"
+    "discoveredAt": "2026-12-27"
   },
   {
     "candidate": {
-      "title": "CC26: The Finternet Edition",
+      "title": "CC26 – Future of Finance / The Finternet Edition",
       "start": "2027-01-18",
       "end": null,
       "startTime": null,
       "endTime": null,
-      "venue": "Venue not specified in the public announcement",
-      "city": "Kochi, Kerala",
-      "organizer": "Tribe Events and Tribe Academy",
-      "description": "Technology and finance event covering fintech, AI, blockchain, trading and the future of money.",
-      "categoryHint": "fintech; AI; blockchain; startup ecosystem",
+      "venue": "Kochi",
+      "city": "Kochi",
+      "organizer": "Tribe Events / Tribe Academy",
+      "description": "Fintech and entrepreneurship event announced for Kochi, with a focus on finance, digital assets and networking.",
+      "categoryHint": "fintech / startup / entrepreneurship",
       "evidenceUrl": "https://in.linkedin.com/in/mirzadmakhdoom",
       "registrationUrl": null,
       "sourceKind": "social_post",
-      "confidence": 0.82
+      "confidence": 0.86
     },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-25"
+    "reason": "Official page could not be fetched: Error: HTTP 999",
+    "discoveredAt": "2026-12-27"
   },
   {
     "candidate": {
@@ -1378,5 +1378,85 @@
     },
     "reason": "This is already covered by an existing calendar event.",
     "discoveredAt": "2026-12-26"
+  },
+  {
+    "candidate": {
+      "title": "Grok Bot × Grok Build Hackathon",
+      "start": "2027-01-06",
+      "end": null,
+      "startTime": "11:00",
+      "endTime": "16:00",
+      "venue": "Excel Hall, MITS Kochi",
+      "city": "Kochi",
+      "organizer": "Muthoot Institute of Technology and Science (MITS Kochi)",
+      "description": "Hackathon focused on collaborative technology-driven development, hosted by MITS Kochi’s Department of Computer Applications and Department of Computer Science & Engineering.",
+      "categoryHint": "hackathon / technology",
+      "evidenceUrl": "https://in.linkedin.com/in/joji-panackal-25926024",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.94
+    },
+    "reason": "Official page could not be fetched: Error: HTTP 999",
+    "discoveredAt": "2026-12-27"
+  },
+  {
+    "candidate": {
+      "title": "bi0s Meetup",
+      "start": "2027-01-23",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "TinkerSpace, Vidya Nagar Colony, Thrikkakara, Kalamassery",
+      "city": "Kochi",
+      "organizer": "Team bi0s Kochi",
+      "description": "Cybersecurity meetup seeking speakers in AI security, vulnerability research, cloud, red teaming and related areas.",
+      "categoryHint": "cybersecurity / technology meetup",
+      "evidenceUrl": "https://in.linkedin.com/company/teambi0skochi",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.91
+    },
+    "reason": "This is already covered by an existing calendar event.",
+    "discoveredAt": "2026-12-27"
+  },
+  {
+    "candidate": {
+      "title": "Dhanam Healthcare Summit 2027",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Le Méridien Convention Centre, Kochi",
+      "city": "Kochi",
+      "organizer": "Dhanam Business Media",
+      "description": "Healthcare summit including discussions on healthcare innovation, technology, leadership and an innovation-focused expo.",
+      "categoryHint": "healthcare innovation / technology / business",
+      "evidenceUrl": "https://in.linkedin.com/company/dhanam-business-media",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.9
+    },
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-27"
+  },
+  {
+    "candidate": {
+      "title": "Stanford Seed information session – Building a Company That Scales",
+      "start": "2027-03-16",
+      "end": null,
+      "startTime": "17:00",
+      "endTime": "19:30",
+      "venue": "Crowne Plaza, Maradu",
+      "city": "Kochi",
+      "organizer": "Stanford Seed",
+      "description": "Leadership conversation and information session on the Stanford Seed Transformation Program for growth-stage founders and CEOs.",
+      "categoryHint": "startup / entrepreneurship / business technology",
+      "evidenceUrl": "https://in.linkedin.com/in/santhoshpoothankurussi",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.8
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-27"
   }
 ]

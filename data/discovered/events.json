@@ -1,41 +1,38 @@
 [
   {
-    "id": "web-maker-faire-kochi-2027-feffe56107",
-    "title": "Maker Faire Kochi 2027",
-    "start": "2027-02-05",
-    "end": "2027-02-06",
-    "startTime": "09:00",
-    "endTime": "18:00",
-    "category": "webdev",
-    "venue": "The Grounds @ Chakola Mill",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
-    "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
+    "id": "web-blue-tech-hackathon-2027-robotics-underwater-systems-a277fb5099",
+    "title": "Blue Tech Hackathon 2027 – Robotics & Underwater Systems",
+    "start": "2027-01-11",
+    "end": "2027-01-12",
+    "category": "hackathon",
+    "venue": "Kerala University of Fisheries and Ocean Studies, Panangad",
+    "city": "Kochi, Kerala",
+    "organizer": "Atal Incubation Centre – KUFOS, in partnership with Kerala Startup Mission",
+    "blurb": "Two-day innovation challenge focused on marine robotics and underwater technologies. Public participation is invited for students, researchers, innovators and technology enthusiasts.",
     "tags": [],
-    "url": "https://makerfaire.in/",
+    "url": "https://aickufos.com/news",
+    "registerUrl": "https://aickufos.com/hackathon",
     "sourceUrls": [
-      "https://makerfaire.in/"
+      "https://aickufos.com/news"
     ],
     "sourceIds": [
       "openai-web-discovery"
     ]
   },
   {
-    "id": "web-ai-for-builders-kerala-tech-meetup-4615cc5bac",
-    "title": "AI for Builders: Kerala Tech Meetup",
-    "start": "2027-03-27",
-    "end": "2027-03-27",
-    "startTime": "10:00",
-    "endTime": "17:00",
-    "category": "ai",
-    "venue": "Infopark Phase 2 Auditorium",
+    "id": "web-techspectations-2027-a4b74db873",
+    "title": "Techspectations 2027",
+    "start": "2027-01-29",
+    "end": "2027-01-29",
+    "category": "startup",
+    "venue": "Le Méridien, Kochi",
     "city": "Kochi",
-    "organizer": "Ventefo",
-    "blurb": "Sat 27 Mar, 10:00 AM · Infopark Phase 2 Auditorium, Kochi · From ₹249. A practical day on building products with AI, for developers, designers and founders in Kerala. Talks from engineers shipping AI features in Kochi and Trivandr…",
+    "organizer": "Manorama Online",
+    "blurb": "Technology and startup summit featuring a panel on India’s investment opportunity and the sectors expected to attract investor interest.",
     "tags": [],
-    "url": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
+    "url": "https://zw.linkedin.com/company/kerala-startup-mission",
     "sourceUrls": [
-      "https://ventefo.com/e/pilot-kerala-ai-builders-meetup"
+      "https://zw.linkedin.com/company/kerala-startup-mission"
     ],
     "sourceIds": [
       "openai-web-discovery"

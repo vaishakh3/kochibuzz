@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-27T01:35:49.704Z",
-  "queryCursor": 4,
+  "lastRunAt": "2026-12-27T16:17:40.539Z",
+  "queryCursor": 7,
   "seenUrls": {
     "https://ethkochi.devfolio.co/": "2026-08-31",
     "https://hackp.kerala.gov.in/schedule": "2026-10-05",
@@ -97,7 +97,7 @@
     "https://echai.ventures/events/echai-startup-demo-day-in-kochi-oct-31-2026": "2026-09-29",
     "https://luma.com/z10nz8gp": "2026-10-05",
     "https://gartner.com/en/newsroom/press-releases/2026-09-29-gartner-announces-gartner-it-symposium-xpo-november-16-18-in-kochi-india": "2026-11-04",
-    "https://in.linkedin.com/company/teambi0skochi": "2026-10-01",
+    "https://in.linkedin.com/company/teambi0skochi": "2026-12-27",
     "https://in.linkedin.com/in/future-kerala-mission-010b1b35a": "2026-10-01",
     "https://aiboomi.org/events": "2026-10-16",
     "https://hack4good2-0.ieeespskc.in/index.html": "2026-10-19",
@@ -131,7 +131,7 @@
     "https://inmycity.today/": "2026-10-21",
     "https://devinhacks.in/": "2026-10-24",
     "https://huddleglobal.co.in/technology": "2026-10-21",
-    "https://hft.excelmec.org/": "2026-12-26",
+    "https://hft.excelmec.org/": "2026-12-27",
     "https://tinkerhub.org/tinkerspace": "2026-10-23",
     "https://mybzz.com/business-events/fvsko1": "2026-11-05",
     "https://luma.com/uugxqprx": "2026-10-24",
@@ -207,7 +207,7 @@
     "https://id.linkedin.com/company/kerala-startup-mission": "2026-11-30",
     "https://onmanorama.com/news/business/2026/12/01/techspectations-2027-kochi-tech-summit.html": "2026-12-26",
     "https://sarc.net.in/Conference/50989/ICSEIT": "2026-12-02",
-    "https://techspectations.com/": "2026-12-17",
+    "https://techspectations.com/": "2026-12-27",
     "https://meetup.com/global-ai-kochi/events/317654202": "2026-12-02",
     "https://pr.linkedin.com/company/kerala-startup-mission": "2026-12-03",
     "https://techspectations.com/attend.html": "2026-12-27",
@@ -245,22 +245,27 @@
     "https://aickufos.com/hackathon": "2026-12-27",
     "https://kochi.buzz/events": "2026-12-22",
     "https://in.linkedin.com/in/vineethkaniyotkolarath": "2026-12-23",
-    "https://in.linkedin.com/in/rahul-pr-17777a193": "2026-12-23",
+    "https://in.linkedin.com/in/rahul-pr-17777a193": "2026-12-27",
     "https://tinkerhub.org/study-jam/8QXHUREDX7/ai-wednesday": "2026-12-23",
-    "https://aickufos.com/hackathon/faq": "2026-12-26",
-    "https://in.linkedin.com/in/krishnasree-r-s-sree22": "2026-12-25",
-    "https://in.linkedin.com/in/mirzadmakhdoom": "2026-12-25",
+    "https://aickufos.com/hackathon/faq": "2026-12-27",
+    "https://in.linkedin.com/in/krishnasree-r-s-sree22": "2026-12-27",
+    "https://in.linkedin.com/in/mirzadmakhdoom": "2026-12-27",
     "https://linkedin.com/posts/fsai_pacc2027-fsai-firesafetyindia-activity-7461634119240699905-9agR": "2026-12-25",
     "https://awheccgtpcell.blogspot.com/2026/12/wmaiic-fest-2027-invitation-for-student.html": "2026-12-25",
     "https://english.dhanamonline.com/business-kerala/from-hospital-chains-to-ai-startups-dhanam-healthcare-summit-in-kochi-on-jan-30-31-9004303": "2026-12-25",
     "https://joinastartup.online/blog/grok-bot-x-cursor-hackathon-kochi-date-venue-agenda-and-how-to-register": "2026-12-26",
     "https://indiahackathons.com/events/grok-bot-x-grok-build-hackathon-kochi": "2026-12-26",
-    "https://techspectations.com/index.html": "2026-12-26"
+    "https://techspectations.com/index.html": "2026-12-26",
+    "https://in.linkedin.com/in/joji-panackal-25926024": "2026-12-27",
+    "https://zw.linkedin.com/company/kerala-startup-mission": "2026-12-27",
+    "https://in.linkedin.com/company/dhanam-business-media": "2026-12-27",
+    "https://in.linkedin.com/in/santhoshpoothankurussi": "2026-12-27",
+    "https://aickufos.com/news": "2026-12-27"
   },
   "lastUsage": {
     "model": "gpt-5.6-luna",
     "searchCalls": 4,
-    "inputTokens": 28996,
-    "outputTokens": 1814
+    "inputTokens": 43526,
+    "outputTokens": 2683
   }
 }
