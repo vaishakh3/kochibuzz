@@ -307,17 +307,17 @@
       "startTime": "09:00",
       "endTime": null,
       "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery",
-      "city": "Kochi, Kerala",
+      "city": "Kalamassery, Kochi",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public maker event featuring hands-on workshops, live demonstrations, robotics, electronics, craft and maker exhibits. Admission is free; visitor registration is available.",
-      "categoryHint": "maker / creative-tech event",
+      "description": "Public maker festival with exhibits, hands-on workshops and live demonstrations in robotics, electronics, 3D printing, craft and related technologies. Free public entry.",
+      "categoryHint": "maker; hardware; robotics; electronics; creative technology",
       "evidenceUrl": "https://makerfaire.in/",
       "registrationUrl": "https://makerfaire.in/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-27"
+    "discoveredAt": "2026-12-29"
   },
   {
     "candidate": {
@@ -427,17 +427,17 @@
       "startTime": null,
       "endTime": null,
       "venue": "KINFRA International Exhibition Centre, Infopark Express Way, Kakkanad",
-      "city": "Ernakulam, Kerala",
+      "city": "Kakkanad, Ernakulam",
       "organizer": "Department of Industries & Commerce, Government of Kerala",
-      "description": "Technology and manufacturing exhibition covering machine tools, automation, CNC systems, advanced processing and packaging machinery, with live demonstrations and technology-sourcing opportunities.",
-      "categoryHint": "technology/manufacturing expo",
+      "description": "Technology and manufacturing exhibition covering machine tools, automation, CNC machines, electronics, robotics, advanced processing and packaging machinery, and e-mobility/renewable energy.",
+      "categoryHint": "technology; manufacturing; automation; startup/MSME",
       "evidenceUrl": "https://machineryexpokerala.in/",
-      "registrationUrl": null,
+      "registrationUrl": "https://machineryexpokerala.in/",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-27"
+    "discoveredAt": "2026-12-29"
   },
   {
     "candidate": {
@@ -803,21 +803,21 @@
     "candidate": {
       "title": "AI for Builders: Kerala Tech Meetup",
       "start": "2027-03-27",
-      "end": null,
+      "end": "2027-03-27",
       "startTime": "10:00",
       "endTime": "17:00",
       "venue": "Infopark Phase 2 Auditorium",
-      "city": "Kochi, Kerala",
+      "city": "Kochi, Infopark",
       "organizer": "Ventefo",
-      "description": "Technology meetup for developers, designers and founders, including talks, a hands-on AI build session and a local-team demo hour.",
-      "categoryHint": "AI; startup; technology meetup; builders",
+      "description": "Technology meetup for developers, designers and founders featuring talks on AI product development, a hands-on build session and local team demos.",
+      "categoryHint": "AI; software; startup; developer meetup",
       "evidenceUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "registrationUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "sourceKind": "organizer_page",
-      "confidence": 0.94
+      "confidence": 0.9
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-27"
+    "discoveredAt": "2026-12-29"
   },
   {
     "candidate": {
@@ -1498,5 +1498,25 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-28"
+  },
+  {
+    "candidate": {
+      "title": "TinkerDay — Kochi TinkerSpace",
+      "start": "2027-03-01",
+      "end": "2027-03-01",
+      "startTime": null,
+      "endTime": null,
+      "venue": "TinkerSpace, 21/258, CUSAT P.O., Punnekkattumoola, Seaport–Airport Road, Vidya Nagar Colony, Thrikkakara, Kalamassery",
+      "city": "Kalamassery, Kochi",
+      "organizer": "TinkerHub",
+      "description": "Monthly gathering of makers, founders and learners showcasing community-built projects.",
+      "categoryHint": "maker; technology community; creative technology",
+      "evidenceUrl": "https://tinkerhub.org/study-jam/O93C4X2TQE/tinkerday",
+      "registrationUrl": null,
+      "sourceKind": "official_event_page",
+      "confidence": 0.86
+    },
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-29"
   }
 ]

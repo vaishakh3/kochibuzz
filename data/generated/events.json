@@ -463,6 +463,33 @@
     "firstSeenAt": "2026-12-22"
   },
   {
+    "id": "tinkerhub-events-hq5dwb5vhl",
+    "title": "SECURITY TUESDAY",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "startTime": "19:30",
+    "endTime": "21:00",
+    "category": "security",
+    "venue": "TinkerSpace, Kalamassery",
+    "city": "Kochi",
+    "organizer": "TinkerHub Foundation",
+    "blurb": "Breaking the Checkout: Price Manipulation in Bug Bounty Explore price manipulation and business logic vulnerabilities in e-commerce applications. This beginner-friendly session covers four scenarios: response manipulation, payment request replay, quantity manipulation, and encode",
+    "tags": [
+      "TinkerHub",
+      "Talk Session",
+      "Community Building"
+    ],
+    "url": "https://tinkerhub.org/events/HQ5DWB5VHL/security-tuesday",
+    "sourceUrls": [
+      "https://app-api.tinkerhub.org/v1/public/event/all",
+      "https://tinkerhub.org/events/HQ5DWB5VHL/security-tuesday"
+    ],
+    "sourceIds": [
+      "tinkerhub-events"
+    ],
+    "firstSeenAt": "2026-12-29"
+  },
+  {
     "id": "tinkerhub-events-8rviyahs32",
     "title": "Road to Nullcon Goa 2027 - Null Kochi CTF Challenge 🏴‍☠️",
     "start": "2027-01-10",
@@ -521,70 +548,25 @@
     "firstSeenAt": "2026-11-19"
   },
   {
-    "id": "web-maker-faire-kochi-2027-feffe56107",
-    "title": "Maker Faire Kochi 2027",
-    "start": "2027-02-05",
-    "end": "2027-02-06",
-    "startTime": "09:00",
-    "endTime": "18:00",
-    "category": "webdev",
-    "venue": "The Grounds @ Chakola Mill",
+    "id": "web-aws-community-connect-kochi-2026-c0b3a31512",
+    "title": "AWS Community Connect Kochi 2026",
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "startTime": "17:00",
+    "endTime": "21:00",
+    "category": "cloud",
+    "venue": "Exact venue to be announced; Kochi, Kerala",
     "city": "Kochi",
-    "organizer": "TinkerHub Foundation, MakerGram, Kerala Startup Mission",
-    "blurb": "Kerala’s first licensed Maker Faire features maker exhibits, hands-on workshops and live demonstrations.",
+    "organizer": "AWS User Group Kochi",
+    "blurb": "Community gathering for developers, DevOps engineers, architects, founders and students, including a keynote, technical talks, panel discussion and networking.",
     "tags": [],
-    "url": "https://makerfaire.in/",
+    "url": "https://communityday.awsugkochi.in/faq",
     "sourceUrls": [
-      "https://makerfaire.in/"
+      "https://communityday.awsugkochi.in/faq"
     ],
     "sourceIds": [
       "openai-web-discovery"
     ],
-    "firstSeenAt": "2026-12-28"
-  },
-  {
-    "id": "web-ai-for-builders-kerala-tech-meetup-4615cc5bac",
-    "title": "AI for Builders: Kerala Tech Meetup",
-    "start": "2027-03-27",
-    "end": "2027-03-27",
-    "startTime": "10:00",
-    "endTime": "17:00",
-    "category": "ai",
-    "venue": "Infopark Phase 2 Auditorium",
-    "city": "Kochi",
-    "organizer": "Ventefo",
-    "blurb": "Sat 27 Mar, 10:00 AM · Infopark Phase 2 Auditorium, Kochi · From ₹249. A practical day on building products with AI, for developers, designers and founders in Kerala. Talks from engineers shipping AI features in Kochi and Trivandr…",
-    "tags": [],
-    "url": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
-    "sourceUrls": [
-      "https://ventefo.com/e/pilot-kerala-ai-builders-meetup"
-    ],
-    "sourceIds": [
-      "openai-web-discovery"
-    ],
-    "firstSeenAt": "2026-12-28"
-  },
-  {
-    "id": "web-future-talks-2027-26a9f08ae8",
-    "title": "Future Talks 2027",
-    "start": "2027-04-10",
-    "end": "2027-04-11",
-    "startTime": "09:00",
-    "endTime": "18:00",
-    "category": "startup",
-    "venue": "Kochi, Kerala",
-    "city": "Kochi",
-    "organizer": "Hash Future School",
-    "blurb": "India's youth entrepreneurship summit for junior entrepreneurs who started early and are still under the age of 17. Fireside chats, live pitches, masterclasses, panel discussions and a demo day.",
-    "tags": [],
-    "url": "https://hashfuture.school/future-talks",
-    "registerUrl": "https://www.hashfuture.school/future-talks.html",
-    "sourceUrls": [
-      "https://hashfuture.school/future-talks"
-    ],
-    "sourceIds": [
-      "openai-web-discovery"
-    ],
-    "firstSeenAt": "2026-12-28"
+    "firstSeenAt": "2026-12-29"
   }
 ]
