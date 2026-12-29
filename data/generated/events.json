@@ -434,35 +434,6 @@
     "firstSeenAt": "2026-08-20"
   },
   {
-    "id": "tinkerhub-events-4fkn91eubz",
-    "title": "Women-centric hackathon KlWiC 2026",
-    "start": "2026-12-29",
-    "end": "2026-12-29",
-    "startTime": "09:00",
-    "endTime": "16:30",
-    "category": "hackathon",
-    "venue": "TinkerSpace, Kalamassery",
-    "city": "Kochi",
-    "organizer": "TinkerHub Foundation",
-    "blurb": "Turning Data into Decisions. Empowering Women in Tech. 💜 WOMEN-CENTRIC HACKATHON | KlWiC 2026 As part of KlWiC – Keralam Celebration of Women in Computing (An ACM Celebration), organised by the ASIET ACM-W Student Chapter, we invite innovators and problem-solvers to join our Wom",
-    "tags": [
-      "TinkerHub",
-      "Hackathon",
-      "Community Building"
-    ],
-    "url": "https://tinkerhub.org/events/4FKN91EUBZ/women-centric-hackathon-klwic-2026",
-    "registerUrl": "https://bit.ly/Klwic",
-    "sourceUrls": [
-      "https://app-api.tinkerhub.org/v1/public/event/all",
-      "https://tinkerhub.org/events/4FKN91EUBZ/women-centric-hackathon-klwic-2026",
-      "https://bit.ly/Klwic"
-    ],
-    "sourceIds": [
-      "tinkerhub-events"
-    ],
-    "firstSeenAt": "2026-12-22"
-  },
-  {
     "id": "tinkerhub-events-hq5dwb5vhl",
     "title": "SECURITY TUESDAY",
     "start": "2026-12-29",
