@@ -881,23 +881,23 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam 2027 Kerala",
+      "title": "Global Game Jam 2027 Kerala / Frame to Game 2027",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
-      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery, Kochi 683503, Kerala",
+      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery, Kochi",
       "city": "Kochi",
-      "organizer": "SAIK, in association with Kerala Startup Mission",
-      "description": "In-person 48-hour game-creation jam involving coding, art, design, audio, writing and production.",
-      "categoryHint": "maker; creative-tech; game development",
+      "organizer": "SAIK and Kerala Startup Mission",
+      "description": "48-hour in-person game-development jam for developers, artists, designers, storytellers and musicians, with creative-tech workshops and community activities.",
+      "categoryHint": "creative-tech / game development / maker",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "registrationUrl": "https://luma.com/rwlm3zi5",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-12-28"
+    "discoveredAt": "2026-12-30"
   },
   {
     "candidate": {
@@ -1206,18 +1206,18 @@
       "end": "2027-01-12",
       "startTime": null,
       "endTime": null,
-      "venue": "Amphitheatre, KUFOS, Panangad, Kochi 682506, Kerala",
+      "venue": "Amphitheatre, Kerala University of Fisheries & Ocean Studies (KUFOS), Panangad, Kochi",
       "city": "Kochi",
-      "organizer": "Atal Incubation Centre, KUFOS (AIC KUFOS)",
-      "description": "Two-day on-site build hackathon on marine robotics, ocean sensing and marine AI for students, researchers and early-stage founders.",
-      "categoryHint": "startup; maker; robotics; AI; hackathon",
+      "organizer": "Atal Incubation Centre, KUFOS (AIC-KUFOS)",
+      "description": "Two-day on-site hackathon on marine robotics, underwater systems, ocean sensing and marine AI for students, researchers and early-stage founders.",
+      "categoryHint": "technology / startup / hackathon / marine AI",
       "evidenceUrl": "https://aickufos.com/hackathon/faq",
-      "registrationUrl": "https://aickufos.com/hackathon",
+      "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.98
     },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-28"
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-30"
   },
   {
     "candidate": {
@@ -1363,21 +1363,21 @@
     "candidate": {
       "title": "Techspectations 2027 — The Next Move",
       "start": "2027-01-29",
-      "end": "2027-01-29",
+      "end": null,
       "startTime": null,
       "endTime": null,
       "venue": "Le Méridien, Kochi",
-      "city": "Kochi, Kerala",
-      "organizer": "Techspectations",
-      "description": "Technology and startup summit featuring founders, investors, technology leaders and an open hackathon for builders.",
-      "categoryHint": "startup; founders; technology; hackathon",
+      "city": "Kochi",
+      "organizer": "Techspectations / Manorama Online",
+      "description": "Technology and startup summit featuring industry speakers, founder conversations and an open hackathon for builders.",
+      "categoryHint": "technology / startup summit",
       "evidenceUrl": "https://www.techspectations.com/index.html",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.98
     },
-    "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-26"
+    "reason": "Official page could not be fetched: TypeError: fetch failed",
+    "discoveredAt": "2026-12-30"
   },
   {
     "candidate": {
@@ -1401,23 +1401,23 @@
   },
   {
     "candidate": {
-      "title": "bi0s Meetup",
+      "title": "bi0s Meetup — January 2027",
       "start": "2027-01-23",
       "end": null,
       "startTime": null,
       "endTime": null,
-      "venue": "TinkerSpace, Vidya Nagar Colony, Thrikkakara, Kalamassery",
+      "venue": "TinkerSpace, Vidya Nagar Colony, Thrikkakara, Kalamassery, Kochi",
       "city": "Kochi",
       "organizer": "Team bi0s Kochi",
-      "description": "Cybersecurity meetup seeking speakers in AI security, vulnerability research, cloud, red teaming and related areas.",
-      "categoryHint": "cybersecurity / technology meetup",
+      "description": "Cybersecurity meetup seeking speakers in areas including AI security, vulnerability research, cloud, red teaming and incident response.",
+      "categoryHint": "cybersecurity",
       "evidenceUrl": "https://in.linkedin.com/company/teambi0skochi",
       "registrationUrl": null,
       "sourceKind": "social_post",
       "confidence": 0.91
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-27"
+    "discoveredAt": "2026-12-30"
   },
   {
     "candidate": {
@@ -1518,5 +1518,85 @@
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
     "discoveredAt": "2026-12-29"
+  },
+  {
+    "candidate": {
+      "title": "Grok Bot × Grok Build Hackathon",
+      "start": "2027-01-06",
+      "end": null,
+      "startTime": "11:00",
+      "endTime": "16:00",
+      "venue": "Excel Hall, Muthoot Institute of Technology and Science (MITS), Kochi",
+      "city": "Kochi",
+      "organizer": "Muthoot Institute of Technology and Science (MITS), through its Department of Computer Applications and Department of Computer Science & Engineering",
+      "description": "Technology-driven hackathon for participants from industry and academia, using two-member teams.",
+      "categoryHint": "hackathon",
+      "evidenceUrl": "https://in.linkedin.com/in/neelakantan-pc-6b69115",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.93
+    },
+    "reason": "Official page could not be fetched: Error: HTTP 999",
+    "discoveredAt": "2026-12-30"
+  },
+  {
+    "candidate": {
+      "title": "TEDxRSET 2027 – WHEN THE MAP ENDS",
+      "start": "2027-01-08",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "Rajagiri School of Engineering & Technology (RSET), Kochi",
+      "city": "Kochi",
+      "organizer": "TEDxRSET",
+      "description": "TEDx event focused on ideas, perspectives and conversations beyond boundaries.",
+      "categoryHint": "creative-tech",
+      "evidenceUrl": "https://in.linkedin.com/in/athira-jayachandran-173563221",
+      "registrationUrl": "https://tedxrset.com/",
+      "sourceKind": "social_post",
+      "confidence": 0.86
+    },
+    "reason": "Official page could not be fetched: Error: HTTP 999",
+    "discoveredAt": "2026-12-30"
+  },
+  {
+    "candidate": {
+      "title": "Open House with the CEO — The India Opportunity: What Investors Will Fund in the Next Five Years?",
+      "start": "2027-01-29",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "Le Méridien, Kochi",
+      "city": "Kochi",
+      "organizer": "Kerala Startup Mission",
+      "description": "Investor and ecosystem-partner discussion with Kerala Startup Mission leadership on India’s investment landscape and innovation-led enterprises.",
+      "categoryHint": "startup/investment",
+      "evidenceUrl": "https://id.linkedin.com/company/kerala-startup-mission",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.95
+    },
+    "reason": "The public page did not independently confirm the title, date and Kochi location.",
+    "discoveredAt": "2026-12-30"
+  },
+  {
+    "candidate": {
+      "title": "Grok Bot x Cursor Hackathon Kochi",
+      "start": "2027-01-06",
+      "end": null,
+      "startTime": "11:00",
+      "endTime": "15:00",
+      "venue": "Muthoot Institute of Technology & Science (MITS), Varikoli, Kochi",
+      "city": "Kochi",
+      "organizer": "Dennis Bijo / SpaceXSI community",
+      "description": "In-person AI-building hackathon focused on SpaceXSI, Cursor and Grok Bot.",
+      "categoryHint": "technology / hackathon / AI",
+      "evidenceUrl": "https://allai.events/event/grok-bot-x-cursor-hackathon-kochi",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.76
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-30"
   }
 ]
