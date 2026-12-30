@@ -161,23 +161,23 @@
   },
   {
     "candidate": {
-      "title": "Hack For Tomorrow 2026",
+      "title": "Hack For Tomorrow 2026 — Excel MEC Kochi Hackathon",
       "start": "2027-01-02",
       "end": "2027-01-03",
       "startTime": "09:00",
-      "endTime": "10:00",
-      "venue": "Government Model Engineering College, Thrikkakara",
-      "city": "Kochi, Kerala",
-      "organizer": "Excel, Government Model Engineering College",
-      "description": "Public 24-hour student hackathon. Teams of 2–4 build technical solutions with mentorship; registration is through Devfolio, subject to shortlisting.",
+      "endTime": null,
+      "venue": "Government Model Engineering College, Thrikkakara, Edappally, Kochi, Kerala 682021",
+      "city": "Kochi",
+      "organizer": "Excel 2026, Government Model Engineering College, Kochi",
+      "description": "24-hour student hackathon for teams of 2–4, with mentorship and technical problem-solving. Public registration is through Devfolio; registration closes on December 5, 2026. Registration does not guarantee on-campus participation because teams are shortlisted.",
       "categoryHint": "college coding hackathon",
       "evidenceUrl": "https://hft.excelmec.org/",
       "registrationUrl": "https://hft.excelmec.org/",
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-27"
+    "discoveredAt": "2026-12-30"
   },
   {
     "candidate": {
@@ -306,18 +306,18 @@
       "end": "2027-02-06",
       "startTime": "09:00",
       "endTime": null,
-      "venue": "The Grounds @ Chakola Mill, Metro Pillar 241, NH 544, North Kalamassery",
-      "city": "Kalamassery, Kochi",
+      "venue": "The Grounds @ Chakola Mill, North Kalamassery, Kochi, Kerala",
+      "city": "Kochi",
       "organizer": "TinkerHub Foundation, MakerGram and Kerala Startup Mission",
-      "description": "Public maker festival with exhibits, hands-on workshops and live demonstrations in robotics, electronics, 3D printing, craft and related technologies. Free public entry.",
-      "categoryHint": "maker; hardware; robotics; electronics; creative technology",
+      "description": "Public maker festival focused on invention, creativity, hands-on learning, robotics, AI, electronics, craft and hardware startups.",
+      "categoryHint": "maker; creative technology; AI; product; design",
       "evidenceUrl": "https://makerfaire.in/",
       "registrationUrl": "https://makerfaire.in/",
       "sourceKind": "official_event_page",
       "confidence": 0.99
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-29"
+    "discoveredAt": "2026-12-30"
   },
   {
     "candidate": {
@@ -786,38 +786,38 @@
       "end": null,
       "startTime": null,
       "endTime": null,
-      "venue": "Cochin, Kerala, India — exact venue not stated in the available listing",
+      "venue": "Cochin, Kerala, India; exact venue not stated in the public listing",
       "city": "Kochi",
       "organizer": "Asar",
-      "description": "A conference covering edge computing, cloud security, data innovation, AI, big data, IoT, cybersecurity and related technologies.",
-      "categoryHint": "Cloud; security; data; AI",
+      "description": "Conference covering edge computing, cloud security, data innovation, AI, cybersecurity and related technologies.",
+      "categoryHint": "cloud; security; data; AI",
       "evidenceUrl": "https://www.worldconferencealerts.com/conference/cochin/edge-computing-cloud-security-and-data-innovation-1431695",
       "registrationUrl": null,
       "sourceKind": "news_listing",
       "confidence": 0.72
     },
     "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-13"
+    "discoveredAt": "2026-12-30"
   },
   {
     "candidate": {
       "title": "AI for Builders: Kerala Tech Meetup",
       "start": "2027-03-27",
-      "end": "2027-03-27",
+      "end": null,
       "startTime": "10:00",
       "endTime": "17:00",
-      "venue": "Infopark Phase 2 Auditorium",
-      "city": "Kochi, Infopark",
+      "venue": "Infopark Phase 2 Auditorium, Kochi",
+      "city": "Kochi",
       "organizer": "Ventefo",
-      "description": "Technology meetup for developers, designers and founders featuring talks on AI product development, a hands-on build session and local team demos.",
-      "categoryHint": "AI; software; startup; developer meetup",
+      "description": "Public AI technology meetup with talks and a build session for AI builders.",
+      "categoryHint": "AI; product; startup; technology",
       "evidenceUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "registrationUrl": "https://ventefo.com/e/pilot-kerala-ai-builders-meetup",
       "sourceKind": "organizer_page",
-      "confidence": 0.9
+      "confidence": 0.97
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-29"
+    "discoveredAt": "2026-12-30"
   },
   {
     "candidate": {
@@ -881,20 +881,20 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam 2027 Kerala / Frame to Game 2027",
+      "title": "Global Game Jam Kochi 2027",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
       "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery, Kochi",
       "city": "Kochi",
-      "organizer": "SAIK and Kerala Startup Mission",
-      "description": "48-hour in-person game-development jam for developers, artists, designers, storytellers and musicians, with creative-tech workshops and community activities.",
-      "categoryHint": "creative-tech / game development / maker",
+      "organizer": "Global Game Jam Kerala organizers",
+      "description": "Public game-development jam involving coding, game art, design, audio, writing and production. Registration is by application through the event’s public Luma registration page.",
+      "categoryHint": "creative-tech / game-development jam",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "registrationUrl": "https://luma.com/rwlm3zi5",
       "sourceKind": "official_event_page",
-      "confidence": 0.99
+      "confidence": 0.97
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
     "discoveredAt": "2026-12-30"
@@ -1061,23 +1061,23 @@
   },
   {
     "candidate": {
-      "title": "World Conference on Integrated Solutions for Deep Learning, Neural Networks, Cybersecurity and Digital Forensics (WCISDLNNCDF)",
+      "title": "World Conference on Integrated Solutions for Deep Learning, Neural Networks, Cybersecurity and Digital Forensics",
       "start": "2027-04-16",
       "end": "2027-04-17",
       "startTime": null,
       "endTime": null,
-      "venue": "Kochi, Kerala, India",
+      "venue": "Kochi, Kerala, India; exact venue not stated in the public listing",
       "city": "Kochi",
       "organizer": "The National Engineering and Technology Forum (NETF)",
-      "description": "Conference focused on deep learning, neural networks, cybersecurity and digital forensics.",
-      "categoryHint": "AI; cybersecurity; data; digital forensics",
+      "description": "Two-day conference covering deep learning, neural networks, cybersecurity, digital forensics and data security.",
+      "categoryHint": "AI; data; security",
       "evidenceUrl": "https://www.allconferencealert.com/conference/integrated-solutions-for-deep-learning-neural-networks-cybersecurity-and-digital-forensics-kochi-india-apr-2027-3216453",
       "registrationUrl": null,
       "sourceKind": "news_listing",
-      "confidence": 0.72
+      "confidence": 0.62
     },
     "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-12-21"
+    "discoveredAt": "2026-12-30"
   },
   {
     "candidate": {
