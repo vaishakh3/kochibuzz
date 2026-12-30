@@ -121,26 +121,6 @@
   },
   {
     "candidate": {
-      "title": "Hack4Good 2.0 — Structured Capacity Building and 36-Hour Final Hack",
-      "start": "2026-12-28",
-      "end": "2026-12-30",
-      "startTime": null,
-      "endTime": null,
-      "venue": "Kochi, Kerala; exact venue not stated on the public event page",
-      "city": "Kochi",
-      "organizer": "IEEE Signal Processing Society Kerala Chapter",
-      "description": "Three-day offline technology event in the last week of December 2026, combining six workshop tracks with a 36-hour humanitarian technology hack. The public page states that registration is opening soon; it does not provide an exact venue.",
-      "categoryHint": "developer workshop; humanitarian hackathon",
-      "evidenceUrl": "https://hack4good2-0.ieeespskc.in/index.html",
-      "registrationUrl": null,
-      "sourceKind": "official_event_page",
-      "confidence": 0.74
-    },
-    "reason": "Search confidence is below the auto-publish threshold.",
-    "discoveredAt": "2026-10-19"
-  },
-  {
-    "candidate": {
       "title": "ISV Symposium 2027",
       "start": "2027-02-23",
       "end": "2027-02-24",
@@ -563,21 +543,21 @@
     "candidate": {
       "title": "Techspectations 2027",
       "start": "2027-01-29",
-      "end": "2027-01-29",
+      "end": null,
       "startTime": null,
       "endTime": null,
-      "venue": "Le Méridien, Kochi",
-      "city": "Kochi",
+      "venue": "Le Méridien",
+      "city": "Kochi, Kerala",
       "organizer": "Malayala Manorama, led by Manorama Digital",
-      "description": "One-day technology and business summit for founders, investors, technology leaders and professionals. Registration is available through the official attend page.",
-      "categoryHint": "technology conference / startup summit",
+      "description": "One-day technology summit for technology and product leaders, founders, investors, researchers and aspiring builders. Public registration is available through the official event page.",
+      "categoryHint": "technology conference",
       "evidenceUrl": "https://www.techspectations.com/attend.html",
       "registrationUrl": "https://www.techspectations.com/attend.html",
       "sourceKind": "official_event_page",
       "confidence": 0.98
     },
     "reason": "This is already covered by an existing calendar event.",
-    "discoveredAt": "2026-12-28"
+    "discoveredAt": "2026-12-31"
   },
   {
     "candidate": {
@@ -881,23 +861,23 @@
   },
   {
     "candidate": {
-      "title": "Global Game Jam Kochi 2027",
+      "title": "Global Game Jam 2027 Kerala",
       "start": "2027-01-29",
       "end": "2027-01-31",
       "startTime": "15:00",
       "endTime": "18:00",
-      "venue": "Integrated Startup Complex, Kerala Startup Mission, Kalamassery, Kochi",
-      "city": "Kochi",
-      "organizer": "Global Game Jam Kerala organizers",
-      "description": "Public game-development jam involving coding, game art, design, audio, writing and production. Registration is by application through the event’s public Luma registration page.",
-      "categoryHint": "creative-tech / game-development jam",
+      "venue": "Integrated Startup Complex, Kerala Technology Innovation Zone, Kinfra Hi-Tech Park Main Road, North Kalamassery",
+      "city": "Kalamassery, Kochi, Kerala",
+      "organizer": "Global Game Jam Kerala, in association with SAIK and Kerala Startup Mission",
+      "description": "In-person collaborative game-development jam for creators and developers.",
+      "categoryHint": "creative-tech/game development",
       "evidenceUrl": "https://globalgamejam.org/jam-sites/2027/ggj27-kerala",
       "registrationUrl": "https://luma.com/rwlm3zi5",
       "sourceKind": "official_event_page",
-      "confidence": 0.97
+      "confidence": 0.99
     },
     "reason": "Official page could not be fetched: Error: HTTP 403",
-    "discoveredAt": "2026-12-30"
+    "discoveredAt": "2026-12-31"
   },
   {
     "candidate": {
@@ -1088,16 +1068,16 @@
       "endTime": null,
       "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies (KUFOS), Panangad",
       "city": "Kochi, Kerala",
-      "organizer": "Atal Incubation Centre, KUFOS (AIC-KUFOS)",
-      "description": "Two-day build hackathon focused on robotics and underwater systems, including marine robotics, ocean sensing and marine AI.",
-      "categoryHint": "hackathon/robotics/marine AI",
+      "organizer": "AIC-KUFOS",
+      "description": "Two-day robotics and underwater-systems hackathon for builders and makers.",
+      "categoryHint": "maker/hackathon",
       "evidenceUrl": "https://aickufos.com/hackathon",
       "registrationUrl": "https://aickufos.com/hackathon",
       "sourceKind": "official_event_page",
-      "confidence": 0.98
+      "confidence": 0.99
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-27"
+    "discoveredAt": "2026-12-31"
   },
   {
     "candidate": {
@@ -1202,22 +1182,22 @@
   {
     "candidate": {
       "title": "Blue Tech Hackathon 2027",
-      "start": "2027-01-11",
-      "end": "2027-01-12",
+      "start": "2027-02-05",
+      "end": "2027-02-06",
       "startTime": null,
       "endTime": null,
-      "venue": "Amphitheatre, Kerala University of Fisheries & Ocean Studies (KUFOS), Panangad, Kochi",
-      "city": "Kochi",
-      "organizer": "Atal Incubation Centre, KUFOS (AIC-KUFOS)",
-      "description": "Two-day on-site hackathon on marine robotics, underwater systems, ocean sensing and marine AI for students, researchers and early-stage founders.",
-      "categoryHint": "technology / startup / hackathon / marine AI",
+      "venue": "Amphitheatre, Kerala University of Fisheries and Ocean Studies, Panangad",
+      "city": "Kochi, Kerala",
+      "organizer": "Atal Incubation Centre, KUFOS",
+      "description": "Two-day on-site build hackathon on marine robotics, ocean sensing and marine AI. The official FAQ identifies AIC KUFOS as organizer and provides application information.",
+      "categoryHint": "technology hackathon",
       "evidenceUrl": "https://aickufos.com/hackathon/faq",
-      "registrationUrl": null,
+      "registrationUrl": "https://aickufos.com/hackathon",
       "sourceKind": "official_event_page",
       "confidence": 0.98
     },
     "reason": "The public page did not independently confirm the title, date and Kochi location.",
-    "discoveredAt": "2026-12-30"
+    "discoveredAt": "2026-12-31"
   },
   {
     "candidate": {
@@ -1366,18 +1346,18 @@
       "end": null,
       "startTime": null,
       "endTime": null,
-      "venue": "Le Méridien, Kochi",
-      "city": "Kochi",
-      "organizer": "Techspectations / Manorama Online",
-      "description": "Technology and startup summit featuring industry speakers, founder conversations and an open hackathon for builders.",
-      "categoryHint": "technology / startup summit",
+      "venue": "Le Méridien",
+      "city": "Kochi, Kerala",
+      "organizer": "Techspectations",
+      "description": "Technology and startup summit featuring founders, investors, industry leaders and an open hackathon.",
+      "categoryHint": "startup/technology",
       "evidenceUrl": "https://www.techspectations.com/index.html",
       "registrationUrl": null,
       "sourceKind": "official_event_page",
       "confidence": 0.98
     },
-    "reason": "Official page could not be fetched: TypeError: fetch failed",
-    "discoveredAt": "2026-12-30"
+    "reason": "This is already covered by an existing calendar event.",
+    "discoveredAt": "2026-12-31"
   },
   {
     "candidate": {
@@ -1598,5 +1578,65 @@
     },
     "reason": "Search confidence is below the auto-publish threshold.",
     "discoveredAt": "2026-12-30"
+  },
+  {
+    "candidate": {
+      "title": "Brototype Malayalam Subscribers Meetup 2027",
+      "start": "2027-01-02",
+      "end": null,
+      "startTime": "09:00",
+      "endTime": null,
+      "venue": "Brototype Kochi Hub, Maradu & Kundannoor",
+      "city": "Kochi, Kerala",
+      "organizer": "Brototype Malayalam Team",
+      "description": "Technology meetup featuring a tech talk, AI-security session, career talk and networking. The listing states that registration is through the official Brototype website.",
+      "categoryHint": "technology meetup",
+      "evidenceUrl": "https://kochi2go.in/event/brototype-malayalam-subscribers-meetup-2027-20270102-721ba9",
+      "registrationUrl": null,
+      "sourceKind": "news_listing",
+      "confidence": 0.74
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-31"
+  },
+  {
+    "candidate": {
+      "title": "AI Agentic Meetup",
+      "start": "2027-01-15",
+      "end": null,
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "venue": "Kerala Startup Mission",
+      "city": "Kochi, Kerala",
+      "organizer": "Kerala Startup Mission and AI Keralam Community",
+      "description": "Meetup focused on the development, deployment and practical applications of AI agents. The organizer’s public post states that an invite is requested through Luma.",
+      "categoryHint": "artificial intelligence meetup",
+      "evidenceUrl": "https://cn.linkedin.com/company/kerala-startup-mission",
+      "registrationUrl": "https://luma.com/ny5gffwh",
+      "sourceKind": "social_post",
+      "confidence": 0.72
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-31"
+  },
+  {
+    "candidate": {
+      "title": "RISE Conclave '27",
+      "start": "2027-01-15",
+      "end": null,
+      "startTime": null,
+      "endTime": null,
+      "venue": "Muthoot Institute of Technology and Science (MITS)",
+      "city": "Kochi, Kerala",
+      "organizer": "IEEE RAS SBC MITS",
+      "description": "Robotics and innovation conclave with research, industry, entrepreneurship panels and a keynote.",
+      "categoryHint": "technology/innovation",
+      "evidenceUrl": "https://in.linkedin.com/company/ieee-sbmits",
+      "registrationUrl": null,
+      "sourceKind": "social_post",
+      "confidence": 0.79
+    },
+    "reason": "Search confidence is below the auto-publish threshold.",
+    "discoveredAt": "2026-12-31"
   }
 ]
