@@ -199,7 +199,9 @@
     "tinkerhub-events-8rviyahs32": "2026-12-24",
     "web-maker-faire-kochi-2027-feffe56107": "2026-12-31",
     "web-microsoft-ignite-localhost-kochi-e18365fef6": "2026-12-31",
-    "web-future-talks-2027-26a9f08ae8": "2026-12-31"
+    "web-future-talks-2027-26a9f08ae8": "2026-12-31",
+    "tinkerhub-events-ohmbskuyqb": "2026-12-31",
+    "tinkerhub-events-tnnwktwhug": "2026-12-31"
   },
   "lastCounts": {
     "infopark-jobs": 371,
@@ -216,6 +218,6 @@
     "paytm-payments-kochi-lever": 8,
     "gdg-cloud-kochi": 4,
     "gdg-cochin": 4,
-    "tinkerhub-events": 2
+    "tinkerhub-events": 4
   }
 }

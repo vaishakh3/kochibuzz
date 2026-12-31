@@ -436,6 +436,35 @@
       "firstSeenAt": "2026-08-20"
     },
     {
+      "id": "tinkerhub-events-ohmbskuyqb",
+      "title": "Make with Makey Build Day",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "10:00",
+      "endTime": "18:00",
+      "category": "hackathon",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Spend the day building at TinkerSpace Kochi, alongside other makers. This build day is for Week 2 of Make with Makey: build a low-cost air quality monitor that people can trust and act on.",
+      "tags": [
+        "TinkerHub",
+        "Hackathon",
+        "Community Building"
+      ],
+      "url": "https://tinkerhub.org/events/OHMBSKUYQB/make-with-makey-build-day",
+      "registerUrl": "https://luma.com/xj5iwlhv",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/OHMBSKUYQB/make-with-makey-build-day",
+        "https://luma.com/xj5iwlhv"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-31"
+    },
+    {
       "id": "tinkerhub-events-8rviyahs32",
       "title": "Road to Nullcon Goa 2027 - Null Kochi CTF Challenge 🏴‍☠️",
       "start": "2027-01-10",
@@ -463,6 +492,33 @@
         "tinkerhub-events"
       ],
       "firstSeenAt": "2026-12-24"
+    },
+    {
+      "id": "tinkerhub-events-tnnwktwhug",
+      "title": "Media Team Bootcamp",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "startTime": "09:30",
+      "endTime": "16:00",
+      "category": "webdev",
+      "venue": "TinkerSpace, Kalamassery",
+      "city": "Kochi",
+      "organizer": "TinkerHub Foundation",
+      "blurb": "Media Team Bootcamp | Maker Faire Kochi A day for the Maker Faire Kochi media team to come together at TinkerSpace and get ready to tell the stories of Kochi's makers.",
+      "tags": [
+        "TinkerHub",
+        "Meetup",
+        "Community Building"
+      ],
+      "url": "https://tinkerhub.org/events/TNNWKTWHUG/media-team-bootcamp",
+      "sourceUrls": [
+        "https://app-api.tinkerhub.org/v1/public/event/all",
+        "https://tinkerhub.org/events/TNNWKTWHUG/media-team-bootcamp"
+      ],
+      "sourceIds": [
+        "tinkerhub-events"
+      ],
+      "firstSeenAt": "2026-12-31"
     },
     {
       "id": "tinkerhub-events-8buni6m2mh",
