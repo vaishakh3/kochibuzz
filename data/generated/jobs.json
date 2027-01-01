@@ -25,32 +25,6 @@
     "firstSeenAt": "2026-12-04"
   },
   {
-    "id": "infopark-378-27206",
-    "title": "Business Analyst",
-    "company": "Simelabs - An Astek Company",
-    "postedAt": "2026-12-04",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "product",
-    "detailUrl": "https://infopark.in/company-jobs/details/378/27206",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-05"
-  },
-  {
-    "id": "infopark-378-27207",
-    "title": "Digital Marketing Expert",
-    "company": "Simelabs - An Astek Company",
-    "postedAt": "2026-12-04",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/378/27207",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-05"
-  },
-  {
     "id": "infopark-559-27203",
     "title": "QA Tester",
     "company": "Scasys Software Solutions Private Limited",
@@ -284,19 +258,6 @@
     "firstSeenAt": "2026-12-02"
   },
   {
-    "id": "infopark-132-27072",
-    "title": "Company Secretary",
-    "company": "Dynamed Healthcare Solutions Pvt.Ltd",
-    "postedAt": "2026-11-28",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/132/27072",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-28"
-  },
-  {
     "id": "infopark-421-27027",
     "title": "SEO Specialist",
     "company": "Global Surf IT Pvt Ltd",
@@ -401,19 +362,6 @@
     "firstSeenAt": "2026-11-19"
   },
   {
-    "id": "infopark-378-26849",
-    "title": "Finops Analyst",
-    "company": "Simelabs - An Astek Company",
-    "postedAt": "2026-11-17",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "engineering",
-    "detailUrl": "https://infopark.in/company-jobs/details/378/26849",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-05"
-  },
-  {
     "id": "infopark-390-26829",
     "title": "Digital Marketing Internship (Live projects)",
     "company": "Orestes Technologies Pvt Ltd",
@@ -475,19 +423,6 @@
     "firstSeenAt": "2026-11-19"
   },
   {
-    "id": "infopark-421-26695",
-    "title": "Social Media Coordinator (Digital marketing Executive)",
-    "company": "Global Surf IT Pvt Ltd",
-    "postedAt": "2026-11-09",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/421/26695",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-26"
-  },
-  {
     "id": "infopark-250-26642",
     "title": "Social Media Executive Internship",
     "company": "Digiora Technologies Pvt.Ltd",
@@ -501,19 +436,6 @@
     "firstSeenAt": "2026-11-19"
   },
   {
-    "id": "infopark-132-26558",
-    "title": "Senior Cybersecurity Architect",
-    "company": "Dynamed Healthcare Solutions Pvt.Ltd",
-    "postedAt": "2026-11-03",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "engineering",
-    "detailUrl": "https://infopark.in/company-jobs/details/132/26558",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-03"
-  },
-  {
     "id": "infopark-390-26430",
     "title": "Videographer cum Video Editor",
     "company": "Orestes Technologies Pvt Ltd",
@@ -525,32 +447,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-12-04"
-  },
-  {
-    "id": "infopark-378-26337",
-    "title": "Senior Backend Engineer- Payment Platform",
-    "company": "Simelabs - An Astek Company",
-    "postedAt": "2026-10-23",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "engineering",
-    "detailUrl": "https://infopark.in/company-jobs/details/378/26337",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-10-23"
-  },
-  {
-    "id": "infopark-378-26338",
-    "title": "Backend Engineer- Billing & Account Management",
-    "company": "Simelabs - An Astek Company",
-    "postedAt": "2026-10-23",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "business",
-    "detailUrl": "https://infopark.in/company-jobs/details/378/26338",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-12-05"
   },
   {
     "id": "infopark-107-26303",
@@ -627,19 +523,6 @@
     "sourceUrl": "https://api.lever.co/v0/postings/paytmpayments?mode=json&location=Kochi%2C%20Kerala",
     "sourceId": "paytm-payments-kochi-lever",
     "firstSeenAt": "2026-10-08"
-  },
-  {
-    "id": "infopark-132-25866",
-    "title": "Solution Architect",
-    "company": "Dynamed Healthcare Solutions Pvt.Ltd",
-    "postedAt": "2026-10-01",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "engineering",
-    "detailUrl": "https://infopark.in/company-jobs/details/132/25866",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-10-28"
   },
   {
     "id": "infopark-149-25867",
@@ -868,19 +751,6 @@
     "firstSeenAt": "2026-08-23"
   },
   {
-    "id": "infopark-132-24718",
-    "title": "SOC Lead",
-    "company": "Dynamed Healthcare Solutions Pvt.Ltd",
-    "postedAt": "2026-07-18",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "engineering",
-    "detailUrl": "https://infopark.in/company-jobs/details/132/24718",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-19"
-  },
-  {
     "id": "paytm-payments-kochi-lever-1980b40a-8aa2-42a8-8328-17239145be66",
     "title": "Team Leader - O&G Adjacent 4 - Kochi",
     "company": "Paytm Payments",
@@ -891,19 +761,6 @@
     "sourceUrl": "https://api.lever.co/v0/postings/paytmpayments?mode=json&location=Kochi%2C%20Kerala",
     "sourceId": "paytm-payments-kochi-lever",
     "firstSeenAt": "2026-08-23"
-  },
-  {
-    "id": "infopark-132-24660",
-    "title": "Azure Infrastructure Lead",
-    "company": "Dynamed Healthcare Solutions Pvt.Ltd",
-    "postedAt": "2026-07-15",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "devops-cloud",
-    "detailUrl": "https://infopark.in/company-jobs/details/132/24660",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-10-22"
   },
   {
     "id": "paytm-payments-kochi-lever-d0963707-e9be-4a8e-8371-3ad1cc59dc87",
@@ -967,19 +824,6 @@
     "firstSeenAt": "2026-08-23"
   },
   {
-    "id": "infopark-132-23660",
-    "title": "SAP ABAP Consultant",
-    "company": "Dynamed Healthcare Solutions Pvt.Ltd",
-    "postedAt": "2026-05-21",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/132/23660",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-10-03"
-  },
-  {
     "id": "infopark-352-23666",
     "title": "VIDEO EDITOR INTERN",
     "company": "TouchWorld Technology",
@@ -1016,19 +860,6 @@
     "sourceUrl": "https://api.lever.co/v0/postings/paytmpayments?mode=json&location=Ernakulam%2C%20Kerala",
     "sourceId": "paytm-payments-ernakulam-lever",
     "firstSeenAt": "2026-09-03"
-  },
-  {
-    "id": "infopark-132-23147",
-    "title": "MRD Technician",
-    "company": "Dynamed Healthcare Solutions Pvt.Ltd",
-    "postedAt": "2026-04-22",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "other",
-    "detailUrl": "https://infopark.in/company-jobs/details/132/23147",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-10-28"
   },
   {
     "id": "infopark-107-22548",
@@ -1353,19 +1184,6 @@
     "sourceUrl": "https://infopark.in/companies-job",
     "sourceId": "infopark-jobs",
     "firstSeenAt": "2026-11-19"
-  },
-  {
-    "id": "infopark-95-20226",
-    "title": "Java Developer",
-    "company": "Aabasoft Technologies India Private Limited",
-    "postedAt": "2025-09-02",
-    "deadlineAt": "2027-01-01",
-    "location": "Infopark, Kochi",
-    "category": "engineering",
-    "detailUrl": "https://infopark.in/company-jobs/details/95/20226",
-    "sourceUrl": "https://infopark.in/companies-job",
-    "sourceId": "infopark-jobs",
-    "firstSeenAt": "2026-11-21"
   },
   {
     "id": "reply-lever-131fd9f3-607e-4723-95f3-caade43b92aa",
